@@ -302,6 +302,22 @@
     "history": []
   },
   {
+    "id": "4971631|zauberpark flughafen zurich|2026-12-03",
+    "artist_id": 4971631,
+    "artist_name": "Loco Escrito",
+    "date": "2026-12-03",
+    "venue": "Zauberpark (Flughafen Zürich)",
+    "city": "Kloten",
+    "kind": "concert",
+    "url": "https://www.ticketcorner.ch/noapp/event/zauberpark-am-flughafen-zuerich-music-act-flughafenpark-im-circle-21725742/",
+    "status": "confirmed",
+    "notes": "ticketcorner event + stadtkonzerte artist page",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
+    "history": []
+  },
+  {
     "id": "8523033|alpengold hotel davos|2026-12-04",
     "artist_id": 8523033,
     "artist_name": "CRIMER",
@@ -329,7 +345,7 @@
     "status": "confirmed",
     "notes": "Fri-Son petzi listing 11.12.2026 (re-verified 2026-11-01); The Dark World Tour, support A.A. Williams",
     "first_seen": "2026-10-12T06:00:18+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-12T06:00:18+00:00",
     "history": []
   },
@@ -345,7 +361,7 @@
     "status": "confirmed",
     "notes": "petzi event page",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
     "history": []
   },
@@ -361,7 +377,7 @@
     "status": "confirmed",
     "notes": "Sedel program: Gros Coeur | Yet No Yokai, 11.12.2026 (re-verified 2026-11-01)",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
     "history": []
   },
@@ -377,7 +393,7 @@
     "status": "confirmed",
     "notes": "petzi event page",
     "first_seen": "2026-10-26T10:58:09+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-26T10:58:09+00:00",
     "history": []
   },
@@ -393,7 +409,7 @@
     "status": "confirmed",
     "notes": "venue page + allblues.ch; support Sanaë",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
     "history": []
   },
@@ -409,7 +425,7 @@
     "status": "confirmed",
     "notes": "Listed on the venue calendar.",
     "first_seen": "2026-10-05T06:05:14+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-26T09:25:48+00:00",
     "history": [
       {
@@ -432,7 +448,7 @@
     "status": "confirmed",
     "notes": "venue page + bandsintown; venue also lists a second show 21.12.2026 (kaufleuten.ch/en/event/hermanos-gutierrez-2-2026/)",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
     "history": []
   },
@@ -448,8 +464,24 @@
     "status": "confirmed",
     "notes": "second Kaufleuten night; venue page + songkick event",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
+    "history": []
+  },
+  {
+    "id": "5605500|dachstock reitschule|2027-01-16",
+    "artist_id": 5605500,
+    "artist_name": "Sirens Of Lesbos",
+    "date": "2027-01-16",
+    "venue": "Dachstock (Reitschule)",
+    "city": "Bern",
+    "kind": "concert",
+    "url": "https://dachstock.ch/events/16-01-2027-malefi-soundsystem-x-keep-hush",
+    "status": "confirmed",
+    "notes": "DJ set, not a live concert: Dachstock program, Malefi Soundsystem x Keep Hush with TSUNAMY, Sirens of Lesbos (DJ), Malefi",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
     "history": []
   },
   {
@@ -464,7 +496,7 @@
     "status": "confirmed",
     "notes": "Volkshaus Zürich program lists Tricky 31.01.2027; also stadtkonzerte /konzertnews (Tricky (uk))",
     "first_seen": "2026-11-09T06:59:55+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-11-09T06:59:55+00:00",
     "history": []
   },
@@ -480,7 +512,7 @@
     "status": "confirmed",
     "notes": "venue page + bandsintown",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
     "history": []
   },
@@ -496,7 +528,7 @@
     "status": "confirmed",
     "notes": "Listed on the venue calendar: Holy Motors, deleterolf",
     "first_seen": "2026-10-26T09:25:48+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-26T09:25:48+00:00",
     "history": []
   },
@@ -512,7 +544,7 @@
     "status": "confirmed",
     "notes": "Listed on the venue calendar: Holy Motors & Support",
     "first_seen": "2026-10-26T09:25:48+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-26T09:25:48+00:00",
     "history": []
   },
@@ -528,7 +560,7 @@
     "status": "confirmed",
     "notes": "Werkk program page (Yonaka (UK), tickets TBA) + stadtkonzerte",
     "first_seen": "2026-11-23T06:58:58+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-11-23T06:58:58+00:00",
     "history": []
   },
@@ -544,8 +576,24 @@
     "status": "confirmed",
     "notes": "Bogen F program + petzi event page: Fat Dog (UK) & Support",
     "first_seen": "2026-11-23T06:58:58+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-11-23T06:58:58+00:00",
+    "history": []
+  },
+  {
+    "id": "4971631|atlantis|2027-03-20",
+    "artist_id": 4971631,
+    "artist_name": "Loco Escrito",
+    "date": "2027-03-20",
+    "venue": "Atlantis",
+    "city": "Basel",
+    "kind": "concert",
+    "url": "https://eventfrog.ch/de/p/konzerte/latin/loco-escrito-en-familia-tour-2027-basel-7530997994163829811.html",
+    "status": "confirmed",
+    "notes": "En Familia Tour 2027; eventfrog event + stadtkonzerte",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
     "history": []
   },
   {
@@ -560,7 +608,7 @@
     "status": "confirmed",
     "notes": "songkick event page still lists 23.03.2027, no change (venue program only shows to mid-Nov); 'Distance In Static' tour",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
     "history": []
   },
@@ -572,12 +620,28 @@
     "venue": "KiFF",
     "city": "Aarau",
     "kind": "concert",
-    "url": "https://stadtkonzerte.ch/locations/kiff-saal-aarau",
+    "url": "https://www.petzi.ch/de/events/65731-kiff-ruby-haunt/",
     "status": "confirmed",
-    "notes": "KiFF Saal listing, support Honey I'm Home",
+    "notes": "KiFF petzi listing (page 2) has the event page; support Honey I'm Home",
     "first_seen": "2026-10-04T16:56:16+00:00",
-    "last_seen": "2026-10-04T16:56:16+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-04T16:56:16+00:00",
+    "history": []
+  },
+  {
+    "id": "4971631|papiersaal|2027-03-25",
+    "artist_id": 4971631,
+    "artist_name": "Loco Escrito",
+    "date": "2027-03-25",
+    "venue": "Papiersaal",
+    "city": "Zürich",
+    "kind": "concert",
+    "url": "https://www.ticketcorner.ch/noapp/event/loco-escrito-papiersaal-sihlcity-22456010/",
+    "status": "confirmed",
+    "notes": "ticketcorner event (Papiersaal Sihlcity) + stadtkonzerte",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
     "history": []
   },
   {
@@ -608,7 +672,7 @@
     "status": "confirmed",
     "notes": "Listed on the venue calendar: Jordan Rakei",
     "first_seen": "2026-10-26T09:25:48+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-10-26T09:25:48+00:00",
     "history": []
   },
@@ -624,7 +688,7 @@
     "status": "confirmed",
     "notes": "Mokka program: Fai Baba + Domi Chansorn; also stadtkonzerte /konzertnews",
     "first_seen": "2026-11-09T06:59:55+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-11-09T06:59:55+00:00",
     "history": []
   },
@@ -640,8 +704,56 @@
     "status": "confirmed",
     "notes": "Kaserne program: Jule X with Astro Burger, ANRU & areem (Vokuhila Mafia), 20:00; date pinned via the calendar's date filter (only 17.04 lists it)",
     "first_seen": "2026-11-02T09:50:32+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-11-02T09:50:32+00:00",
+    "history": []
+  },
+  {
+    "id": "4971631|muhle hunziken|2027-04-24",
+    "artist_id": 4971631,
+    "artist_name": "Loco Escrito",
+    "date": "2027-04-24",
+    "venue": "Mühle Hunziken",
+    "city": "Rubigen",
+    "kind": "concert",
+    "url": "https://muehlehunziken.ch/programm/loco-escrito-2027-04-24",
+    "status": "confirmed",
+    "notes": "Mühle Hunziken program; second night 25.04",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
+    "history": []
+  },
+  {
+    "id": "4971631|muhle hunziken|2027-04-25",
+    "artist_id": 4971631,
+    "artist_name": "Loco Escrito",
+    "date": "2027-04-25",
+    "venue": "Mühle Hunziken",
+    "city": "Rubigen",
+    "kind": "concert",
+    "url": "https://muehlehunziken.ch/programm/loco-escrito-2027-04-25",
+    "status": "confirmed",
+    "notes": "Mühle Hunziken program; second night",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
+    "history": []
+  },
+  {
+    "id": "3879701|salzhaus|2027-05-01",
+    "artist_id": 3879701,
+    "artist_name": "Quicksand",
+    "date": "2027-05-01",
+    "venue": "Salzhaus",
+    "city": "Winterthur",
+    "kind": "concert",
+    "url": "https://www.salzhaus.ch/de/programm/11489/Quicksand-US",
+    "status": "confirmed",
+    "notes": "Salzhaus program: Quicksand (US) + stadtkonzerte",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
     "history": []
   },
   {
@@ -656,8 +768,24 @@
     "status": "confirmed",
     "notes": "ticketcorner event page (Club Exil, CHF 39.80) + stadtkonzerte; Exil's own site refuses automated reading",
     "first_seen": "2026-11-23T06:58:58+00:00",
-    "last_seen": "2026-11-23T06:58:58+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
     "last_changed": "2026-11-23T06:58:58+00:00",
+    "history": []
+  },
+  {
+    "id": "7262284|hallenstadion|2027-05-27",
+    "artist_id": 7262284,
+    "artist_name": "Ravyn Lenae",
+    "date": "2027-05-27",
+    "venue": "Hallenstadion",
+    "city": "Zürich",
+    "kind": "concert",
+    "url": "https://app.songkick.com/concerts/43391457-sombr-at-hallenstadion",
+    "status": "confirmed",
+    "notes": "Support slot: songkick event lists sombr with Ravyn Lenae and Jessie Mazin",
+    "first_seen": "2026-11-30T06:59:32+00:00",
+    "last_seen": "2026-11-30T06:59:32+00:00",
+    "last_changed": "2026-11-30T06:59:32+00:00",
     "history": []
   }
 ]

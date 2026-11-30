@@ -18,14 +18,14 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://app.songkick.com/venues/49813-xtra/calendar",
-    "notes": "Use app.songkick.com venue calendar (id 49813; full list to May, worked 2026-11-23). Own site https://www.x-tra.ch/en/program/ shows only ~1 week (9 items, has 'More' link) incl. Musikcafe shows and Montell Fish (not on songkick); fetch it too."
+    "notes": "Use app.songkick.com venue calendar (id 49813; full list to May, worked 2026-11-30). Own site https://www.x-tra.ch/en/program/ shows only ~1.5 weeks (9 items; 'More' is not a link) incl. Musikcafe shows not on songkick (Kontravoid, City of the Sun, 20 Jahre Kartazoon); fetch it too."
   },
   {
     "name": "Kaufleuten",
     "city": "Zürich",
     "kind": "venue",
     "url": "https://kaufleuten.ch/events/",
-    "notes": "/programm/ returns client error; /events/ has full list"
+    "notes": "/programm/ returns client error; /events/ has full list (concerts + parties + comedy/literature). Some Kaufleuten-promoted shows are at Volkshaus (Ursus & Nadeschkin, Xande de Pilares) or Dynamo (Soft Loft)."
   },
   {
     "name": "Volkshaus Zürich",
@@ -46,7 +46,7 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.dynamo.ch/events-kurse",
-    "notes": "events-kurse page lists concerts (no per-event links) ~5 weeks ahead (to 19.12 on 2026-11-16); skip Resonance Jam Sessions, courses, markets, auditions. Chapo102 29.11 is a Komplex 457 show. Soft Loft 19.12 also appears on Kaufleuten list (it's at Dynamo)."
+    "notes": "events-kurse page lists concerts (no per-event links) ~3 weeks ahead (to 20.12 on 2026-11-30); skip Resonance Jam Sessions, courses, markets, auditions. Soft Loft 19.12 also appears on Kaufleuten list (it's at Dynamo)."
   },
   {
     "name": "Rote Fabrik",
@@ -88,7 +88,7 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.moods.ch/programm",
-    "notes": "/programm shows only ~30 days (to 2026-12-22 on 2026-11-23 run); ?page=2 returns the same 30 days; 'Ganzes Programm laden' has no URL; programme PDF link fails to fetch. Excludes cancelled shows marked 'Abgesagt'."
+    "notes": "/programm shows only ~30 days (to 2026-12-30 on 2026-11-30 run); ?page=2 returns the same 30 days; 'Ganzes Programm laden' has no URL; programme PDF link fails to fetch. Excludes cancelled shows marked 'Abgesagt'."
   },
   {
     "name": "Stall 6",
@@ -179,7 +179,7 @@
     "city": "Basel",
     "kind": "venue",
     "url": "https://atlantis-basel.ch/musik-kultur/",
-    "notes": "calendar partly JS-loaded ('Loading...'); list read fine but may be incomplete"
+    "notes": "calendar partly JS-loaded ('Loading...'); 2026-11-30 run: fetch returned server error"
   },
   {
     "name": "Gannet",
@@ -249,7 +249,7 @@
     "city": "Kriens",
     "kind": "venue",
     "url": "https://www.sudpol.ch/programm",
-    "notes": "sudpol.ch now serves a bot-verification page ('Please wait while your request is being verified') to WebFetch, also for ?year=2027. Fallback: stadtkonzerte.ch/locations/sudpol-kriens (concerts only, partial, artist links not event links). Old: full program on one page per year (?year=2027), category labels in listing."
+    "notes": "sudpol.ch serves a bot-verification page to WebFetch (also ?year=2027); use stadtkonzerte.ch/locations/sudpol-kriens directly (concerts only, partial, artist links not event links). Original: https://www.sudpol.ch/programm"
   },
   {
     "name": "KKL Luzern",
@@ -291,14 +291,14 @@
     "city": "Aarau",
     "kind": "venue",
     "url": "https://www.petzi.ch/de/organiser/5/",
-    "notes": "Own site blocks automated reading. As of 2026-11-23 both the base petzi organiser page and ?page=2 return the same 24 upcoming events (page 2 no longer adds anything). Still gap 2027-01-10..03-10 and nothing after 2027-04-23. Ruby Haunt 2027-03-24 not on petzi as of 2026-11-23."
+    "notes": "Own site blocks automated reading. As of 2026-11-30 base petzi page shows past+upcoming to 2027-04-23 (with gap 2027-01-10..03-10); ?page=2 now adds new events (Futterfabrik finale 01-07..09, BLUAI, Honahlei, Ruby Haunt 2027-03-24, KIFF ON 04-02..04, EAZ & Xen, Alberta Cross). Always read ?page=2. Nothing after 2027-04-23 yet."
   },
   {
     "name": "Kulturfabrik Kofmehl",
     "city": "Solothurn",
     "kind": "venue",
     "url": "https://kofmehl.net/programm/",
-    "notes": "/programm/0/ shows Fabrikgeflüster news; /programm/ is the full calendar (no years shown, no event types; lots of comedy - filter by name). Blue Monday entries (bluemonday-N) are concerts. 2026-11-23: WebFetch got only a bot-verification page ('Please wait while your request is being verified'); consider petzi or another source."
+    "notes": "/programm/0/ shows Fabrikgeflüster news; /programm/ is the full calendar (no years shown, no event types; lots of comedy - filter by name). Blue Monday entries (bluemonday-N) are concerts. 2026-11-23 bot-verification page, but 2026-11-30 WebFetch read it fine (63 entries to 2027-11)."
   },
   {
     "name": "Kulturhalle Sägegasse",
@@ -319,7 +319,7 @@
     "city": "Zug",
     "kind": "venue",
     "url": "https://galvanik-zug.ch/programm/",
-    "notes": "many comedy/party events, filter to concerts. 2026-11-23: WebFetch got only a bot-verification page ('One moment, please...'); find an alternative source (e.g. petzi organiser page)."
+    "notes": "many comedy/party events, filter to concerts. 2026-11-23 bot-verification page, but 2026-11-30 WebFetch read it fine; page shows year headings and type labels (Live/Party/Comedy/anderes)."
   },
   {
     "name": "Mokka",
@@ -347,7 +347,7 @@
     "city": "Biel/Bienne",
     "kind": "venue",
     "url": "https://www.petzi.ch/de/organiser/200/",
-    "notes": "KartellCulturel (Le Singe) petzi organiser page; base page shows 54 entries ending 2027-02-13 then 'Mehr laden'. As of 2026-11-23 ?page=2 returned only Lovebugs 2027-11-27; Traktorkestar 2027-04-30 (seen earlier) no longer appears, so 2027-02-14..2027-11 is not covered. Many comedy/cabaret/readings: filter (Judith Bach, Jess Jochimsen, Valerio Moser, Simon Chen, Patti Basler, Sven Ivanic, Renato Kaiser)."
+    "notes": "KartellCulturel (Le Singe) petzi organiser page; base page shows 54 entries ending 2027-02-13. As of 2026-11-30 ?page=2 returns 50 entries 2026-12-04..2028-01-28 (covers Feb-May 2027 again, incl. Traktorkestar 2027-04-30). Always read ?page=2. Many comedy/cabaret/readings: filter (Judith Bach, Jess Jochimsen, Valerio Moser, Simon Chen, Patti Basler, Sven Ivanic, Renato Kaiser, Ohne Rolf)."
   },
   {
     "name": "Neubad Luzern",
@@ -438,7 +438,7 @@
     "city": "Zermatt",
     "kind": "openair",
     "url": "https://zermatt-unplugged.ch/en/program/",
-    "notes": "6-10 Apr 2027 confirmed; program page (checked 2026-11-23) still has no lineup: says line-up announced on 3 Dec, 48h pre-sale from 14 Dec. Recheck after 3 Dec 2026."
+    "notes": "6-10 Apr 2027 confirmed; program page (checked 2026-11-30) still has no lineup: says line-up announced on 3 Dec, 48h pre-sale from 14 Dec. Recheck after 3 Dec 2026."
   },
   {
     "name": "Heitere Open Air",
