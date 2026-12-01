@@ -2449,6 +2449,29 @@
       "indie rock"
     ]
   },
+  "18891802": {
+    "active": "2020-",
+    "bio": "Snõõper is a Nashville punk band led by Blair Tramel and Connor Cummins, who started recording together during the 2020 lockdown and grew from the local DIY scene into an international underground favourite. Known for fast, bratty, scrappy punk and handmade props and puppets on stage, they followed their debut Super Snõõper (2023) with the bolder, catchier Worldwide.",
+    "confidence": "high",
+    "genres": [
+      "punk"
+    ],
+    "name": "Snõõper",
+    "note": "Super Snõõper title/year from general knowledge, not from the Tidal bio.",
+    "origin": {
+      "city": "Nashville",
+      "country": "US"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "garage punk",
+      "art punk",
+      "punk rock"
+    ]
+  },
   "19151": {
     "active": "1993-2022",
     "bio": "Formed in Duluth, Minnesota in 1993, Low became the defining slowcore band: spare, hushed and hypnotic. Later work grew more experimental, notably Double Negative (2018) and HEY WHAT (2021).",
@@ -2494,6 +2517,31 @@
       "instrumental hip hop",
       "jazz rap",
       "boom bap"
+    ]
+  },
+  "19359095": {
+    "active": "2019-",
+    "bio": "julie are a trio from Orange County, Los Angeles area (Keyan Pourzand, Alex Brady, Dillon Lee) who formed straight out of high school and play an urgent, noisy take on shoegaze, trading boy-girl vocals over fuzzy, grunge-weighted guitars. Their 2020 single \"flutter\" went viral, followed by the EP pushing daisies (2021) and their Atlantic debut album my anti-aircraft friend (2024).",
+    "confidence": "high",
+    "genres": [
+      "rock",
+      "indie"
+    ],
+    "name": "julie",
+    "note": "Active start year approximate (debut single early 2020).",
+    "origin": {
+      "city": "Los Angeles",
+      "country": "US"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "shoegaze",
+      "noise rock",
+      "grunge",
+      "noise pop"
     ]
   },
   "1936": {
@@ -3518,6 +3566,32 @@
       "electropop"
     ]
   },
+  "28053177": {
+    "active": "",
+    "bio": "Gurriers are a Dublin post-punk band fronted by Dan Hoff, whose loud, tense songs dig into what it means to be young in Ireland today. Their debut album Come and See (2024) was widely praised, and the follow-up Nobody's Coming To Save You, produced by IDLES' Mark Bowen and Loren Humphrey and mixed by John Congleton, pushed their basement-venue intensity to a bigger, more dynamic scale.",
+    "confidence": "high",
+    "genres": [
+      "punk",
+      "rock"
+    ],
+    "name": "Gurriers",
+    "note": "Formation year not verified; active left blank.",
+    "origin": {
+      "city": "Dublin",
+      "country": "IE"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "tidal",
+      "https://www.irishtimes.com/culture/music/review/2024/09/19/gurriers-come-and-see-debut-album-agitates-in-all-the-right-ways",
+      "https://crackmagazine.net/article/profiles/gurriers/2"
+    ],
+    "styles": [
+      "post-punk",
+      "noise rock",
+      "post-punk revival"
+    ]
+  },
   "28101": {
     "active": "1987-1993, 2008-",
     "bio": "Reading shoegaze band that began as a drony space rock act playing with Spacemen 3 and then moved toward dance-influenced guitar pop. Their early 90s peak includes the album Whirlpool (1991); they reformed in the late 2010s and released The Oregon Trail (2019).",
@@ -4206,6 +4280,30 @@
       "grunge",
       "riot grrrl",
       "punk rock"
+    ]
+  },
+  "3503597": {
+    "active": "1988-2020",
+    "bio": "MF DOOM (Daniel Dumile, 1971-2020) was a London-born, New York-raised rapper and producer who first recorded as Zev Love X in K.M.D. before reinventing himself in 1999 behind a metal mask as a comic-book supervillain. His dense, playful rhymes and chopped, sample-heavy beats made him an underground hip hop icon, with key records including Operation: Doomsday (1999), Madvillainy with Madlib (2004) and Mm..Food (2004). He died in October 2020.",
+    "confidence": "high",
+    "genres": [
+      "hip hop"
+    ],
+    "name": "MF DOOM",
+    "note": "Deceased (2020); no future shows possible.",
+    "origin": {
+      "city": "Long Island, New York",
+      "country": "US"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "alternative hip hop",
+      "underground hip hop",
+      "east coast hip hop",
+      "jazz rap"
     ]
   },
   "3503611": {
@@ -8603,6 +8701,30 @@
       "indie rock"
     ]
   },
+  "41434166": {
+    "active": "2020-",
+    "bio": "Fat Dog are a South London band started by Joe Love in 2020 as an outlet for lockdown frustration, turning his bedroom electronic tracks into a full live act known for chaotic, costumed shows. Mixing punk energy with techno and rave, they signed to Domino in 2023 before releasing anything, broke out with the seven-minute single \"King of the Slugs\", and released their debut album WOOF. in 2024, co-produced by James Ford.",
+    "confidence": "high",
+    "genres": [
+      "punk",
+      "electronic"
+    ],
+    "name": "Fat Dog",
+    "origin": {
+      "city": "London",
+      "country": "GB"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "dance-punk",
+      "post-punk",
+      "electropunk",
+      "techno"
+    ]
+  },
   "4143898": {
     "active": "1996-2010",
     "bio": "Seba Jun, a Japanese producer from Tokyo who defined jazz-infused hip hop, best known for Metaphorical Music (2003), Modal Soul (2005) and the Samurai Champloo soundtrack work. He died in a 2010 car accident.",
@@ -9530,6 +9652,31 @@
       "math rock",
       "progressive rock",
       "post-hardcore"
+    ]
+  },
+  "46086232": {
+    "active": "2024-",
+    "bio": "Slowwves is a trio from Bangkok, Thailand, started by guitarist Peem and vocalist Jill and later joined by drummer Jum. They play slow, hazy alternative rock between slowcore and shoegaze, debuting with the single \"Anywhere Else\" in March 2024 and following with singles such as \"SWS\" and \"Evangeline\" and the 2025 release Perfect Evasion.",
+    "confidence": "medium",
+    "genres": [
+      "rock",
+      "indie"
+    ],
+    "name": "Slowwves",
+    "note": "No Tidal bio; pieced together from a small blog profile.",
+    "origin": {
+      "city": "Bangkok",
+      "country": "TH"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "https://www.therealcosmos.com/?p=6780",
+      "https://www.last.fm/music/Slowwves/SWS"
+    ],
+    "styles": [
+      "slowcore",
+      "shoegaze",
+      "alternative rock"
     ]
   },
   "4611746": {
@@ -14312,6 +14459,28 @@
       "psychedelic pop"
     ]
   },
+  "78565908": {
+    "active": "2026-",
+    "bio": "nowhere else to be is a Montreal indie rock band led by Oscar Louis and Chris Vincent, with very little online presence. Through 2026 they put out a run of singles including \"hanna\", \"margins of a scene\" and \"brother bear\" on Rose Garden, ahead of a 15-track self-titled debut album due on 4 December 2026.",
+    "confidence": "medium",
+    "genres": [
+      "indie",
+      "rock"
+    ],
+    "name": "nowhere else to be",
+    "note": "No Tidal bio; single Stereogum source. Active start is first-release year, formation date unknown.",
+    "origin": {
+      "city": "Montreal",
+      "country": "CA"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "https://stereogum.com/2515773/nowhere-else-to-be-announce-self-titled-debut-album-r1-ripples/music"
+    ],
+    "styles": [
+      "indie rock"
+    ]
+  },
   "7890474": {
     "active": "2016-",
     "bio": "Los Angeles duo Mica Tenenbaum and Matthew Lewin making quirky, left-field synth-pop with early-2000s production gloss. Debut Mercurial World (2021) led to the acclaimed Imaginal Disk (2024).",
@@ -15254,6 +15423,30 @@
       "alt-pop",
       "electropop",
       "neo-soul"
+    ]
+  },
+  "85742448": {
+    "active": "c. 2023-",
+    "bio": "Crate is a Brooklyn, New York four-piece built around songwriters Cody Hudgins and Ezra Engler, with Henry Smith on guitar and Juan Angulo on drums. After about three years of work in apartments and practice spaces, they signed to Good English Records and released their self-titled debut album in November 2026, co-produced with TJ Freda of Gift.",
+    "confidence": "medium",
+    "genres": [
+      "rock",
+      "indie"
+    ],
+    "name": "Crate",
+    "note": "No Tidal bio; identified via 2026 press. Styles inferred from shoegaze-related search hits and the Gift link, not stated explicitly; no Tidal hints to confirm this is the same Crate.",
+    "origin": {
+      "city": "New York",
+      "country": "US"
+    },
+    "researched_at": "2026-12-01",
+    "sources": [
+      "https://www.thelineofbestfit.com/news/new-york-band-crate-sign-to-good-english-records-and-announce-self-titled-debut-album",
+      "https://stereogum.com/2516498/crate-crushed-to-nothing/music"
+    ],
+    "styles": [
+      "indie rock",
+      "shoegaze"
     ]
   },
   "8595878": {

@@ -63,6 +63,8 @@ def norm(text: str) -> str:
     """Lowercase, strip accents and punctuation: 'Sigur Rós' -> 'sigur ros'."""
     text = unicodedata.normalize("NFKD", text or "")
     text = "".join(c for c in text if not unicodedata.combining(c))
+    # Letters NFKD can't split into base + accent (Turkish ı, Nordic ø/æ, German ß, ...).
+    text = text.translate(str.maketrans({"ı": "i", "ø": "o", "Ø": "o", "æ": "ae", "Æ": "ae", "ß": "ss", "đ": "d", "Đ": "d", "ł": "l", "Ł": "l"}))
     text = text.lower().replace("&", " and ").replace("$", "s")
     return re.sub(r"[^a-z0-9]+", " ", text).strip()
 

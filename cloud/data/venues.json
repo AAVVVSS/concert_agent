@@ -53,7 +53,7 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://rotefabrik.ch/programm",
-    "notes": "Calendar JS-only (confirmed 2026-11-02); no API/ICS/petzi link in HTML; petzi organiser id unknown"
+    "notes": "Calendar JS-only (confirmed 2026-11-02); no API/ICS/petzi link in HTML; petzi organiser id unknown Its shows have petzi event pages (e.g. /de/events/64639-rote-fabrik-emma-ruth-rundle/); use the 'Weitere Veranstaltungen von' link there to get the organiser id."
   },
   {
     "name": "Mascotte",

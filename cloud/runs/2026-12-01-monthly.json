@@ -1,0 +1,72 @@
+{
+  "kind": "monthly",
+  "ran_at": "2026-12-01T07:41:01+00:00",
+  "findings": 32,
+  "new": [
+    {
+      "id": "8792178|kammgarn|2027-01-23",
+      "artist_id": 8792178,
+      "artist_name": "Altin Gün",
+      "date": "2027-01-23",
+      "venue": "Kammgarn",
+      "city": "Schaffhausen",
+      "kind": "concert",
+      "url": "https://www.petzi.ch/de/events/65225-kammgarn-altn-gun-nltr/",
+      "status": "confirmed",
+      "notes": "Kammgarn petzi listing + guidle: Garip Tour, 20:00",
+      "first_seen": "2026-12-01T07:41:01+00:00",
+      "last_seen": "2026-12-01T07:41:01+00:00",
+      "last_changed": "2026-12-01T07:41:01+00:00",
+      "history": []
+    },
+    {
+      "id": "7563521|dynamo|2027-03-03",
+      "artist_id": 7563521,
+      "artist_name": "Cleopatrick",
+      "date": "2027-03-03",
+      "venue": "Dynamo",
+      "city": "Zürich",
+      "kind": "concert",
+      "url": "https://www.shazam.com/event/19490ec1-6da0-4bdf-9672-8d88722b7c60",
+      "status": "confirmed",
+      "notes": "Shazam/Bandsintown event page for the 2027 Europe tour (Munich 2.3., Cologne 5.3. on regioactive); Dynamo's calendar doesn't reach March yet",
+      "first_seen": "2026-12-01T07:41:01+00:00",
+      "last_seen": "2026-12-01T07:41:01+00:00",
+      "last_changed": "2026-12-01T07:41:01+00:00",
+      "history": []
+    }
+  ],
+  "changed": [
+    {
+      "id": "5552323|rote fabrik clubraum|2027-03-31",
+      "artist_id": 5552323,
+      "artist_name": "Emma Ruth Rundle",
+      "date": "2027-03-31",
+      "venue": "Rote Fabrik (Clubraum)",
+      "city": "Zürich",
+      "kind": "concert",
+      "url": "https://www.petzi.ch/de/events/64639-rote-fabrik-emma-ruth-rundle/",
+      "status": "confirmed",
+      "notes": "petzi ticket page: Wed 31.03.2027, Clubraum, 20:00; also stadtkonzerte",
+      "first_seen": "2026-10-04T16:56:16+00:00",
+      "last_seen": "2026-12-01T07:41:01+00:00",
+      "last_changed": "2026-12-01T07:41:01+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T07:41:01+00:00",
+          "field": "status",
+          "old": "tentative",
+          "new": "confirmed"
+        }
+      ],
+      "changes": [
+        {
+          "field": "status",
+          "old": "tentative",
+          "new": "confirmed"
+        }
+      ]
+    }
+  ],
+  "message": "2 new, 1 changed: Altin Gün Kammgarn Sat 23 Jan; Cleopatrick Dynamo Wed 3 Mar; Emma Ruth Rundle status changed"
+}
