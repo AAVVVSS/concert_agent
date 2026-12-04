@@ -1,0 +1,658 @@
+{
+  "coming": [
+    {
+      "artist": "Four Tet",
+      "artist_id": "3520717",
+      "artists": [
+        "Four Tet"
+      ],
+      "cover": "https://resources.tidal.com/images/b6fddc2e/c34e/4a9a/a4ae/21a9d5ec5a33/320x320.jpg",
+      "explicit": false,
+      "id": "585094784",
+      "kind": "Album",
+      "release_date": "2026-12-11",
+      "title": "Ringer LP",
+      "tracks": 6,
+      "url": "https://tidal.com/album/585094784"
+    }
+  ],
+  "date": "2026-12-04",
+  "failed": [],
+  "favorites": 704,
+  "first_run": false,
+  "new": [
+    {
+      "artist": "Yellow Days",
+      "artist_id": "8191121",
+      "artists": [
+        "Yellow Days"
+      ],
+      "cover": "https://resources.tidal.com/images/91c11391/c44f/4667/948d/d36316f7b1e7/320x320.jpg",
+      "explicit": false,
+      "id": "578581626",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Merry Christmas My Love",
+      "tracks": 3,
+      "url": "https://tidal.com/album/578581626"
+    },
+    {
+      "artist": "Utro",
+      "artist_id": "3860530",
+      "artists": [
+        "Unplaged",
+        "Utro"
+      ],
+      "cover": "https://resources.tidal.com/images/58339759/d6f5/4bc6/a29e/7abe76dc6485/320x320.jpg",
+      "explicit": true,
+      "id": "581156511",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Догорай (Remix)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/581156511"
+    },
+    {
+      "artist": "The Decemberists",
+      "artist_id": "27309",
+      "artists": [
+        "The Decemberists"
+      ],
+      "cover": "https://resources.tidal.com/images/adec7038/e42c/4bab/9363/7e45eaf014ad/320x320.jpg",
+      "explicit": false,
+      "id": "582815470",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Alexandra's Lullaby (Down in the Valley) (Extended Version)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582815470"
+    },
+    {
+      "artist": "SXMPRA",
+      "artist_id": "20401509",
+      "artists": [
+        "1nonly",
+        "SXMPRA"
+      ],
+      "cover": "https://resources.tidal.com/images/0bca2c96/e818/43fa/b698/adbcdca1fb59/320x320.jpg",
+      "explicit": false,
+      "id": "580465195",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "SOUL TRAPPED",
+      "tracks": 1,
+      "url": "https://tidal.com/album/580465195"
+    },
+    {
+      "artist": "Sofía Gabanna",
+      "artist_id": "16127746",
+      "artists": [
+        "Sofía Gabanna",
+        "Nudo Music"
+      ],
+      "cover": "https://resources.tidal.com/images/c2d449c8/9ad1/4538/957a/723f7fd8051b/320x320.jpg",
+      "explicit": false,
+      "id": "582232553",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "BOXEO Y MELODRAMA",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582232553"
+    },
+    {
+      "artist": "Red Leather",
+      "artist_id": "32251676",
+      "artists": [
+        "Red Leather",
+        "honestav"
+      ],
+      "cover": "https://resources.tidal.com/images/fecd9c7f/d8ef/4f82/894c/3d553f21af22/320x320.jpg",
+      "explicit": true,
+      "id": "579771589",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "LAST CALL (with honestav)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/579771589"
+    },
+    {
+      "artist": "Pink Skies",
+      "artist_id": "8904809",
+      "artists": [
+        "Pink Skies"
+      ],
+      "cover": "https://resources.tidal.com/images/1c621ccf/d91d/4656/a86b/626d7f19b500/320x320.jpg",
+      "explicit": false,
+      "id": "574006340",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Forever Young",
+      "tracks": 1,
+      "url": "https://tidal.com/album/574006340"
+    },
+    {
+      "artist": "Peder B. Helland",
+      "artist_id": "6687095",
+      "artists": [
+        "Peder B. Helland"
+      ],
+      "cover": "https://resources.tidal.com/images/83f00a23/9775/491d/a01e/34919b50ddaf/320x320.jpg",
+      "explicit": false,
+      "id": "585027796",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Enchanted Forest (Instrumental Version)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/585027796"
+    },
+    {
+      "artist": "nowhere else to be",
+      "artist_id": "78565908",
+      "artists": [
+        "nowhere else to be"
+      ],
+      "cover": "https://resources.tidal.com/images/53b9383b/7516/402a/90a8/2f3421d9bcfa/320x320.jpg",
+      "explicit": true,
+      "id": "566352889",
+      "kind": "Album",
+      "release_date": "2026-12-04",
+      "title": "nowhere else to be",
+      "tracks": 15,
+      "url": "https://tidal.com/album/566352889"
+    },
+    {
+      "artist": "Nora En Pure",
+      "artist_id": "3707455",
+      "artists": [
+        "Nora En Pure"
+      ],
+      "cover": "https://resources.tidal.com/images/2db3b297/0a46/41bd/b654/496ba8f4b44d/320x320.jpg",
+      "explicit": false,
+      "id": "577650449",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Eruption",
+      "tracks": 2,
+      "url": "https://tidal.com/album/577650449"
+    },
+    {
+      "artist": "Morcheeba",
+      "artist_id": "12034",
+      "artists": [
+        "Morcheeba"
+      ],
+      "cover": "https://resources.tidal.com/images/327181c6/fa48/4979/bd2e/b9c5ebe668fc/320x320.jpg",
+      "explicit": false,
+      "id": "583937314",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Call For Love (Mophono Remix)",
+      "tracks": 2,
+      "url": "https://tidal.com/album/583937314"
+    },
+    {
+      "artist": "Lana Del Rey",
+      "artist_id": "4099308",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "cover": "https://resources.tidal.com/images/dd75cbcb/f37a/4871/9299/517f97f2500b/320x320.jpg",
+      "explicit": false,
+      "id": "584179786",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Calico Christmas",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584179786"
+    },
+    {
+      "artist": "King Gizzard & The Lizard Wizard",
+      "artist_id": "5336235",
+      "artists": [
+        "King Gizzard & The Lizard Wizard"
+      ],
+      "cover": "https://resources.tidal.com/images/38e02075/93b9/4436/9987/df188a266acf/320x320.jpg",
+      "explicit": true,
+      "id": "584118907",
+      "kind": "Album",
+      "release_date": "2026-12-04",
+      "title": "Entropy",
+      "tracks": 8,
+      "url": "https://tidal.com/album/584118907"
+    },
+    {
+      "artist": "Jule X",
+      "artist_id": "16617727",
+      "artists": [
+        "Jule X"
+      ],
+      "cover": "https://resources.tidal.com/images/a59a5654/860e/4fc6/9132/93a232d9c58d/320x320.jpg",
+      "explicit": false,
+      "id": "582304516",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Du & ig Bebe",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582304516"
+    },
+    {
+      "artist": "God is an Astronaut",
+      "artist_id": "3931868",
+      "artists": [
+        "God is an Astronaut"
+      ],
+      "cover": "https://resources.tidal.com/images/182ecb15/ca52/4b60/962f/b8dacc4de7f9/320x320.jpg",
+      "explicit": false,
+      "id": "579899313",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Dreamless",
+      "tracks": 2,
+      "url": "https://tidal.com/album/579899313"
+    },
+    {
+      "artist": "Dounia",
+      "artist_id": "8434703",
+      "artists": [
+        "Dounia"
+      ],
+      "cover": "https://resources.tidal.com/images/f01ca840/2830/488a/a789/690b17baf6db/320x320.jpg",
+      "explicit": true,
+      "id": "584857123",
+      "kind": "EP",
+      "release_date": "2026-12-04",
+      "title": "@richlonelygirl888",
+      "tracks": 6,
+      "url": "https://tidal.com/album/584857123"
+    },
+    {
+      "artist": "Dounia",
+      "artist_id": "8434703",
+      "artists": [
+        "Dounia"
+      ],
+      "cover": "https://resources.tidal.com/images/b7cf734b/fa5d/4cac/a802/adb0911f7f28/320x320.jpg",
+      "explicit": true,
+      "id": "584858485",
+      "kind": "EP",
+      "release_date": "2026-12-04",
+      "title": "@champagnebaby",
+      "tracks": 6,
+      "url": "https://tidal.com/album/584858485"
+    },
+    {
+      "artist": "Baby Keem",
+      "artist_id": "10108270",
+      "artists": [
+        "The Martinez Brothers",
+        "Baby Keem"
+      ],
+      "cover": "https://resources.tidal.com/images/38d26b16/1557/4e2b/b79d/58bca695734d/320x320.jpg",
+      "explicit": false,
+      "id": "579683061",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Midnight Drill",
+      "tracks": 1,
+      "url": "https://tidal.com/album/579683061"
+    },
+    {
+      "artist": "Asteroid",
+      "artist_id": "3685562",
+      "artists": [
+        "Asteroid"
+      ],
+      "cover": "https://resources.tidal.com/images/27c104f7/e3fe/405b/b845/d305b684cb11/320x320.jpg",
+      "explicit": false,
+      "id": "584169717",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "Turning Point",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584169717"
+    },
+    {
+      "artist": "Tokischa",
+      "artist_id": "10108090",
+      "artists": [
+        "Noise Mafia",
+        "PETERBLUE",
+        "Tokischa"
+      ],
+      "cover": "https://resources.tidal.com/images/09277b3d/b1f7/472a/8555/1dd7351f82d7/320x320.jpg",
+      "explicit": true,
+      "id": "581038989",
+      "kind": "Single",
+      "release_date": "2026-12-03",
+      "title": "Miami Remix (Vice City)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/581038989"
+    },
+    {
+      "artist": "Portugal. The Man",
+      "artist_id": "3923470",
+      "artists": [
+        "Zoé",
+        "Portugal. The Man"
+      ],
+      "cover": "https://resources.tidal.com/images/3a52211c/a56b/4e1c/ab28/c859750ad775/320x320.jpg",
+      "explicit": false,
+      "id": "575792044",
+      "kind": "Single",
+      "release_date": "2026-12-03",
+      "title": "Human Space Volt",
+      "tracks": 2,
+      "url": "https://tidal.com/album/575792044"
+    },
+    {
+      "artist": "Pink Floyd",
+      "artist_id": "9706",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "cover": "https://resources.tidal.com/images/7c7ca3f0/01e4/4ca5/979b/1f1d18d25bb2/320x320.jpg",
+      "explicit": false,
+      "id": "582503019",
+      "kind": "Single",
+      "release_date": "2026-12-03",
+      "title": "Dogs (Early Version Rough Mix)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582503019"
+    },
+    {
+      "artist": "Niko Rubio",
+      "artist_id": "9231923",
+      "artists": [
+        "Niko Rubio",
+        "Yuki Chiba"
+      ],
+      "cover": "https://resources.tidal.com/images/2dd0ac0c/792d/4c91/8b12/3ee24b94ae40/320x320.jpg",
+      "explicit": false,
+      "id": "582386201",
+      "kind": "Single",
+      "release_date": "2026-12-03",
+      "title": "tokyo (with Yuki Chiba)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582386201"
+    },
+    {
+      "artist": "Kevin Morby",
+      "artist_id": "5188920",
+      "artists": [
+        "Waxahatchee",
+        "Kevin Morby"
+      ],
+      "cover": "https://resources.tidal.com/images/9908a4ae/4855/4b32/b1c6/2e8fa67b90b4/320x320.jpg",
+      "explicit": false,
+      "id": "578973212",
+      "kind": "Single",
+      "release_date": "2026-12-03",
+      "title": "South On 35",
+      "tracks": 1,
+      "url": "https://tidal.com/album/578973212"
+    },
+    {
+      "artist": "KAROL G",
+      "artist_id": "5237820",
+      "artists": [
+        "KAROL G",
+        "La Obsesion"
+      ],
+      "cover": "https://resources.tidal.com/images/c603ef62/d045/4a45/af85/c3191531db89/320x320.jpg",
+      "explicit": true,
+      "id": "584898709",
+      "kind": "Single",
+      "release_date": "2026-12-03",
+      "title": "altafarra_remix",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584898709"
+    },
+    {
+      "artist": "Helado Negro",
+      "artist_id": "4830250",
+      "artists": [
+        "Helado Negro",
+        "Sō Percussion"
+      ],
+      "cover": "https://resources.tidal.com/images/70b8bce9/180d/469f/9184/92e71732fb69/320x320.jpg",
+      "explicit": false,
+      "id": "574801815",
+      "kind": "Single",
+      "release_date": "2026-12-03",
+      "title": "Mind Moves On",
+      "tracks": 1,
+      "url": "https://tidal.com/album/574801815"
+    },
+    {
+      "artist": "Pond",
+      "artist_id": "7945551",
+      "artists": [
+        "Pond"
+      ],
+      "cover": "https://resources.tidal.com/images/7ebcc635/269f/457d/8fe8/998c85c4df58/320x320.jpg",
+      "explicit": false,
+      "id": "578494473",
+      "kind": "Single",
+      "release_date": "2026-12-02",
+      "title": "Skyworks (HWLS Remix)",
+      "tracks": 2,
+      "url": "https://tidal.com/album/578494473"
+    },
+    {
+      "artist": "Fat Dog",
+      "artist_id": "41434166",
+      "artists": [
+        "Fat Dog"
+      ],
+      "cover": "https://resources.tidal.com/images/a122110f/52b6/42cf/834f/cb9b9f90c280/320x320.jpg",
+      "explicit": true,
+      "id": "582699712",
+      "kind": "Single",
+      "release_date": "2026-12-02",
+      "title": "Show Me The Way",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582699712"
+    },
+    {
+      "artist": "Death From Above 1979",
+      "artist_id": "15544",
+      "artists": [
+        "Death From Above 1979"
+      ],
+      "cover": "https://resources.tidal.com/images/8d862aa3/8e67/4a59/934f/6aae15ea9ac1/320x320.jpg",
+      "explicit": false,
+      "id": "578231421",
+      "kind": "Single",
+      "release_date": "2026-12-02",
+      "title": "Escape From Steeltown",
+      "tracks": 1,
+      "url": "https://tidal.com/album/578231421"
+    },
+    {
+      "artist": "Cleopatrick",
+      "artist_id": "7563521",
+      "artists": [
+        "Cleopatrick"
+      ],
+      "cover": "https://resources.tidal.com/images/8c3f774c/efbb/4a09/a7a9/e52161a148e3/320x320.jpg",
+      "explicit": false,
+      "id": "580947508",
+      "kind": "Single",
+      "release_date": "2026-12-02",
+      "title": "SHOW LUV",
+      "tracks": 1,
+      "url": "https://tidal.com/album/580947508"
+    },
+    {
+      "artist": "AIM",
+      "artist_id": "3518502",
+      "artists": [
+        "AIM"
+      ],
+      "cover": "https://resources.tidal.com/images/f4ab67b7/8328/4b9a/8816/4a3a990797d1/320x320.jpg",
+      "explicit": true,
+      "id": "581819663",
+      "kind": "Single",
+      "release_date": "2026-12-02",
+      "title": "eyr!",
+      "tracks": 1,
+      "url": "https://tidal.com/album/581819663"
+    },
+    {
+      "artist": "nowhere else to be",
+      "artist_id": "78565908",
+      "artists": [
+        "nowhere else to be"
+      ],
+      "cover": "https://resources.tidal.com/images/20c8e54f/5562/4a98/843b/e639f542ea14/320x320.jpg",
+      "explicit": false,
+      "id": "562341613",
+      "kind": "Single",
+      "release_date": "2026-12-01",
+      "title": "4 it burns you",
+      "tracks": 1,
+      "url": "https://tidal.com/album/562341613"
+    },
+    {
+      "artist": "King Gizzard & The Lizard Wizard",
+      "artist_id": "5336235",
+      "artists": [
+        "King Gizzard & The Lizard Wizard"
+      ],
+      "cover": "https://resources.tidal.com/images/e1836526/201c/4b80/8c8e/c568253dc3ee/320x320.jpg",
+      "explicit": true,
+      "id": "578875971",
+      "kind": "Single",
+      "release_date": "2026-12-01",
+      "title": "Angel",
+      "tracks": 1,
+      "url": "https://tidal.com/album/578875971"
+    },
+    {
+      "artist": "Cloud Nothings",
+      "artist_id": "3753433",
+      "artists": [
+        "Cloud Nothings"
+      ],
+      "cover": "https://resources.tidal.com/images/4d1901d1/2837/4d98/ba38/c38f399268cc/320x320.jpg",
+      "explicit": false,
+      "id": "564437746",
+      "kind": "Single",
+      "release_date": "2026-12-01",
+      "title": "That's Life",
+      "tracks": 2,
+      "url": "https://tidal.com/album/564437746"
+    },
+    {
+      "artist": "Eyedress",
+      "artist_id": "5151716",
+      "artists": [
+        "Eyedress",
+        "Mag!c"
+      ],
+      "cover": "https://resources.tidal.com/images/37e9bc87/99bd/4316/95ed/ca0b5bf0fccb/320x320.jpg",
+      "explicit": false,
+      "id": "584041889",
+      "kind": "Single",
+      "release_date": "2026-11-30",
+      "title": "i don't wanna lose your love",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584041889"
+    },
+    {
+      "artist": "Tricky",
+      "artist_id": "17108759",
+      "artists": [
+        "Tricky"
+      ],
+      "cover": "https://resources.tidal.com/images/b3288a13/a182/494a/8dd0/a092ce1816a6/320x320.jpg",
+      "explicit": true,
+      "id": "582386648",
+      "kind": "Single",
+      "release_date": "2026-11-29",
+      "title": "Methuselah",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582386648"
+    },
+    {
+      "artist": "Niko Rubio",
+      "artist_id": "9231923",
+      "artists": [
+        "Niko Rubio",
+        "COLORS"
+      ],
+      "cover": "https://resources.tidal.com/images/d25c2b08/ef81/4eb6/afd9/0fc4fc0a4195/320x320.jpg",
+      "explicit": false,
+      "id": "582341629",
+      "kind": "Single",
+      "release_date": "2026-11-29",
+      "title": "tokyo - A PERFORMANCE ON COLORS",
+      "tracks": 1,
+      "url": "https://tidal.com/album/582341629"
+    },
+    {
+      "artist": "Mandrake Handshake",
+      "artist_id": "19430419",
+      "artists": [
+        "Mandrake Handshake"
+      ],
+      "cover": "https://resources.tidal.com/images/01412f60/6a59/464b/b425/06733cc0a543/320x320.jpg",
+      "explicit": false,
+      "id": "577370101",
+      "kind": "Single",
+      "release_date": "2026-11-25",
+      "title": "Degrees of Freedom",
+      "tracks": 2,
+      "url": "https://tidal.com/album/577370101"
+    },
+    {
+      "artist": "Asteroid",
+      "artist_id": "3685562",
+      "artists": [
+        "Asteroid"
+      ],
+      "cover": "https://resources.tidal.com/images/c478e319/2df3/4366/bdec/f21ac3b54d02/320x320.jpg",
+      "explicit": false,
+      "id": "584169715",
+      "kind": "Single",
+      "release_date": "2026-11-20",
+      "title": "Youth",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584169715"
+    },
+    {
+      "artist": "100 gecs",
+      "artist_id": "10828611",
+      "artists": [
+        "100 gecs",
+        "Grand Theft Auto VI"
+      ],
+      "cover": "https://resources.tidal.com/images/3359017f/a1c2/466a/b6a7/3da5ac59d2cb/320x320.jpg",
+      "explicit": true,
+      "id": "581033083",
+      "kind": "Single",
+      "release_date": "2026-11-19",
+      "title": "Sensimilla (from GTAVI: The Album)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/581033083"
+    },
+    {
+      "artist": "Black Sea Dahu",
+      "artist_id": "9788049",
+      "artists": [
+        "Black Sea Dahu"
+      ],
+      "cover": "https://resources.tidal.com/images/07d67bc6/1480/49bc/9994/847baf11d7f2/320x320.jpg",
+      "explicit": false,
+      "id": "530316515",
+      "kind": "Single",
+      "release_date": "2026-11-06",
+      "title": "Everything (Acoustic in Zürich)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/530316515"
+    }
+  ],
+  "playlist_url": "https://tidal.com/playlist/7f909003-f4b3-435c-914f-3119365a08ba",
+  "ran_at": "2026-12-04T14:49:04+00:00",
+  "releases_listed": 24849
+}
