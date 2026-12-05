@@ -98,3 +98,51 @@ var igLook = async (tab, shortcode, slides = 1, frames = 4, scale = 0.55, from =
     }
   }
 };
+
+// igScan: look through a video post by seeking and copying frames onto an overlay
+// canvas, then zooming on that canvas. Element screenshots of the <video> itself
+// often come out black, and Instagram pauses playback when the page is hidden, so
+// this never plays the video. Only frames that differ from the last one shown are
+// returned. Call it again with {start: <returned time>, nav: false} to continue.
+// Long talking-head videos still repeat frames: use a larger `every` there.
+async function igScan(tab, code, opt = {}) {
+  const {every = 3, scale = 0.15, nav = true, start = 0, budget = 38000, diff = 25, maxShots = 12} = opt;
+  const t0 = Date.now();
+  if (nav) await tab.page.goto(`https://www.instagram.com/p/${code}/`);
+  await tab.page.waitForFunction(() => { const v = document.querySelector("video"); return v && v.readyState >= 2 && isFinite(v.duration); }, null, {timeout: 10000}).catch(() => {});
+  const d = await tab.page.evaluate((diff) => {
+    const v = document.querySelector("video"); if (!v) return 0; v.muted = true; v.pause();
+    let c = document.getElementById("__cf");
+    if (!c) { c = document.createElement("canvas"); c.id = "__cf"; c.style.cssText = "position:fixed;left:0;top:0;z-index:2147483647;background:#000"; document.body.appendChild(c); }
+    const w = 360, h = Math.round(w * v.videoHeight / v.videoWidth) || 640;
+    c.width = w; c.height = h; c.style.width = w + "px"; c.style.height = h + "px"; c.style.display = "none";
+    window.__sig = null; window.__diff = diff; return v.duration;
+  }, diff);
+  if (!d) { console.log(code, "no video"); return null; }
+  let t = start, shots = 0;
+  for (; t < d && Date.now() - t0 < budget && shots < maxShots; t += every) {
+    const r = await tab.page.evaluate((t) => new Promise(async res => {
+      const v = document.querySelector("video"), c = document.getElementById("__cf"); v.pause();
+      await new Promise(r => { v.addEventListener("seeked", r, {once: true}); v.currentTime = t; setTimeout(r, 3000); });
+      let k = 0; while (v.readyState < 2 && k++ < 20) await new Promise(r => setTimeout(r, 150));
+      await new Promise(r => setTimeout(r, 120));
+      c.getContext("2d").drawImage(v, 0, 0, c.width, c.height);
+      const s = document.createElement("canvas"); s.width = 12; s.height = 20; s.getContext("2d").drawImage(c, 0, 0, 12, 20);
+      const p = s.getContext("2d").getImageData(0, 0, 12, 20).data, sig = [];
+      for (let i = 0; i < p.length; i += 4) sig.push((p[i] + p[i + 1] + p[i + 2]) / 3);
+      let dd = 999;
+      if (window.__sig) { dd = 0; for (let i = 0; i < sig.length; i++) dd += Math.abs(sig[i] - window.__sig[i]); dd /= sig.length; }
+      if (dd >= window.__diff) window.__sig = sig;
+      res({dd, h: c.height});
+    }), t);
+    if (r.dd >= diff) {
+      await tab.page.evaluate(() => { document.getElementById("__cf").style.display = "block"; });
+      await tab.zoom([0, 0, 360, r.h], {scale});
+      await tab.page.evaluate(() => { document.getElementById("__cf").style.display = "none"; });
+      shots++;
+    }
+  }
+  await tab.page.evaluate(() => document.getElementById("__cf")?.remove());
+  console.log(code, "dur", Math.round(d), "next", t.toFixed(1), "shots", shots);
+  return t < d ? t : null;
+}
