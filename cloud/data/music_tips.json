@@ -1,5 +1,16 @@
 {
   "albums": {
+    "101349508": {
+      "added": "2026-12-05",
+      "artist": "Sigur Rós",
+      "bucket": "Post-rock & Experimental",
+      "confidence": "high",
+      "playlist": "Tips · Post-rock & Experimental",
+      "posts": [
+        "DSu4wY3DvxW"
+      ],
+      "title": "Ágætis byrjun"
+    },
     "102762226": {
       "added": "2026-12-05",
       "artist": "The Prodigy",
@@ -33,6 +44,17 @@
       ],
       "title": "Titanic Rising"
     },
+    "121091853": {
+      "added": "2026-12-05",
+      "artist": "Stan Getz",
+      "bucket": "Jazz",
+      "confidence": "high",
+      "playlist": "Tips · Jazz",
+      "posts": [
+        "DRcV2hoiP8b"
+      ],
+      "title": "Getz/Gilberto (Expanded Edition)"
+    },
     "126144027": {
       "added": "2026-12-05",
       "artist": "Molchat Doma",
@@ -55,6 +77,28 @@
       ],
       "title": "Ringo Deathstarr"
     },
+    "1397774": {
+      "added": "2026-12-05",
+      "artist": "Starflyer 59",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DQ7vhg5ktyy"
+      ],
+      "title": "Silver"
+    },
+    "145911780": {
+      "added": "2026-12-05",
+      "artist": "HUM",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DSTCvkRk1ty"
+      ],
+      "title": "Inlet"
+    },
     "149038775": {
       "added": "2026-12-05",
       "artist": "MINT FIELD",
@@ -65,6 +109,17 @@
         "Dew73gSjkjk"
       ],
       "title": "Sentimiento Mundial"
+    },
+    "155648930": {
+      "added": "2026-12-05",
+      "artist": "Fretland",
+      "bucket": "Folk & Songwriter",
+      "confidence": "low",
+      "playlist": "Tips · Folk & Songwriter",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "Could Have Loved You"
     },
     "161314": {
       "added": "2026-12-05",
@@ -77,6 +132,72 @@
       ],
       "title": "Mezzanine"
     },
+    "162414607": {
+      "added": "2026-12-05",
+      "artist": "Cory Hanson",
+      "bucket": "Folk & Songwriter",
+      "confidence": "high",
+      "playlist": "Tips · Folk & Songwriter",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "Pale Horse Rider"
+    },
+    "168436003": {
+      "added": "2026-12-05",
+      "artist": "The Notwist",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "Vertigo Days"
+    },
+    "173395264": {
+      "added": "2026-12-05",
+      "artist": "Gal Go",
+      "bucket": "Latin & World",
+      "confidence": "low",
+      "playlist": "Tips · Latin & World",
+      "posts": [
+        "DU876uZjxrg"
+      ],
+      "title": "Gal Go Grey"
+    },
+    "173921874": {
+      "added": "2026-12-05",
+      "artist": "Vanessa Peters",
+      "bucket": "Folk & Songwriter",
+      "confidence": "high",
+      "playlist": "Tips · Folk & Songwriter",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "Modern Age"
+    },
+    "178361791": {
+      "added": "2026-12-05",
+      "artist": "SPELLLING",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "CYWjXgcIbmg"
+      ],
+      "title": "The Turning Wheel"
+    },
+    "179232611": {
+      "added": "2026-12-05",
+      "artist": "Lucid Express",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "medium",
+      "playlist": "Tips · Shoegaze & Dream Pop 9",
+      "posts": [
+        "CWYiuB0sAgR"
+      ],
+      "title": "Lucid Express"
+    },
     "17953419": {
       "added": "2026-12-05",
       "artist": "Rage Against The Machine",
@@ -87,6 +208,17 @@
         "DXw3N_mtBIQ"
       ],
       "title": "Rage Against The Machine - XX (20th Anniversary Special Edition)"
+    },
+    "180892435": {
+      "added": "2026-12-05",
+      "artist": "Parannoul",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DSu4wY3DvxW"
+      ],
+      "title": "To See the Next Part of the Dream"
     },
     "181272108": {
       "added": "2026-12-05",
@@ -110,6 +242,28 @@
       ],
       "title": "Despondent Transponder"
     },
+    "183280936": {
+      "added": "2026-12-05",
+      "artist": "St. Vincent",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "CYWjXgcIbmg"
+      ],
+      "title": "Daddy's Home"
+    },
+    "184694911": {
+      "added": "2026-12-05",
+      "artist": "Floating Points",
+      "bucket": "Jazz",
+      "confidence": "high",
+      "playlist": "Tips · Jazz",
+      "posts": [
+        "CYWjXgcIbmg"
+      ],
+      "title": "Promises"
+    },
     "185038844": {
       "added": "2026-12-05",
       "artist": "The Whitest Boy Alive",
@@ -120,6 +274,50 @@
         "DVZQROeCPmu"
       ],
       "title": "Dreams"
+    },
+    "186399837": {
+      "added": "2026-12-05",
+      "artist": "Tape Waves",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "medium",
+      "playlist": "Tips · Shoegaze & Dream Pop 9",
+      "posts": [
+        "CWYiuB0sAgR"
+      ],
+      "title": "Bright"
+    },
+    "186410340": {
+      "added": "2026-12-05",
+      "artist": "Lucy Dacus",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "Home Video"
+    },
+    "189302658": {
+      "added": "2026-12-05",
+      "artist": "Low",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 9",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "HEY WHAT"
+    },
+    "189688110": {
+      "added": "2026-12-05",
+      "artist": "Drug Store Romeos",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 9",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "The world within our bedrooms"
     },
     "19264907": {
       "added": "2026-12-05",
@@ -143,6 +341,29 @@
       ],
       "title": "Guise"
     },
+    "200428882": {
+      "added": "2026-12-05",
+      "artist": "Masayoshi Takanaka",
+      "bucket": "Jazz",
+      "confidence": "high",
+      "playlist": "Tips · Jazz",
+      "posts": [
+        "DRcV2hoiP8b",
+        "DSu4wY3DvxW"
+      ],
+      "title": "Seychelles"
+    },
+    "204738000": {
+      "added": "2026-12-05",
+      "artist": "Arca",
+      "bucket": "Latin & World",
+      "confidence": "high",
+      "playlist": "Tips · Latin & World 2",
+      "posts": [
+        "CYWjXgcIbmg"
+      ],
+      "title": "kiCK iiiii"
+    },
     "215819702": {
       "added": "2026-12-05",
       "artist": "Asimov",
@@ -154,6 +375,28 @@
       ],
       "title": "Enero"
     },
+    "2206100": {
+      "added": "2026-12-05",
+      "artist": "Cocteau Twins",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DSu4wY3DvxW"
+      ],
+      "title": "Blue Bell Knoll"
+    },
+    "220624480": {
+      "added": "2026-12-05",
+      "artist": "Sungaze",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "medium",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DQAih3jjIcd"
+      ],
+      "title": "New Twang"
+    },
     "2215056": {
       "added": "2026-12-05",
       "artist": "Thom Yorke",
@@ -164,6 +407,17 @@
         "Df8Tvl0N6xE"
       ],
       "title": "The Eraser"
+    },
+    "227055737": {
+      "added": "2026-12-05",
+      "artist": "Nu Genea",
+      "bucket": "Electronic",
+      "confidence": "high",
+      "playlist": "Tips · Electronic",
+      "posts": [
+        "DRcV2hoiP8b"
+      ],
+      "title": "Bar Mediterraneo"
     },
     "227783792": {
       "added": "2026-12-05",
@@ -198,6 +452,28 @@
       ],
       "title": "Guilty of Everything"
     },
+    "253965434": {
+      "added": "2026-12-05",
+      "artist": "Narrow Head",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DSTCvkRk1ty"
+      ],
+      "title": "Moments of Clarity"
+    },
+    "254470872": {
+      "added": "2026-12-05",
+      "artist": "Seventeen Years Old And Berlin Wall",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DQ7vhg5ktyy"
+      ],
+      "title": "Aspect"
+    },
     "260385390": {
       "added": "2026-12-05",
       "artist": "diciembre de 2001",
@@ -219,6 +495,28 @@
         "Dew73gSjkjk"
       ],
       "title": "olhar pra trás"
+    },
+    "273626211": {
+      "added": "2026-12-05",
+      "artist": "The Bevis Frond",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "Little Eden"
+    },
+    "278704929": {
+      "added": "2026-12-05",
+      "artist": "Still Corners",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 9",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "The Last Exit"
     },
     "279686680": {
       "added": "2026-12-05",
@@ -264,6 +562,17 @@
       ],
       "title": "Wow"
     },
+    "318988100": {
+      "added": "2026-12-05",
+      "artist": "Miel",
+      "bucket": "Latin & World",
+      "confidence": "low",
+      "playlist": "Tips · Latin & World",
+      "posts": [
+        "DU876uZjxrg"
+      ],
+      "title": "MIEL"
+    },
     "324282489": {
       "added": "2026-12-05",
       "artist": "Sadfields",
@@ -275,6 +584,17 @@
       ],
       "title": "Superluna"
     },
+    "3346723": {
+      "added": "2026-12-05",
+      "artist": "Pescado Rabioso",
+      "bucket": "Latin & World",
+      "confidence": "high",
+      "playlist": "Tips · Latin & World 2",
+      "posts": [
+        "DSu4wY3DvxW"
+      ],
+      "title": "Artaud"
+    },
     "3347141": {
       "added": "2026-12-05",
       "artist": "Soda Stereo",
@@ -285,6 +605,17 @@
         "Dew73gSjkjk"
       ],
       "title": "Dynamo (Remastered)"
+    },
+    "341776532": {
+      "added": "2026-12-05",
+      "artist": "Cocteau Twins",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DQ7vhg5ktyy"
+      ],
+      "title": "Four-Calendar Café (Remastered 2024)"
     },
     "343129678": {
       "added": "2026-12-05",
@@ -319,6 +650,28 @@
       ],
       "title": "¡Demolición! The Complete Recordings"
     },
+    "357039435": {
+      "added": "2026-12-05",
+      "artist": "berlioz",
+      "bucket": "Jazz",
+      "confidence": "high",
+      "playlist": "Tips · Jazz",
+      "posts": [
+        "DRcV2hoiP8b"
+      ],
+      "title": "open this wall"
+    },
+    "35756815": {
+      "added": "2026-12-05",
+      "artist": "Catherine Wheel",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DQ7vhg5ktyy"
+      ],
+      "title": "Ferment"
+    },
     "362608638": {
       "added": "2026-12-05",
       "artist": "Max Fry",
@@ -341,6 +694,28 @@
       ],
       "title": "Nuestras Manos Son Incendios"
     },
+    "366083178": {
+      "added": "2026-12-05",
+      "artist": "MJ Lenderman",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "DSTCvkRk1ty"
+      ],
+      "title": "Manning Fireworks"
+    },
+    "376699246": {
+      "added": "2026-12-05",
+      "artist": "Trauma Ray",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DSTCvkRk1ty"
+      ],
+      "title": "Chameleon"
+    },
     "392110244": {
       "added": "2026-12-05",
       "artist": "Beach Bums",
@@ -351,6 +726,17 @@
         "DdSOosEkVTG"
       ],
       "title": "IRL"
+    },
+    "398913702": {
+      "added": "2026-12-05",
+      "artist": "Blondshell",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "DQAih3jjIcd"
+      ],
+      "title": "If You Asked For A Picture"
     },
     "399055425": {
       "added": "2026-12-05",
@@ -373,6 +759,17 @@
         "Df8Tvl0N6xE"
       ],
       "title": "Beyond Your Eyes"
+    },
+    "411856440": {
+      "added": "2026-12-05",
+      "artist": "Title Fight",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 9",
+      "posts": [
+        "DNETt-liZWO"
+      ],
+      "title": "Hyperview"
     },
     "412316734": {
       "added": "2026-12-05",
@@ -430,6 +827,28 @@
       ],
       "title": "Solineide Says (1991-1993)"
     },
+    "418725550": {
+      "added": "2026-12-05",
+      "artist": "Fitness Forever",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative",
+      "posts": [
+        "DSu4wY3DvxW"
+      ],
+      "title": "Amore e Salute"
+    },
+    "419105971": {
+      "added": "2026-12-05",
+      "artist": "RaiNao",
+      "bucket": "Latin & World",
+      "confidence": "low",
+      "playlist": "Tips · Latin & World",
+      "posts": [
+        "DVMGuMaAFH-"
+      ],
+      "title": "CAPICÚ"
+    },
     "421670614": {
       "added": "2026-12-05",
       "artist": "Resplandor",
@@ -452,6 +871,28 @@
       ],
       "title": "Echosalute"
     },
+    "426637058": {
+      "added": "2026-12-05",
+      "artist": "Courtney Barnett",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "CW6qDXBocGm"
+      ],
+      "title": "Things Take Time, Take Time"
+    },
+    "426882103": {
+      "added": "2026-12-05",
+      "artist": "Teethe",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "medium",
+      "playlist": "Tips · Shoegaze & Dream Pop 9",
+      "posts": [
+        "DO9H9Oej5Ue"
+      ],
+      "title": "Magic Of The Sale"
+    },
     "429444223": {
       "added": "2026-12-05",
       "artist": "Full Body 2",
@@ -462,6 +903,39 @@
         "DbvnymqjCPX"
       ],
       "title": "2020initialsequence2022"
+    },
+    "430111913": {
+      "added": "2026-12-05",
+      "artist": "Pájaros Vampiro",
+      "bucket": "Latin & World",
+      "confidence": "low",
+      "playlist": "Tips · Latin & World",
+      "posts": [
+        "DU876uZjxrg"
+      ],
+      "title": "Se Hace Así"
+    },
+    "430136453": {
+      "added": "2026-12-05",
+      "artist": "Lingua Ignota",
+      "bucket": "Post-rock & Experimental",
+      "confidence": "high",
+      "playlist": "Tips · Post-rock & Experimental",
+      "posts": [
+        "CYWjXgcIbmg"
+      ],
+      "title": "SINNER GET READY"
+    },
+    "437102521": {
+      "added": "2026-12-05",
+      "artist": "Al Nicol",
+      "bucket": "Folk & Songwriter",
+      "confidence": "medium",
+      "playlist": "Tips · Folk & Songwriter",
+      "posts": [
+        "DRu0uMBCGam"
+      ],
+      "title": "Only Hoping"
     },
     "438424014": {
       "added": "2026-12-05",
@@ -485,6 +959,39 @@
       ],
       "title": "NEVER ENOUGH"
     },
+    "444327027": {
+      "added": "2026-12-05",
+      "artist": "She's Green",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "low",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DQ7vhg5ktyy"
+      ],
+      "title": "chrysalis"
+    },
+    "445529056": {
+      "added": "2026-12-05",
+      "artist": "wilt",
+      "bucket": "Indie & Alternative",
+      "confidence": "medium",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "DQAih3jjIcd"
+      ],
+      "title": "moved along"
+    },
+    "446094006": {
+      "added": "2026-12-05",
+      "artist": "Softcult",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "When A Flower Doesn't Grow"
+    },
     "452615783": {
       "added": "2026-12-05",
       "artist": "Ho99o9",
@@ -506,6 +1013,138 @@
         "DVzQlz0CgRz"
       ],
       "title": "In the Presence of Nothing"
+    },
+    "453620168": {
+      "added": "2026-12-05",
+      "artist": "Ferkat Al Ard",
+      "bucket": "Latin & World",
+      "confidence": "high",
+      "playlist": "Tips · Latin & World 2",
+      "posts": [
+        "DSu4wY3DvxW"
+      ],
+      "title": "Oghneya (Habibi Funk 019)"
+    },
+    "455095232": {
+      "added": "2026-12-05",
+      "artist": "feel trip.",
+      "bucket": "Latin & World",
+      "confidence": "medium",
+      "playlist": "Tips · Latin & World 2",
+      "posts": [
+        "DTnuWzlkQ0l"
+      ],
+      "title": "mi buena suerte."
+    },
+    "460725811": {
+      "added": "2026-12-05",
+      "artist": "Whitelands",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "Sunlight Echoes"
+    },
+    "461979418": {
+      "added": "2026-12-05",
+      "artist": "Swirl",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "medium",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DRu0uMBCGam"
+      ],
+      "title": "Melt the Sun"
+    },
+    "462537150": {
+      "added": "2026-12-05",
+      "artist": "Summer of Hate",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "Blood and Honey"
+    },
+    "465532495": {
+      "added": "2026-12-05",
+      "artist": "mermaidonmars",
+      "bucket": "Indie & Alternative",
+      "confidence": "medium",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "DRu0uMBCGam"
+      ],
+      "title": "I'm So Pretty"
+    },
+    "467140196": {
+      "added": "2026-12-05",
+      "artist": "Blackwater Holylight",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "Not Here Not Gone"
+    },
+    "470703853": {
+      "added": "2026-12-05",
+      "artist": "Cephalo",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "low",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DQ7vhg5ktyy"
+      ],
+      "title": "gloaming point"
+    },
+    "471024241": {
+      "added": "2026-12-05",
+      "artist": "JAROSLAV3000",
+      "bucket": "Indie & Alternative",
+      "confidence": "medium",
+      "playlist": "Tips · Indie & Alternative 2",
+      "posts": [
+        "DRu0uMBCGam"
+      ],
+      "title": "Orbit"
+    },
+    "472162879": {
+      "added": "2026-12-05",
+      "artist": "Blanket",
+      "bucket": "Post-rock & Experimental",
+      "confidence": "high",
+      "playlist": "Tips · Post-rock & Experimental",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "True Blue"
+    },
+    "473944520": {
+      "added": "2026-12-05",
+      "artist": "//orangenoise",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DTsrz2ZDssC"
+      ],
+      "title": "Veracious (Remastered 2022)"
+    },
+    "475677871": {
+      "added": "2026-12-05",
+      "artist": "Monoland",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "First - EP"
     },
     "476664530": {
       "added": "2026-12-05",
@@ -529,6 +1168,17 @@
       ],
       "title": "Currents"
     },
+    "479247430": {
+      "added": "2026-12-05",
+      "artist": "aLex vs aLex",
+      "bucket": "Latin & World",
+      "confidence": "low",
+      "playlist": "Tips · Latin & World",
+      "posts": [
+        "DU876uZjxrg"
+      ],
+      "title": "nyc minute (reworks)"
+    },
     "483588827": {
       "added": "2026-12-05",
       "artist": "Planta Industrial",
@@ -551,6 +1201,28 @@
       ],
       "title": "Mirages"
     },
+    "485682658": {
+      "added": "2026-12-05",
+      "artist": "Heel",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "Segmentation"
+    },
+    "487904926": {
+      "added": "2026-12-05",
+      "artist": "Letón Pé",
+      "bucket": "Latin & World",
+      "confidence": "low",
+      "playlist": "Tips · Latin & World",
+      "posts": [
+        "DVMGuMaAFH-"
+      ],
+      "title": "GOLOSA"
+    },
     "489112332": {
       "added": "2026-12-05",
       "artist": "Mindless Self Indulgence",
@@ -561,6 +1233,17 @@
         "DXw3N_mtBIQ"
       ],
       "title": "If"
+    },
+    "490065965": {
+      "added": "2026-12-05",
+      "artist": "MØL",
+      "bucket": "Metal & Punk",
+      "confidence": "high",
+      "playlist": "Tips · Metal & Punk",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "DREAMCRUSH"
     },
     "504323996": {
       "added": "2026-12-05",
@@ -628,6 +1311,17 @@
       ],
       "title": "Alldeles för nära"
     },
+    "519993416": {
+      "added": "2026-12-05",
+      "artist": "Adiós Cometa",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 7",
+      "posts": [
+        "DUOZRGzisOn"
+      ],
+      "title": "Un destello de luz"
+    },
     "522385435": {
       "added": "2026-12-05",
       "artist": "Badvril",
@@ -649,6 +1343,17 @@
         "DctmzxsCuHw"
       ],
       "title": "Big Life, Big Leaf"
+    },
+    "530069302": {
+      "added": "2026-12-05",
+      "artist": "MXKA",
+      "bucket": "Latin & World",
+      "confidence": "low",
+      "playlist": "Tips · Latin & World",
+      "posts": [
+        "DVMGuMaAFH-"
+      ],
+      "title": "Xclusiva"
     },
     "531987224": {
       "added": "2026-12-05",
@@ -723,6 +1428,7 @@
       "confidence": "high",
       "playlist": "Tips · Shoegaze & Dream Pop 3",
       "posts": [
+        "DQAih3jjIcd",
         "DfP5Hn8jjIQ"
       ],
       "title": "Sew"
@@ -749,6 +1455,17 @@
         "Dga9QbDCJPN"
       ],
       "title": "View From The Outside"
+    },
+    "542115071": {
+      "added": "2026-12-05",
+      "artist": "GIFT",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DPROpTIjc2s"
+      ],
+      "title": "Illuminator"
     },
     "542681565": {
       "added": "2026-12-05",
@@ -783,6 +1500,28 @@
         "DdthJGekSVo"
       ],
       "title": "I'll never be human"
+    },
+    "544764134": {
+      "added": "2026-12-05",
+      "artist": "Half String",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DPROpTIjc2s"
+      ],
+      "title": "Maps for Sleep"
+    },
+    "544767776": {
+      "added": "2026-12-05",
+      "artist": "DIIV",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DPROpTIjc2s"
+      ],
+      "title": "Deceiver"
     },
     "546715548": {
       "added": "2026-12-05",
@@ -882,6 +1621,17 @@
         "DdSOosEkVTG"
       ],
       "title": "ROSEBUD"
+    },
+    "551541069": {
+      "added": "2026-12-05",
+      "artist": "Should",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop 8",
+      "posts": [
+        "DPROpTIjc2s"
+      ],
+      "title": "A Folding Sieve"
     },
     "551780190": {
       "added": "2026-12-05",
@@ -1184,6 +1934,28 @@
       ],
       "title": "These Sunny Days"
     },
+    "7555328": {
+      "added": "2026-12-05",
+      "artist": "Blood Orange",
+      "bucket": "Hip Hop, R&B & Soul",
+      "confidence": "high",
+      "playlist": "Tips · Hip Hop, R&B & Soul",
+      "posts": [
+        "DRcV2hoiP8b"
+      ],
+      "title": "Coastal Grooves"
+    },
+    "77643435": {
+      "added": "2026-12-05",
+      "artist": "Serge Gainsbourg",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative",
+      "posts": [
+        "DSu4wY3DvxW"
+      ],
+      "title": "Histoire de Melody Nelson"
+    },
     "7830035": {
       "added": "2026-12-05",
       "artist": "Kasabian",
@@ -1228,6 +2000,17 @@
       ],
       "title": "The Future Is Now EP"
     },
+    "87262679": {
+      "added": "2026-12-05",
+      "artist": "Palace Music",
+      "bucket": "Folk & Songwriter",
+      "confidence": "low",
+      "playlist": "Tips · Folk & Songwriter",
+      "posts": [
+        "CIOPm6hsWro"
+      ],
+      "title": "Viva Last Blues"
+    },
     "90152494": {
       "added": "2026-12-05",
       "artist": "Propellerheads",
@@ -1240,18 +2023,28 @@
       "title": "Decksandrumsandrockandroll 20th anniversary"
     }
   },
+  "backlog_done": true,
   "collection_id": "17910073366542704",
   "collection_url": "https://www.instagram.com/alficial/saved/musictips/17910073366542704/",
-  "last_apply": "2026-12-05T12:25:18+00:00",
-  "last_fetch": "2026-12-05T12:22:40+00:00",
+  "last_apply": "2026-12-05T12:43:48+00:00",
+  "last_fetch": "2026-12-05T12:41:43+00:00",
   "playlists": {
     "Electronic": [
       {
         "created_at": "2026-12-05T12:24:12+00:00",
         "id": "4cee925e-c020-40e7-adf9-221c2a5a27c3",
         "name": "Tips · Electronic",
-        "tracks": 80,
+        "tracks": 88,
         "url": "https://tidal.com/playlist/4cee925e-c020-40e7-adf9-221c2a5a27c3"
+      }
+    ],
+    "Folk & Songwriter": [
+      {
+        "created_at": "2026-12-05T12:43:27+00:00",
+        "id": "81588830-2389-43eb-beb3-01989d469663",
+        "name": "Tips · Folk & Songwriter",
+        "tracks": 50,
+        "url": "https://tidal.com/playlist/81588830-2389-43eb-beb3-01989d469663"
       }
     ],
     "Hip Hop, R&B & Soul": [
@@ -1259,7 +2052,7 @@
         "created_at": "2026-12-05T12:24:15+00:00",
         "id": "df0e22f5-3fd1-4698-b1df-3101bcc5022c",
         "name": "Tips · Hip Hop, R&B & Soul",
-        "tracks": 14,
+        "tracks": 24,
         "url": "https://tidal.com/playlist/df0e22f5-3fd1-4698-b1df-3101bcc5022c"
       }
     ],
@@ -1268,8 +2061,24 @@
         "created_at": "2026-12-05T12:10:38+00:00",
         "id": "35c433bb-f676-4c0f-980d-efe2947e69d1",
         "name": "Tips · Indie & Alternative",
-        "tracks": 99,
+        "tracks": 114,
         "url": "https://tidal.com/playlist/35c433bb-f676-4c0f-980d-efe2947e69d1"
+      },
+      {
+        "created_at": "2026-12-05T12:43:19+00:00",
+        "id": "e7244b0a-f6c2-4aed-9516-6366abbc61cc",
+        "name": "Tips · Indie & Alternative 2",
+        "tracks": 105,
+        "url": "https://tidal.com/playlist/e7244b0a-f6c2-4aed-9516-6366abbc61cc"
+      }
+    ],
+    "Jazz": [
+      {
+        "created_at": "2026-12-05T12:43:15+00:00",
+        "id": "ad8d7cd1-45b8-44e5-8001-efb550b2e758",
+        "name": "Tips · Jazz",
+        "tracks": 46,
+        "url": "https://tidal.com/playlist/ad8d7cd1-45b8-44e5-8001-efb550b2e758"
       }
     ],
     "Latin & World": [
@@ -1277,8 +2086,15 @@
         "created_at": "2026-12-05T12:24:36+00:00",
         "id": "4b999513-38d3-4848-801a-b9df58c83b63",
         "name": "Tips · Latin & World",
-        "tracks": 46,
+        "tracks": 120,
         "url": "https://tidal.com/playlist/4b999513-38d3-4848-801a-b9df58c83b63"
+      },
+      {
+        "created_at": "2026-12-05T12:43:10+00:00",
+        "id": "8b7f0386-e9c8-4462-82f4-4c46b05ae24f",
+        "name": "Tips · Latin & World 2",
+        "tracks": 29,
+        "url": "https://tidal.com/playlist/8b7f0386-e9c8-4462-82f4-4c46b05ae24f"
       }
     ],
     "Metal & Punk": [
@@ -1286,7 +2102,7 @@
         "created_at": "2026-12-05T12:24:31+00:00",
         "id": "6b6d13c7-1b8e-48bb-ba96-7a829678e2f4",
         "name": "Tips · Metal & Punk",
-        "tracks": 96,
+        "tracks": 107,
         "url": "https://tidal.com/playlist/6b6d13c7-1b8e-48bb-ba96-7a829678e2f4"
       }
     ],
@@ -1313,7 +2129,7 @@
         "created_at": "2026-12-05T12:25:04+00:00",
         "id": "6016c420-7596-41f3-ba22-5a03dfae1f38",
         "name": "Tips · Post-rock & Experimental",
-        "tracks": 8,
+        "tracks": 35,
         "url": "https://tidal.com/playlist/6016c420-7596-41f3-ba22-5a03dfae1f38"
       }
     ],
@@ -1368,10 +2184,562 @@
         "name": "Tips · Shoegaze & Dream Pop 6",
         "tracks": 112,
         "url": "https://tidal.com/playlist/24e68929-83ab-4c13-b660-aa063897fc1a"
+      },
+      {
+        "created_at": "2026-12-05T12:43:04+00:00",
+        "id": "8b615002-8525-47ea-bbe3-1a5876372023",
+        "name": "Tips · Shoegaze & Dream Pop 7",
+        "tracks": 120,
+        "url": "https://tidal.com/playlist/8b615002-8525-47ea-bbe3-1a5876372023"
+      },
+      {
+        "created_at": "2026-12-05T12:43:22+00:00",
+        "id": "b0a640d7-9efe-4a75-b52a-36af0f22305f",
+        "name": "Tips · Shoegaze & Dream Pop 8",
+        "tracks": 120,
+        "url": "https://tidal.com/playlist/b0a640d7-9efe-4a75-b52a-36af0f22305f"
+      },
+      {
+        "created_at": "2026-12-05T12:43:35+00:00",
+        "id": "2194cf5a-e420-4e6c-a6eb-b231b32f0740",
+        "name": "Tips · Shoegaze & Dream Pop 9",
+        "tracks": 78,
+        "url": "https://tidal.com/playlist/2194cf5a-e420-4e6c-a6eb-b231b32f0740"
       }
     ]
   },
   "posts": {
+    "CH-SkpgMNvh": {
+      "account": "sephirothtits",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "status": "fetched",
+      "url": "https://www.instagram.com/p/CH-SkpgMNvh/",
+      "via": "browser"
+    },
+    "CI3ebg3sz8d": {
+      "account": "accidental_indie_memes",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "status": "fetched",
+      "url": "https://www.instagram.com/p/CI3ebg3sz8d/",
+      "via": "browser"
+    },
+    "CIOPm6hsWro": {
+      "account": "sephirothtits",
+      "albums": [
+        {
+          "album_id": "87262679",
+          "playlist": "Tips · Folk & Songwriter",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/CIOPm6hsWro/",
+      "via": "browser"
+    },
+    "CJ4ZnJ8srtt": {
+      "account": "music.shitposter.9000",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "reason": "meme",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/CJ4ZnJ8srtt/",
+      "via": "browser"
+    },
+    "CJbcTrApGuh": {
+      "account": "kevin_herrera.1973",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "reason": "meme",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/CJbcTrApGuh/",
+      "via": "browser"
+    },
+    "CW6qDXBocGm": {
+      "account": "rijbele",
+      "albums": [
+        {
+          "album_id": "168436003",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "273626211",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "189302658",
+          "playlist": "Tips · Shoegaze & Dream Pop 9",
+          "status": "added"
+        },
+        {
+          "album_id": "173921874",
+          "playlist": "Tips · Folk & Songwriter",
+          "status": "added"
+        },
+        {
+          "album_id": "162414607",
+          "playlist": "Tips · Folk & Songwriter",
+          "status": "added"
+        },
+        {
+          "album_id": "278704929",
+          "playlist": "Tips · Shoegaze & Dream Pop 9",
+          "status": "added"
+        },
+        {
+          "album_id": "189688110",
+          "playlist": "Tips · Shoegaze & Dream Pop 9",
+          "status": "added"
+        },
+        {
+          "album_id": "186410340",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "426637058",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "155648930",
+          "playlist": "Tips · Folk & Songwriter",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:47+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/CW6qDXBocGm/",
+      "via": "browser"
+    },
+    "CWYiuB0sAgR": {
+      "account": "shoegaze__memes",
+      "albums": [
+        {
+          "album_id": "186399837",
+          "playlist": "Tips · Shoegaze & Dream Pop 9",
+          "status": "added"
+        },
+        {
+          "album_id": "179232611",
+          "playlist": "Tips · Shoegaze & Dream Pop 9",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/CWYiuB0sAgR/",
+      "via": "browser"
+    },
+    "CW_GPpJL5EO": {
+      "account": "boomdagger_",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "reason": "meme",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/CW_GPpJL5EO/",
+      "via": "browser"
+    },
+    "CWthj24s3zm": {
+      "account": "pageformusicchads",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "status": "fetched",
+      "url": "https://www.instagram.com/p/CWthj24s3zm/",
+      "via": "browser"
+    },
+    "CWwAzE9pHFK": {
+      "account": "music.shitposting",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "reason": "meme",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/CWwAzE9pHFK/",
+      "via": "browser"
+    },
+    "CWyk3wTNOPh": {
+      "account": "guitarsdaily",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "reason": "meme",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/CWyk3wTNOPh/",
+      "via": "browser"
+    },
+    "CXZrFT_s6Af": {
+      "account": "duncan.reviews",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "status": "fetched",
+      "url": "https://www.instagram.com/p/CXZrFT_s6Af/",
+      "via": "browser"
+    },
+    "CYCWYWNMUtq": {
+      "account": "duncan.reviews",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "status": "fetched",
+      "url": "https://www.instagram.com/p/CYCWYWNMUtq/",
+      "via": "browser"
+    },
+    "CYWjXgcIbmg": {
+      "account": "afantano",
+      "albums": [
+        {
+          "album_id": "183280936",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "184694911",
+          "playlist": "Tips · Jazz",
+          "status": "added"
+        },
+        {
+          "album_id": "204738000",
+          "playlist": "Tips · Latin & World 2",
+          "status": "added"
+        },
+        {
+          "album_id": "430136453",
+          "playlist": "Tips · Post-rock & Experimental",
+          "status": "added"
+        },
+        {
+          "album_id": "178361791",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:41+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/CYWjXgcIbmg/",
+      "via": "browser"
+    },
+    "DNETt-liZWO": {
+      "account": "pitchfork",
+      "albums": [
+        {
+          "album_id": "411856440",
+          "playlist": "Tips · Shoegaze & Dream Pop 9",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:39+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DNETt-liZWO/",
+      "via": "browser"
+    },
+    "DO9H9Oej5Ue": {
+      "account": "vertigo.vinyl",
+      "albums": [
+        {
+          "album_id": "426882103",
+          "playlist": "Tips · Shoegaze & Dream Pop 9",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:35+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DO9H9Oej5Ue/",
+      "via": "browser"
+    },
+    "DPROpTIjc2s": {
+      "account": "capturedtracks",
+      "albums": [
+        {
+          "album_id": "544767776",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "542115071",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "544764134",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "551541069",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:31+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DPROpTIjc2s/",
+      "via": "browser"
+    },
+    "DQ7vhg5ktyy": {
+      "account": "takebreakkazu",
+      "albums": [
+        {
+          "album_id": "444327027",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "341776532",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "35756815",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "1397774",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "470703853",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "254470872",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:30+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DQ7vhg5ktyy/",
+      "via": "browser"
+    },
+    "DQAih3jjIcd": {
+      "account": "fuegostine",
+      "albums": [
+        {
+          "album_id": "220624480",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "535396995",
+          "status": "already added"
+        },
+        {
+          "album_id": "445529056",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "398913702",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:23+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DQAih3jjIcd/",
+      "via": "browser"
+    },
+    "DRcV2hoiP8b": {
+      "account": "agusarcolia",
+      "albums": [
+        {
+          "album_id": "357039435",
+          "playlist": "Tips · Jazz",
+          "status": "added"
+        },
+        {
+          "album_id": "7555328",
+          "playlist": "Tips · Hip Hop, R&B & Soul",
+          "status": "added"
+        },
+        {
+          "album_id": "227055737",
+          "playlist": "Tips · Electronic",
+          "status": "added"
+        },
+        {
+          "album_id": "200428882",
+          "status": "already added"
+        },
+        {
+          "album_id": "121091853",
+          "playlist": "Tips · Jazz",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:38+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DRcV2hoiP8b/",
+      "via": "browser"
+    },
+    "DRu0uMBCGam": {
+      "account": "agusarcolia",
+      "albums": [
+        {
+          "album_id": "471024241",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "465532495",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "461979418",
+          "playlist": "Tips · Shoegaze & Dream Pop 8",
+          "status": "added"
+        },
+        {
+          "album_id": "437102521",
+          "playlist": "Tips · Folk & Songwriter",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:27+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DRu0uMBCGam/",
+      "via": "browser"
+    },
+    "DSTCvkRk1ty": {
+      "account": "dumptoes",
+      "albums": [
+        {
+          "album_id": "145911780",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "253965434",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "366083178",
+          "playlist": "Tips · Indie & Alternative 2",
+          "status": "added"
+        },
+        {
+          "album_id": "376699246",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:20+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DSTCvkRk1ty/",
+      "via": "browser"
+    },
+    "DSu4wY3DvxW": {
+      "account": "machi7k",
+      "albums": [
+        {
+          "album_id": "3346723",
+          "playlist": "Tips · Latin & World 2",
+          "status": "added"
+        },
+        {
+          "album_id": "77643435",
+          "playlist": "Tips · Indie & Alternative",
+          "status": "added"
+        },
+        {
+          "album_id": "101349508",
+          "playlist": "Tips · Post-rock & Experimental",
+          "status": "added"
+        },
+        {
+          "album_id": "418725550",
+          "playlist": "Tips · Indie & Alternative",
+          "status": "added"
+        },
+        {
+          "album_id": "200428882",
+          "playlist": "Tips · Jazz",
+          "status": "added"
+        },
+        {
+          "album_id": "453620168",
+          "playlist": "Tips · Latin & World 2",
+          "status": "added"
+        },
+        {
+          "album_id": "180892435",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "2206100",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:16+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DSu4wY3DvxW/",
+      "via": "browser"
+    },
+    "DTVXuxtgDQm": {
+      "account": "hola.mela",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "reason": "tips for finding music, no artists",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/DTVXuxtgDQm/",
+      "via": "browser"
+    },
+    "DTnuWzlkQ0l": {
+      "account": "feeltrip.musica",
+      "albums": [
+        {
+          "album_id": "455095232",
+          "playlist": "Tips · Latin & World 2",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:11+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DTnuWzlkQ0l/",
+      "via": "browser"
+    },
+    "DTsrz2ZDssC": {
+      "account": "yayeetya19",
+      "albums": [
+        {
+          "album_id": "473944520",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:11+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DTsrz2ZDssC/",
+      "via": "browser"
+    },
+    "DTz_Caqk1HD": {
+      "account": "iwishiskated",
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:48+00:00",
+      "reason": "songwriting tutorial",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/DTz_Caqk1HD/",
+      "via": "browser"
+    },
     "DU4wF4_Av1a": {
       "account": "creators.almanac",
       "fetched_at": "2026-12-05T12:22:40+00:00",
@@ -1379,6 +2747,91 @@
       "reason": "a cover of The Strokes' Selfless",
       "status": "skipped",
       "url": "https://www.instagram.com/p/DU4wF4_Av1a/",
+      "via": "browser"
+    },
+    "DU876uZjxrg": {
+      "account": "remezcla",
+      "albums": [
+        {
+          "album_id": "479247430",
+          "playlist": "Tips · Latin & World",
+          "status": "added"
+        },
+        {
+          "album_id": "318988100",
+          "playlist": "Tips · Latin & World",
+          "status": "added"
+        },
+        {
+          "album_id": "430111913",
+          "playlist": "Tips · Latin & World",
+          "status": "added"
+        },
+        {
+          "album_id": "173395264",
+          "playlist": "Tips · Latin & World",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:02+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DU876uZjxrg/",
+      "via": "browser"
+    },
+    "DUOZRGzisOn": {
+      "account": "slowly.diving",
+      "albums": [
+        {
+          "album_id": "460725811",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "475677871",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "485682658",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "490065965",
+          "playlist": "Tips · Metal & Punk",
+          "status": "added"
+        },
+        {
+          "album_id": "446094006",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "472162879",
+          "playlist": "Tips · Post-rock & Experimental",
+          "status": "added"
+        },
+        {
+          "album_id": "519993416",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "462537150",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        },
+        {
+          "album_id": "467140196",
+          "playlist": "Tips · Shoegaze & Dream Pop 7",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:08+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DUOZRGzisOn/",
       "via": "browser"
     },
     "DV9hgu1l770": {
@@ -1394,6 +2847,31 @@
       "processed_at": "2026-12-05T12:25:14+00:00",
       "status": "matched",
       "url": "https://www.instagram.com/p/DV9hgu1l770/",
+      "via": "browser"
+    },
+    "DVMGuMaAFH-": {
+      "account": "nemesismarie06",
+      "albums": [
+        {
+          "album_id": "487904926",
+          "playlist": "Tips · Latin & World",
+          "status": "added"
+        },
+        {
+          "album_id": "419105971",
+          "playlist": "Tips · Latin & World",
+          "status": "added"
+        },
+        {
+          "album_id": "530069302",
+          "playlist": "Tips · Latin & World",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:41:43+00:00",
+      "processed_at": "2026-12-05T12:43:00+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/DVMGuMaAFH-/",
       "via": "browser"
     },
     "DVO1s6qiU7g": {

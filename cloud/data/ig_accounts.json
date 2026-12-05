@@ -6,12 +6,27 @@
     "last_match": "2026-12-05",
     "posts": 2
   },
-  "agusarcolia": {
+  "afantano": {
     "buckets": {
-      "Indie & Alternative": 1
+      "Indie & Alternative": 2,
+      "Jazz": 1,
+      "Latin & World": 1,
+      "Post-rock & Experimental": 1
     },
     "last_match": "2026-12-05",
-    "posts": 1
+    "posts": 5
+  },
+  "agusarcolia": {
+    "buckets": {
+      "Electronic": 1,
+      "Folk & Songwriter": 1,
+      "Hip Hop, R&B & Soul": 1,
+      "Indie & Alternative": 3,
+      "Jazz": 2,
+      "Shoegaze & Dream Pop": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 9
   },
   "byreprised": {
     "buckets": {
@@ -20,6 +35,21 @@
     },
     "last_match": "2026-12-05",
     "posts": 2
+  },
+  "capturedtracks": {
+    "buckets": {
+      "Shoegaze & Dream Pop": 4
+    },
+    "last_match": "2026-12-05",
+    "posts": 4
+  },
+  "dumptoes": {
+    "buckets": {
+      "Indie & Alternative": 1,
+      "Shoegaze & Dream Pop": 3
+    },
+    "last_match": "2026-12-05",
+    "posts": 4
   },
   "erikafreizz": {
     "buckets": {
@@ -36,6 +66,21 @@
     "last_match": "2026-12-05",
     "posts": 1
   },
+  "feeltrip.musica": {
+    "buckets": {
+      "Latin & World": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
+  "fuegostine": {
+    "buckets": {
+      "Indie & Alternative": 2,
+      "Shoegaze & Dream Pop": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 3
+  },
   "isabellemcbrideee": {
     "buckets": {
       "Electronic": 1,
@@ -46,12 +91,53 @@
     "last_match": "2026-12-05",
     "posts": 8
   },
+  "machi7k": {
+    "buckets": {
+      "Indie & Alternative": 2,
+      "Jazz": 1,
+      "Latin & World": 2,
+      "Post-rock & Experimental": 1,
+      "Shoegaze & Dream Pop": 2
+    },
+    "last_match": "2026-12-05",
+    "posts": 8
+  },
+  "nemesismarie06": {
+    "buckets": {
+      "Latin & World": 3
+    },
+    "last_match": "2026-12-05",
+    "posts": 3
+  },
+  "pitchfork": {
+    "buckets": {
+      "Shoegaze & Dream Pop": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
   "rbgtalk": {
     "buckets": {
       "Post-rock & Experimental": 1
     },
     "last_match": "2026-12-05",
     "posts": 1
+  },
+  "remezcla": {
+    "buckets": {
+      "Latin & World": 4
+    },
+    "last_match": "2026-12-05",
+    "posts": 4
+  },
+  "rijbele": {
+    "buckets": {
+      "Folk & Songwriter": 3,
+      "Indie & Alternative": 4,
+      "Shoegaze & Dream Pop": 3
+    },
+    "last_match": "2026-12-05",
+    "posts": 10
   },
   "sangelitoz": {
     "buckets": {
@@ -60,17 +146,31 @@
     "last_match": "2026-12-05",
     "posts": 1
   },
+  "sephirothtits": {
+    "buckets": {
+      "Folk & Songwriter": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
+  "shoegaze__memes": {
+    "buckets": {
+      "Shoegaze & Dream Pop": 2
+    },
+    "last_match": "2026-12-05",
+    "posts": 2
+  },
   "slowly.diving": {
     "buckets": {
       "Indie & Alternative": 1,
       "Latin & World": 1,
-      "Metal & Punk": 4,
+      "Metal & Punk": 5,
       "Post-punk & Darkwave": 1,
-      "Post-rock & Experimental": 1,
-      "Shoegaze & Dream Pop": 49
+      "Post-rock & Experimental": 2,
+      "Shoegaze & Dream Pop": 56
     },
     "last_match": "2026-12-05",
-    "posts": 57
+    "posts": 66
   },
   "stirred.blessings": {
     "buckets": {
@@ -80,6 +180,13 @@
     },
     "last_match": "2026-12-05",
     "posts": 8
+  },
+  "takebreakkazu": {
+    "buckets": {
+      "Shoegaze & Dream Pop": 6
+    },
+    "last_match": "2026-12-05",
+    "posts": 6
   },
   "tape.wounds": {
     "buckets": {
@@ -102,5 +209,19 @@
     },
     "last_match": "2026-12-05",
     "posts": 7
+  },
+  "vertigo.vinyl": {
+    "buckets": {
+      "Shoegaze & Dream Pop": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
+  "yayeetya19": {
+    "buckets": {
+      "Shoegaze & Dream Pop": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
   }
 }
