@@ -2,31 +2,34 @@
 
 You are running unattended, woken by a scheduled routine. Nobody is watching, so never stop to ask questions: make the call, note it in the decisions file, and carry on. Start from the files on main, not from memory.
 
-Goal: read the new posts in Alfred's saved Instagram collection "music tips", work out which album each one recommends, and add the full albums to private Tidal playlists sorted into the 12 genre buckets in `cloud/music_tips.py` (`BUCKETS`). Only add, never remove.
+Goal: read the new posts in Alfred's saved Instagram collection "music tips", work out which album each one recommends, and add the full albums to private Tidal playlists sorted into the 12 genre buckets in `cloud/music_tips.py` (`BUCKETS`). Only add, never remove. Skip posts that aren't music recommendations (production tutorials, guitar lessons) with a reason; read the caption before opening anything, since many captions name the albums outright.
 
 ## Setup
 1. Begin with `update_status` ("Weekly music tips run") and keep it current.
 2. `git fetch origin main && git checkout -B main origin/main`. Results are committed straight to `main`.
-3. `uv sync -q --extra tips` (the extra brings faster-whisper for speech-to-text).
+3. `uv sync -q` (add `--extra tips` only when you fall back to the cookie route, for speech-to-text).
 
-## 1. Fetch
-`uv run python cloud/music_tips.py fetch` pulls up to 40 posts it hasn't seen into `cloud/runs/tmp/music_tips/<shortcode>/` (`post.json` with caption and account, plus `image_*.jpg` / `video_*.mp4`). It pauses between requests on purpose. While the backlog lasts, each run takes the next 40.
-- **Exit code 3 (BLOCKED)** means Instagram refused the cookie. Use the browser fallback below, and start the final reply with `Instagram cookie needs a refresh:` plus how to upload a new one (see "Cookie" below).
-- If it says there is no Tidal token, follow the Tidal login steps in `cloud/prompts/common.md`, post the link and stop.
+## 1. Read the collection (browser on Alfred's computer)
+Instagram refuses data requests from cloud addresses, so the run reads the collection in the built-in browser on Alfred's Mac, where he is logged in (`mcp__remote-devices__Claude_Browser__browser_repl`; load the `built-in-browser` skill first).
+1. `uv run python cloud/music_tips.py seen` prints the shortcodes already handled.
+2. In `browser_repl`, paste the whole of `cloud/browser/music_tips.js` as one script and end it with `var tab = await igTab();`. Keep using that `tab`.
+3. Run `var r = await igFeed(tab, "<collection_id from cloud/data/music_tips.json>", <seen list>, 40, null, <true once backlog_done is true>); console.log(JSON.stringify(r));`. If `r.cut` is true, call it again with `startAt = r.next` and merge the posts. If `r.error` says not JSON or HTTP 401/403, Instagram logged him out (see "If the browser can't be used").
+4. Save the result as `cloud/runs/tmp/music_tips/browser_posts.json` (`{"posts": [...], "done": r.done}`) and run `uv run python cloud/music_tips.py ingest cloud/runs/tmp/music_tips/browser_posts.json`.
 
-### Browser fallback
-Use the built-in browser on Alfred's computer (`mcp__remote-devices__Claude_Browser__*`; load the `built-in-browser` skill first). If those tools are missing, his computer is off: post the cookie line, skip this week and stop.
-Open `https://www.instagram.com/<his username>/saved/` and the "music tips" collection. For each post not in `cloud/data/music_tips.json` (`posts`), up to 40, open it, read the caption text and account name from the page, and take screenshots of the post (for a reel, 3-4 screenshots while it plays; for a carousel, each slide). Save them as `image_<n>.png` in `cloud/runs/tmp/music_tips/<shortcode>/` with a `post.json` like the fetch step writes (`shortcode`, `url`, `account`, `caption`, `files`). Add the posts to `music_tips.json` under `posts` with `"status": "fetched"`. Audio isn't available this way, so spoken-only tips stay unmatched.
+Media stays in the browser: the browser tool hides Instagram's signed media links, so you read images and video frames by looking. `await igLook(tab, "<shortcode>", <slides>)` shows every slide of a carousel and 4 frames of each video (pass `frames = 1` for a quick look at a long carousel). A slide that comes out black hadn't painted yet: call it again with `from` set to that slide. Use `tab.zoom([...])` for small text. There is no audio on this route, so a tip that is only spoken stays unmatched unless the reel has burned-in subtitles.
 
-## 2. Prepare
+### If the browser can't be used
+If the browser tools are missing (the Claude desktop app is closed or his Mac is off) or Instagram logged him out there, try the cookie route once: `uv run python cloud/music_tips.py fetch`, then `prepare` (frames, contact sheets and transcripts, which you read with the Read tool). Exit code 3 means Instagram refused that too. Then skip the week and start the reply with `Music tips skipped:` and the reason, e.g. "the Claude desktop app was closed" or "please log in to Instagram again in the browser pane".
+
+## 2. Prepare (cookie route only)
 `uv run python cloud/music_tips.py prepare` writes, per video, 12 frames, a contact sheet `sheet_<n>.jpg` (the 12 frames tiled 4x3) and a transcript in `post.json` (`transcripts`, empty when there's no speech).
 
 ## 3. Identify (you)
 Work through the posts in order. For each one, go down this cascade and stop as soon as you're confident:
 1. **Caption**: artist and album named in the text, hashtags or a tracklist.
-2. **On-screen text**: read the contact sheet first, then single frames when text is small.
-3. **Covers**: identify album art in images and frames. When an image is a grid of covers, run `uv run python cloud/music_tips.py crop <image> --grid 3` (or `--grid 2`/`4`) and identify each crop. A grid post recommends every album in it.
-4. **Speech**: the transcript. Whisper garbles names, so treat it as sound-alike hints and confirm with Tidal.
+2. **On-screen text**: `igLook` (browser) or the contact sheet (cookie route), then single frames or a zoom when text is small.
+3. **Covers**: identify album art in images and frames. A 3x3 grid of covers recommends every album in it: zoom into each cell (browser) or run `uv run python cloud/music_tips.py crop <image> --grid 3` (cookie route) and identify each one.
+4. **Speech**: burned-in subtitles in the frames, or the transcript on the cookie route. Whisper garbles names, so treat it as sound-alike hints and confirm with Tidal.
 5. `post.json` `music` is the reel's attached sound. It's often just background music, so use it only when it agrees with the other signals.
 
 Some posts recommend several albums (lists, grids); record each. A post may only name an artist: then pick the album the post points at (cover shown, "their debut", a year), otherwise the artist's best-known album.
@@ -42,14 +45,14 @@ Write `cloud/runs/tmp/music_tips/guesses.json`:
 
 Write `cloud/runs/tmp/music_tips/decisions.json`:
 `[{"shortcode", "account", "albums": [{"album_id", "confidence": "high|medium|low", "source", "note"?, "bucket"?}], "reason"?}]`
-Use an empty `albums` list with a `reason` for posts you couldn't identify (not music, not on Tidal, unreadable). Confidence: high = named in text or a clearly readable cover, and Tidal matches; medium = one weaker signal that Tidal confirms; low = a guess. Low ones are still added, but flagged in the summary.
+Use an empty `albums` list with a `reason` for posts you couldn't identify (not on Tidal, unreadable, spoken only). For posts that aren't music recommendations at all (tutorials, gear, memes), also set `"skip": true`. Confidence: high = named in text or a clearly readable cover, and Tidal matches; medium = one weaker signal that Tidal confirms; low = a guess. Low ones are still added, but flagged in the summary.
 
 ## 5. Apply
 `uv run python cloud/music_tips.py apply cloud/runs/tmp/music_tips/decisions.json` adds each album's tracks to its bucket's playlist. Playlists are private and named "Tips · <bucket>". When an album would push a playlist past 120 tracks, a new "Tips · <bucket> 2" (3, ...) is started. Albums already added are skipped. This step also updates the account history and writes `cloud/runs/<date>-music-tips.json`, then prints the phone message.
 
 ## Finishing up
 1. Delete `cloud/runs/tmp/`, then commit everything under `cloud/` with `music tips: weekly run <YYYY-MM-DD>` and `git push origin main` (on rejection: `git pull --rebase origin main`, push again).
-2. Post one `reply` in the thread, which is what reaches Alfred's phone: the phone message `apply` printed, prefixed with the cookie line if that applied. Don't narrate the run.
+2. Post one `reply` in the thread, which is what reaches Alfred's phone: the phone message `apply` printed, prefixed with the skip line if that applied. Don't narrate the run.
 
 ## Cookie
 The cookie lives at `/mnt/project-files/instagram/session.json` (never committed, never printed or posted). To refresh it, Alfred uploads a text file in the thread holding `sessionid`, `csrftoken` and `ds_user_id` from a browser where he's logged in (DevTools → Application → Cookies → instagram.com, or a cookie-export extension). Install it with `uv run python cloud/music_tips.py cookie /mnt/project-files/uploads/hearth/<file id> --check`, then delete the uploaded copy.

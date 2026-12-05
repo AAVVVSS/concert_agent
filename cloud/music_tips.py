@@ -4,6 +4,12 @@ Music tips: turn the saved Instagram collection "music tips" into Tidal playlist
 The run (see cloud/prompts/music_tips.md) goes through these steps. Claude does
 the reading in between: captions, frames, covers and transcripts.
 
+Main route: the built-in browser on Alfred's computer reads the collection with
+cloud/browser/music_tips.js (text via Instagram's own API, media by looking at
+screenshots), and `ingest` records the posts. Instagram refuses most requests
+from cloud addresses, so the cookie route (`fetch`) is only a fallback.
+
+    ingest   Record posts read by the browser route.
     fetch    New posts from the collection, slowly, with the session cookie.
              Media lands in cloud/runs/tmp/music_tips/<shortcode>/.
     prepare  Frames and a contact sheet per video, 3x3 crops on request,
@@ -25,7 +31,9 @@ challenge or rate limit). The run then switches to the browser fallback.
 
 Usage:
     uv run python cloud/music_tips.py cookie <uploaded file> [--check]   # install the cookie
-    uv run python cloud/music_tips.py fetch [--limit 40]
+    uv run python cloud/music_tips.py seen                              # shortcodes done, for igFeed
+    uv run python cloud/music_tips.py ingest browser_posts.json         # posts read by the browser route
+    uv run python cloud/music_tips.py fetch [--limit 40]                # cookie route (often blocked from the cloud)
     uv run python cloud/music_tips.py prepare
     uv run python cloud/music_tips.py crop <image> [--grid 3]
     uv run python cloud/music_tips.py search cloud/runs/tmp/music_tips/guesses.json
@@ -366,6 +374,49 @@ def _reel_music(m: dict) -> str | None:
     return None
 
 
+def cmd_ingest(args) -> None:
+    """Record posts that the browser route read (cloud/browser/music_tips.js igFeed output)."""
+    data = load(Path(args.file), {})
+    items = data.get("posts", data) if isinstance(data, dict) else data
+    state = load_state()
+    posts = state["posts"]
+    new = 0
+    for p in items:
+        code = p.get("shortcode")
+        if not code or code in posts:
+            continue
+        d = WORK_DIR / code
+        d.mkdir(parents=True, exist_ok=True)
+        taken = p.get("taken_at")
+        post = {
+            "shortcode": code,
+            "url": f"https://www.instagram.com/p/{code}/",
+            "account": p.get("account"),
+            "caption": p.get("caption") or "",
+            "taken_at": datetime.fromtimestamp(taken, timezone.utc).date().isoformat() if taken else None,
+            "media_type": p.get("media_type"),
+            "slides": p.get("slides"),
+            "videos": p.get("videos"),
+            "music": p.get("music"),
+            "files": [],
+            "via": "browser",
+        }
+        save(d / "post.json", post)
+        posts[code] = {"account": post["account"], "url": post["url"], "fetched_at": now_iso(), "status": "fetched", "via": "browser"}
+        new += 1
+    if isinstance(data, dict) and data.get("done"):
+        state["backlog_done"] = True
+    state["last_fetch"] = now_iso()
+    save(STATE_FILE, state)
+    left = "backlog done" if state.get("backlog_done") else "more backlog left for next run"
+    print(f"Recorded {new} new post(s) from the browser; {left}.")
+
+
+def cmd_seen(args) -> None:
+    """The shortcodes already handled, as a JSON list to pass to igFeed."""
+    print(json.dumps(sorted(load_state()["posts"])))
+
+
 # ---------------------------------------------------------------------------
 # prepare / crop: frames, grids, transcripts
 # ---------------------------------------------------------------------------
@@ -646,13 +697,17 @@ def cmd_apply(args) -> None:
     accounts = load(ACCOUNTS_FILE, {})
     session = tidal_sync.get_session()
     today = date.today().isoformat()
-    added, repeats, unmatched, failed = [], [], [], []
+    added, repeats, unmatched, skipped, failed = [], [], [], [], []
 
     for d in decisions:
         code = d["shortcode"]
         post_info = state["posts"].setdefault(code, {})
         account = d.get("account") or post_info.get("account")
         albums = [a for a in (d.get("albums") or []) if a.get("album_id")]
+        if not albums and d.get("skip"):
+            skipped.append({"shortcode": code, "account": account, "reason": d.get("reason", "")})
+            post_info.update({"status": "skipped", "reason": d.get("reason", ""), "processed_at": now_iso()})
+            continue
         if not albums:
             unmatched.append({"shortcode": code, "account": account, "url": post_info.get("url"), "reason": d.get("reason", "")})
             post_info.update({"status": "unmatched", "reason": d.get("reason", ""), "processed_at": now_iso()})
@@ -712,7 +767,7 @@ def cmd_apply(args) -> None:
 
     backlog_left = not state.get("backlog_done")
     run = {"date": today, "ran_at": now_iso(), "added": added, "already_added": repeats,
-           "unmatched": unmatched, "failed": failed, "backlog_left": backlog_left}
+           "unmatched": unmatched, "skipped": skipped, "failed": failed, "backlog_left": backlog_left}
     if args.dry_run:
         print("Dry run: nothing written to Tidal or to the state files.")
     else:
@@ -720,7 +775,7 @@ def cmd_apply(args) -> None:
         save(STATE_FILE, state)
         save(ACCOUNTS_FILE, accounts)
         save(RUNS_DIR / f"{today}-music-tips.json", run)
-    print(f"Added {len(added)} album(s) | already there {len(repeats)} | unmatched {len(unmatched)} | failed {len(failed)}")
+    print(f"Added {len(added)} album(s) | already there {len(repeats)} | unmatched {len(unmatched)} | not music {len(skipped)} | failed {len(failed)}")
     for f in failed:
         print("  failed:", f)
     print("\n" + phone_message(run))
@@ -728,7 +783,7 @@ def cmd_apply(args) -> None:
 
 def phone_message(run: dict) -> str:
     added, unmatched = run["added"], run["unmatched"]
-    if not added and not unmatched:
+    if not added and not unmatched and not run.get("skipped"):
         return "No new music tips this week."
     lines = []
     if added:
@@ -739,6 +794,9 @@ def phone_message(run: dict) -> str:
     if unmatched:
         lines.append(f"\nCouldn't identify {len(unmatched)} post{'s' if len(unmatched) != 1 else ''}:")
         lines += [f"- {u['url'] or u['shortcode']} ({u['reason'] or 'no match'})" for u in unmatched]
+    if run.get("skipped"):
+        n = len(run["skipped"])
+        lines.append(f"\nSkipped {n} post{' that wasn' if n == 1 else 's that weren'}'t a music tip{'s' if n != 1 else ''}.")
     if run.get("backlog_left"):
         lines.append("\nMore of the backlog follows next week.")
     return "\n".join(lines)
@@ -797,6 +855,8 @@ def main() -> None:
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("cookie"); s.add_argument("file"); s.add_argument("--check", action="store_true"); s.set_defaults(fn=cmd_cookie)
     s = sub.add_parser("fetch"); s.add_argument("--limit", type=int, default=DEFAULT_LIMIT); s.set_defaults(fn=cmd_fetch)
+    s = sub.add_parser("ingest"); s.add_argument("file"); s.set_defaults(fn=cmd_ingest)
+    s = sub.add_parser("seen"); s.set_defaults(fn=cmd_seen)
     s = sub.add_parser("prepare"); s.set_defaults(fn=cmd_prepare)
     s = sub.add_parser("crop"); s.add_argument("image"); s.add_argument("--grid", type=int, default=3); s.set_defaults(fn=cmd_crop)
     s = sub.add_parser("search"); s.add_argument("guesses"); s.add_argument("--out"); s.set_defaults(fn=cmd_search)
