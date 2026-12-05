@@ -796,7 +796,7 @@ def phone_message(run: dict) -> str:
         lines += [f"- {u['url'] or u['shortcode']} ({u['reason'] or 'no match'})" for u in unmatched]
     if run.get("skipped"):
         n = len(run["skipped"])
-        lines.append(f"\nSkipped {n} post{' that wasn' if n == 1 else 's that weren'}'t a music tip{'s' if n != 1 else ''}.")
+        lines.append("\nSkipped 1 post that wasn't a music tip." if n == 1 else f"\nSkipped {n} posts that weren't music tips.")
     if run.get("backlog_left"):
         lines.append("\nMore of the backlog follows next week.")
     return "\n".join(lines)
