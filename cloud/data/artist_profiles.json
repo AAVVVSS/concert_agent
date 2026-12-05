@@ -1787,6 +1787,29 @@
       "dub techno"
     ]
   },
+  "16732428": {
+    "active": "late 2010s-",
+    "bio": "Project of Rochester, New York producer Evan Lo, layering textured synths, hypnotic guitar figures and ambient soundscapes, often with guest vocalists. Debut album Killswitch Melodies (2023) was followed by The Unwavering Hand (2024) and Naturally Occurring Music (2026).",
+    "confidence": "high",
+    "genres": [
+      "electronic",
+      "indie"
+    ],
+    "name": "Flawed Mangoes",
+    "origin": {
+      "city": "Rochester",
+      "country": "US"
+    },
+    "researched_at": "2026-12-05",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "dream pop",
+      "shoegaze",
+      "ambient pop"
+    ]
+  },
   "16737673": {
     "active": "2017-",
     "bio": "Post-punk trio from Minsk, Belarus, formed in 2017, singing in Russian over cold synths and baritone vocals. Their breakout was Etazhi (2018) and Monument (2020). Belaya Polosa came out in 2024.",
@@ -2472,6 +2495,28 @@
       "punk rock"
     ]
   },
+  "18909793": {
+    "active": "2020-",
+    "bio": "Solo project of New York songwriter Addie Warncke, who grew up in Atlanta and taught herself production in Ableton. Mixes shoegaze, bedroom pop, noise and electronics into a very personal sound; a 2020 EP was followed by Computerwife (2023) and Born From a Wish (2026).",
+    "confidence": "high",
+    "genres": [
+      "indie"
+    ],
+    "name": "Computerwife",
+    "origin": {
+      "city": "New York",
+      "country": "US"
+    },
+    "researched_at": "2026-12-05",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "shoegaze",
+      "bedroom pop",
+      "noise pop"
+    ]
+  },
   "19151": {
     "active": "1993-2022",
     "bio": "Formed in Duluth, Minnesota in 1993, Low became the defining slowcore band: spare, hushed and hypnotic. Later work grew more experimental, notably Double Negative (2018) and HEY WHAT (2021).",
@@ -2923,6 +2968,29 @@
       "post-punk",
       "slowcore",
       "lo-fi"
+    ]
+  },
+  "21284925": {
+    "active": "2020s-",
+    "bio": "Miami four-piece formed in high school around singer Daphney Homono. Taut riffs and gauzy, guitar-forward melodies that recall early-2000s indie rock and newer acts like julie; singles such as \"Cheetah\" built a following before the album Call It Goodbye (2026).",
+    "confidence": "high",
+    "genres": [
+      "indie",
+      "rock"
+    ],
+    "name": "Deux Visages",
+    "origin": {
+      "city": "Miami",
+      "country": "US"
+    },
+    "researched_at": "2026-12-05",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "shoegaze",
+      "indie rock",
+      "alternative rock"
     ]
   },
   "21445": {
@@ -4090,6 +4158,28 @@
       "synth-pop"
     ]
   },
+  "33002020": {
+    "active": "2019-",
+    "bio": "Little-known Taiwanese shoegaze act with a heavy My Bloody Valentine influence: walls of distortion and hazy, ethereal vocals. First surfaced with the Slowfall EP (2019), followed by the Velvet Distortion EP (2025) and the album Far Motor Luminescence (2026).",
+    "confidence": "medium",
+    "genres": [
+      "rock"
+    ],
+    "name": "The Giraffe Told Me In My Dream",
+    "origin": {
+      "country": "TW"
+    },
+    "researched_at": "2026-12-05",
+    "sources": [
+      "https://staticsoundsclub.com/2025/10/06/the-giraffe-told-me-in-my-dream-velvet-distortion-ep-review/",
+      "https://recordsilike.co.uk/2025/05/24/the-giraffe-told-me-in-my-dream-velvet-distortion/"
+    ],
+    "styles": [
+      "shoegaze",
+      "dream pop",
+      "noise pop"
+    ]
+  },
   "33043": {
     "active": "1997-",
     "bio": "Rotating, jam-style collective founded by Josh Homme and friends, rooted in desert generator parties and the Queens of the Stone Age circle. Each Desert Sessions volume pairs different guests, with Vols. 11 and 12 arriving in 2019.",
@@ -4280,6 +4370,30 @@
       "grunge",
       "riot grrrl",
       "punk rock"
+    ]
+  },
+  "3503559": {
+    "active": "1997-",
+    "bio": "Danish musician Anders Trentemøller started out with deep house and minimal techno 12-inches, then broadened into trip hop, dub techno and post-rock on The Last Resort (2006). Later albums such as Lost (2013) and Obverse (2019) lean toward dark new wave, dream pop and shoegaze, usually played live with a full band.",
+    "confidence": "high",
+    "genres": [
+      "electronic",
+      "rock"
+    ],
+    "name": "Trentemøller",
+    "origin": {
+      "city": "Copenhagen",
+      "country": "DK"
+    },
+    "researched_at": "2026-12-05",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "dream pop",
+      "darkwave",
+      "electronica",
+      "shoegaze"
     ]
   },
   "3503597": {
@@ -9414,6 +9528,30 @@
       "krautrock",
       "jazz rock",
       "space rock"
+    ]
+  },
+  "43996228": {
+    "active": "2016-",
+    "bio": "Chicago four-piece blending shoegaze with 90s alternative rock and post-hardcore, in the vein of Hum and Failure. After the Heaven's Gate EP (2016) and Underneath the Shade (2021), they recorded View From the Outside (2026) at Matt Talbott's Earth Analog studio.",
+    "confidence": "high",
+    "genres": [
+      "rock"
+    ],
+    "name": "Sleepwalk",
+    "note": "several unrelated acts share the name",
+    "origin": {
+      "city": "Chicago",
+      "country": "US"
+    },
+    "researched_at": "2026-12-05",
+    "sources": [
+      "https://www.holdtight.co/news/2026/9/8/chicago-shoegaze-four-piece-sleepwalk-announce-new-album",
+      "https://doomed-nation.com/?p=130203"
+    ],
+    "styles": [
+      "shoegaze",
+      "alternative rock",
+      "post-hardcore"
     ]
   },
   "4446045": {
@@ -16061,6 +16199,28 @@
       "downtempo",
       "synth-pop",
       "space age pop"
+    ]
+  },
+  "9108303": {
+    "active": "2016-",
+    "bio": "Tokyo band formed in the mid-2010s that plays English-language dream pop and shoegaze in the lineage of 90s UK indie. Known for a self-titled debut album (2018) and Search + Destroy (2022); the EP Out of the Blue followed in 2026.",
+    "confidence": "medium",
+    "genres": [
+      "indie"
+    ],
+    "name": "Luby Sparks",
+    "origin": {
+      "city": "Tokyo",
+      "country": "JP"
+    },
+    "researched_at": "2026-12-05",
+    "sources": [
+      "https://www.instagram.com/p/Dga9QbDCJPN/"
+    ],
+    "styles": [
+      "dream pop",
+      "shoegaze",
+      "indie pop"
     ]
   },
   "9132216": {

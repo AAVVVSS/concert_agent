@@ -1,0 +1,209 @@
+{
+  "albums": {
+    "539523953": {
+      "added": "2026-12-05",
+      "artist": "Sleepwalk",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "View From The Outside"
+    },
+    "543243764": {
+      "added": "2026-12-05",
+      "artist": "Trentemøller",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "trentemøller"
+    },
+    "550083251": {
+      "added": "2026-12-05",
+      "artist": "Computerwife",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Born from a Wish"
+    },
+    "553163137": {
+      "added": "2026-12-05",
+      "artist": "Deux Visages",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Call It Goodbye"
+    },
+    "557253494": {
+      "added": "2026-12-05",
+      "artist": "Flawed Mangoes",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Naturally Occurring Music"
+    },
+    "561764146": {
+      "added": "2026-12-05",
+      "artist": "Bodywash",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Laughing at Noise"
+    },
+    "566657258": {
+      "added": "2026-12-05",
+      "artist": "Crate",
+      "bucket": "Indie & Alternative",
+      "confidence": "high",
+      "playlist": "Tips · Indie & Alternative",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Crate"
+    },
+    "568394642": {
+      "added": "2026-12-05",
+      "artist": "Luby Sparks",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Out of the blue"
+    },
+    "572416351": {
+      "added": "2026-12-05",
+      "artist": "The Giraffe Told Me In My Dream",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Far Motor Luminescence"
+    },
+    "575262613": {
+      "added": "2026-12-05",
+      "artist": "Deafcult",
+      "bucket": "Shoegaze & Dream Pop",
+      "confidence": "high",
+      "playlist": "Tips · Shoegaze & Dream Pop",
+      "posts": [
+        "Dga9QbDCJPN"
+      ],
+      "title": "Collapsing Empires"
+    }
+  },
+  "collection_id": "17910073366542704",
+  "collection_url": "https://www.instagram.com/alficial/saved/musictips/17910073366542704/",
+  "last_apply": "2026-12-05T12:10:41+00:00",
+  "last_fetch": "2026-12-05T12:09:57+00:00",
+  "playlists": {
+    "Indie & Alternative": [
+      {
+        "created_at": "2026-12-05T12:10:38+00:00",
+        "id": "35c433bb-f676-4c0f-980d-efe2947e69d1",
+        "name": "Tips · Indie & Alternative",
+        "tracks": 11,
+        "url": "https://tidal.com/playlist/35c433bb-f676-4c0f-980d-efe2947e69d1"
+      }
+    ],
+    "Shoegaze & Dream Pop": [
+      {
+        "created_at": "2026-12-05T12:10:36+00:00",
+        "id": "ef710d45-56b9-4c8a-9836-e056cef26d40",
+        "name": "Tips · Shoegaze & Dream Pop",
+        "tracks": 88,
+        "url": "https://tidal.com/playlist/ef710d45-56b9-4c8a-9836-e056cef26d40"
+      }
+    ]
+  },
+  "posts": {
+    "DePWheExTNg": {
+      "account": "giannagiorlando",
+      "fetched_at": "2026-12-05T12:09:57+00:00",
+      "processed_at": "2026-12-05T12:10:41+00:00",
+      "reason": "music production tutorials, not a music recommendation",
+      "status": "skipped",
+      "url": "https://www.instagram.com/p/DePWheExTNg/",
+      "via": "browser"
+    },
+    "Dga9QbDCJPN": {
+      "account": "slowly.diving",
+      "albums": [
+        {
+          "album_id": "550083251",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "566657258",
+          "playlist": "Tips · Indie & Alternative",
+          "status": "added"
+        },
+        {
+          "album_id": "568394642",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "539523953",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "572416351",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "553163137",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "543243764",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "561764146",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "557253494",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        },
+        {
+          "album_id": "575262613",
+          "playlist": "Tips · Shoegaze & Dream Pop",
+          "status": "added"
+        }
+      ],
+      "fetched_at": "2026-12-05T12:09:57+00:00",
+      "processed_at": "2026-12-05T12:10:41+00:00",
+      "status": "matched",
+      "url": "https://www.instagram.com/p/Dga9QbDCJPN/",
+      "via": "browser"
+    }
+  }
+}

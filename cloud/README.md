@@ -17,7 +17,7 @@ Each run ends by:
 A separate weekly routine wakes the project thread "New releases" on Friday afternoons and follows `prompts/releases.md`. `releases.py` lists the albums, EPs and singles of every Tidal favorite and reports the ones not seen before that came out in the last 30 days (or that Tidal lists ahead of their date). It refills the Tidal playlist "New from my favorites" with that week's new tracks, renders `report/releases.html` (published to `releases_artifact_url` in `config.json`), and keeps every release it has seen in `data/releases.json`.
 
 ## Music tips
-A weekly routine (Sunday mornings) follows `prompts/music_tips.md`. `music_tips.py` reads new posts from the saved Instagram collection "music tips" with Alfred's session cookie, slowly and at most 40 posts a run. Claude identifies the recommended albums from the caption, on-screen text, covers (3x3 grids are split into crops) and speech (faster-whisper). Each guess is checked against Tidal search, and ties are broken by the account's genre history. The full albums are then added to private playlists "Tips · <bucket>" in 12 genre buckets taken from `data/artist_profiles.json`. A playlist that would pass 120 tracks continues in "… 2", "… 3", and so on. Albums are only ever added, never removed. If Instagram refuses the cookie, the run falls back to the built-in browser on Alfred's computer.
+A weekly routine (Sunday mornings) follows `prompts/music_tips.md`. Instagram refuses data requests from cloud addresses, so the run reads the saved collection "Musictips" in the built-in browser on Alfred's Mac, where he is logged in, using `browser/music_tips.js`. It takes up to 40 new posts per run, and the Claude desktop app must be open. Claude identifies the recommended albums from the caption, on-screen text, covers (3x3 grids too) and burned-in subtitles. Each guess is checked against Tidal search, and ties are broken by the account's genre history. The full albums are then added to private playlists "Tips · <bucket>" in 12 genre buckets taken from `data/artist_profiles.json`. A playlist that would pass 120 tracks continues in "… 2", "… 3", and so on. Albums are only ever added, never removed. If the browser isn't available, the run tries the cookie route (`music_tips.py fetch`, with audio transcripts) once and otherwise skips the week.
 
 ## Scope
 German-speaking Switzerland, plus Biel and Fribourg, from today to six months ahead, open airs included. See `prompts/lessons.md`.
@@ -37,7 +37,7 @@ German-speaking Switzerland, plus Biel and Fribourg, from today to six months ah
 | `data/concerts.json` | All tracked shows |
 | `releases.py`, `prompts/releases.md` | Weekly new-releases check |
 | `data/releases.json` | Every release seen so far, with status and first-seen date |
-| `music_tips.py`, `prompts/music_tips.md` | Weekly Instagram music tips → Tidal genre playlists |
+| `music_tips.py`, `prompts/music_tips.md`, `browser/music_tips.js` | Weekly Instagram music tips → Tidal genre playlists |
 | `data/music_tips.json` | Seen posts, added albums and the playlists per bucket |
 | `data/ig_accounts.json` | Genre history per Instagram account. Add `"seed_buckets": ["Shoegaze & Dream Pop"]` to an account to seed it |
 | `runs/` | One summary per run |
