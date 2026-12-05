@@ -14,3 +14,7 @@ dependencies = [
     "openai>=1.0",
     "beautifulsoup4>=4.12",
 ]
+
+[project.optional-dependencies]
+# Speech-to-text for cloud/music_tips.py (spoken album names in reels).
+tips = ["faster-whisper>=1.0", "onnxruntime<1.24; python_version < '3.11'"]

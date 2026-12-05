@@ -16,6 +16,9 @@ Each run ends by:
 ## New releases
 A separate weekly routine wakes the project thread "New releases" on Friday afternoons and follows `prompts/releases.md`. `releases.py` lists the albums, EPs and singles of every Tidal favorite and reports the ones not seen before that came out in the last 30 days (or that Tidal lists ahead of their date). It refills the Tidal playlist "New from my favorites" with that week's new tracks, renders `report/releases.html` (published to `releases_artifact_url` in `config.json`), and keeps every release it has seen in `data/releases.json`.
 
+## Music tips
+A weekly routine (Sunday mornings) follows `prompts/music_tips.md`. `music_tips.py` reads new posts from the saved Instagram collection "music tips" with Alfred's session cookie, slowly and at most 40 posts a run. Claude identifies the recommended albums from the caption, on-screen text, covers (3x3 grids are split into crops) and speech (faster-whisper). Each guess is checked against Tidal search, and ties are broken by the account's genre history. The full albums are then added to private playlists "Tips · <bucket>" in 12 genre buckets taken from `data/artist_profiles.json`. A playlist that would pass 120 tracks continues in "… 2", "… 3", and so on. Albums are only ever added, never removed. If Instagram refuses the cookie, the run falls back to the built-in browser on Alfred's computer.
+
 ## Scope
 German-speaking Switzerland, plus Biel and Fribourg, from today to six months ahead, open airs included. See `prompts/lessons.md`.
 
@@ -34,12 +37,16 @@ German-speaking Switzerland, plus Biel and Fribourg, from today to six months ah
 | `data/concerts.json` | All tracked shows |
 | `releases.py`, `prompts/releases.md` | Weekly new-releases check |
 | `data/releases.json` | Every release seen so far, with status and first-seen date |
+| `music_tips.py`, `prompts/music_tips.md` | Weekly Instagram music tips → Tidal genre playlists |
+| `data/music_tips.json` | Seen posts, added albums and the playlists per bucket |
+| `data/ig_accounts.json` | Genre history per Instagram account. Add `"seed_buckets": ["Shoegaze & Dream Pop"]` to an account to seed it |
 | `runs/` | One summary per run |
 | `report/index.html` | The rendered report that gets published |
 
 ## Setup
 - **Cloud environment.** Network access set to Custom with `api.tidal.com`, `auth.tidal.com` and `login.tidal.com` allowed (the device login works without `link.tidal.com`). Claude's web fetch goes through the same egress policy, so venue calendars are only readable with Network access set to Full (with Custom, runs fall back to web-search snippets).
 - **Tidal token.** Run `uv run python -u cloud/tidal_sync.py --login` once in the "Concert runs" thread and approve the printed link. The refresh token is saved to the project's private shared folder (`/mnt/project-files/tidal/tidal_session.json`, never committed). A `TIDAL_REFRESH_TOKEN` environment variable, if set, takes precedence.
+- **Instagram cookie.** Upload a text file with `sessionid`, `csrftoken` and `ds_user_id` in the music tips thread. `music_tips.py cookie <file> --check` saves it to `/mnt/project-files/instagram/session.json` (never committed) and checks that the collection is reachable. The network allowlist needs `www.instagram.com`, `*.cdninstagram.com` and `*.fbcdn.net` (and `huggingface.co` for the first Whisper model download).
 - **Changing the schedule or prompts.** The routines only say "follow `cloud/prompts/<kind>.md`", so edits to these files take effect on the next run.
 
 ## Local dry run
