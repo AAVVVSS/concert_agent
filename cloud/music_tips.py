@@ -554,8 +554,24 @@ def album_entry(album, profiles: dict) -> dict:
 def candidates_for(session, guess: dict, profiles: dict, prior: dict) -> list[dict]:
     import tidalapi
 
-    artist, album = guess.get("artist"), guess.get("album")
+    artist, album, track = guess.get("artist"), guess.get("album"), guess.get("track")
     found: dict[int, dict] = {}
+    if track and not album:
+        # A song was named: offer the albums it appears on (the run adds the whole album).
+        for t in session.search(f"{artist or ''} {track}".strip(), models=[tidalapi.media.Track], limit=10).get("tracks", []):
+            if similar(t.name, track) < 0.6 or (artist and similar(t.artist.name if t.artist else "", artist) < 0.6):
+                continue
+            if t.album is not None:
+                a = session.album(t.album.id)
+                found.setdefault(a.id, {**album_entry(a, profiles), "via_track": t.name})
+        out = []
+        for c in found.values():
+            s_artist = similar(c["artist"], artist) if artist else 0.5
+            score = 0.6 * s_artist + (0.25 if c["type"] == "ALBUM" else 0.1) + 0.05 * prior.get(c["bucket"], 0)
+            score += 0.1 * min((c["popularity"] or 0) / 100, 1)
+            out.append({**c, "score": round(score, 3), "match": {"artist": round(s_artist, 2), "track": c["via_track"]}})
+        out.sort(key=lambda c: c["score"], reverse=True)
+        return dedupe_versions(out)[:6]
     if album:
         q = f"{artist or ''} {album}".strip()
         for a in session.search(q, models=[tidalapi.album.Album], limit=15).get("albums", []):
@@ -724,7 +740,8 @@ def cmd_apply(args) -> None:
                     results.append({"album_id": aid, "status": "already added"})
                     continue
                 profile = profiles.get(str(artist.id))
-                bucket = a.get("bucket") if a.get("bucket") in BUCKETS else bucket_for(profile)
+                # The artist profile decides; the run's own bucket only fills in when there is none.
+                bucket = bucket_for(profile) or (a.get("bucket") if a.get("bucket") in BUCKETS else None)
                 flag = None
                 if bucket is None:
                     prior = account_prior(accounts, account)
@@ -774,7 +791,10 @@ def cmd_apply(args) -> None:
         state["last_apply"] = now_iso()
         save(STATE_FILE, state)
         save(ACCOUNTS_FILE, accounts)
-        save(RUNS_DIR / f"{today}-music-tips.json", run)
+        dest, n = RUNS_DIR / f"{today}-music-tips.json", 2
+        while dest.exists():  # a second run on the same day keeps the first one's log
+            dest, n = RUNS_DIR / f"{today}-music-tips-{n}.json", n + 1
+        save(dest, run)
     print(f"Added {len(added)} album(s) | already there {len(repeats)} | unmatched {len(unmatched)} | not music {len(skipped)} | failed {len(failed)}")
     for f in failed:
         print("  failed:", f)
@@ -786,7 +806,18 @@ def phone_message(run: dict) -> str:
     if not added and not unmatched and not run.get("skipped"):
         return "No new music tips this week."
     lines = []
-    if added:
+    if added and len(added) > 15:
+        # A big batch (e.g. the backlog): counts per playlist, and only the matches worth checking.
+        lines.append(f"{len(added)} albums from your music tips:")
+        per: dict[str, int] = {}
+        for r in added:
+            per[r["playlist"]] = per.get(r["playlist"], 0) + 1
+        lines += [f"- {name}: {n}" for name, n in sorted(per.items(), key=lambda x: -x[1])]
+        low = [r for r in added if r["low_confidence"]]
+        if low:
+            lines.append(f"\nWorth a check ({len(low)}):")
+            lines += [f"- {r['artist']}: {r['title']}" + (f" ({r['note']})" if r.get("note") else "") for r in low]
+    elif added:
         lines.append(f"{len(added)} album{'s' if len(added) != 1 else ''} from your music tips:")
         for r in added:
             mark = " ⚠︎ check" if r["low_confidence"] else ""

@@ -36,12 +36,13 @@ Some posts recommend several albums (lists, grids); record each. A post may only
 The account matters: `cloud/data/ig_accounts.json` shows which buckets each account has posted (and any seeds Alfred wrote). A shoegaze account's "Hum" is more likely the 90s space rock band than anything else.
 
 Write `cloud/runs/tmp/music_tips/guesses.json`:
-`[{"shortcode", "account", "items": [{"artist", "album" (or null), "source": "caption|frame|cover|audio", "certainty": 0-1}]}]`
+`[{"shortcode", "account", "items": [{"artist", "album" (or null), "track"?, "source": "caption|frame|cover|audio", "certainty": 0-1}]}]`
+When a post names songs rather than albums, give `track` (and no `album`): the search then offers the album each song is on, and the whole album gets added.
 
 ## 4. Check against Tidal
 `uv run python cloud/music_tips.py search cloud/runs/tmp/music_tips/guesses.json` writes `candidates.json`: up to 6 Tidal albums per guess with a score, the bucket (from the artist profile), and the account's bucket history. Pick the right album per item. Prefer the original album over deluxe or remaster versions. If a record isn't on Tidal, leave it out and give the reason.
 
-**Artist profiles.** The search prints top candidates without a profile in `cloud/data/artist_profiles.json`. For each artist you pick that has none, write a profile as described in `cloud/prompts/profiles.md` into `cloud/runs/tmp/profiles.json` and run `python3 cloud/concerts.py profiles-merge cloud/runs/tmp/profiles.json`. The bucket comes from the profile's styles (first one that maps wins), then its genres. If a profile you see is clearly wrong or stale, fix it the same way. Use `"bucket"` on a decision only when the profile can't express it.
+**Artist profiles.** The search prints top candidates without a profile in `cloud/data/artist_profiles.json`. For each artist you pick that has none, write a profile as described in `cloud/prompts/profiles.md` into `cloud/runs/tmp/profiles.json` and run `python3 cloud/concerts.py profiles-merge cloud/runs/tmp/profiles.json`. The bucket comes from the profile's styles (first one that maps wins), then its genres. If a profile you see is clearly wrong or stale, fix it the same way. When a run brings more than about 10 new artists, write profiles only for those with a Tidal bio and give the rest a `"bucket"` on the decision (from the post's context and the account), so the run stays manageable. A profile, when there is one, always decides the bucket.
 
 Write `cloud/runs/tmp/music_tips/decisions.json`:
 `[{"shortcode", "account", "albums": [{"album_id", "confidence": "high|medium|low", "source", "note"?, "bucket"?}], "reason"?}]`

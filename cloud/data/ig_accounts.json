@@ -1,10 +1,106 @@
 {
+  "_suenasuena_": {
+    "buckets": {
+      "Latin & World": 2
+    },
+    "last_match": "2026-12-05",
+    "posts": 2
+  },
+  "agusarcolia": {
+    "buckets": {
+      "Indie & Alternative": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
+  "byreprised": {
+    "buckets": {
+      "Indie & Alternative": 1,
+      "Psych & Kraut": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 2
+  },
+  "erikafreizz": {
+    "buckets": {
+      "Electronic": 1,
+      "Psych & Kraut": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 2
+  },
+  "erikgarciaofficial": {
+    "buckets": {
+      "Indie & Alternative": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
+  "isabellemcbrideee": {
+    "buckets": {
+      "Electronic": 1,
+      "Hip Hop, R&B & Soul": 1,
+      "Indie & Alternative": 4,
+      "Shoegaze & Dream Pop": 2
+    },
+    "last_match": "2026-12-05",
+    "posts": 8
+  },
+  "rbgtalk": {
+    "buckets": {
+      "Post-rock & Experimental": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
+  "sangelitoz": {
+    "buckets": {
+      "Hip Hop, R&B & Soul": 1
+    },
+    "last_match": "2026-12-05",
+    "posts": 1
+  },
   "slowly.diving": {
     "buckets": {
       "Indie & Alternative": 1,
-      "Shoegaze & Dream Pop": 9
+      "Latin & World": 1,
+      "Metal & Punk": 4,
+      "Post-punk & Darkwave": 1,
+      "Post-rock & Experimental": 1,
+      "Shoegaze & Dream Pop": 49
     },
     "last_match": "2026-12-05",
-    "posts": 10
+    "posts": 57
+  },
+  "stirred.blessings": {
+    "buckets": {
+      "Electronic": 2,
+      "Indie & Alternative": 1,
+      "Metal & Punk": 5
+    },
+    "last_match": "2026-12-05",
+    "posts": 8
+  },
+  "tape.wounds": {
+    "buckets": {
+      "Misc": 1,
+      "Shoegaze & Dream Pop": 19
+    },
+    "last_match": "2026-12-05",
+    "posts": 20
+  },
+  "theturtlenek": {
+    "buckets": {
+      "Electronic": 2
+    },
+    "last_match": "2026-12-05",
+    "posts": 2
+  },
+  "trending.raps": {
+    "buckets": {
+      "Post-punk & Darkwave": 7
+    },
+    "last_match": "2026-12-05",
+    "posts": 7
   }
 }
