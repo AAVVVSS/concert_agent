@@ -67,6 +67,9 @@ IG_SESSION_FILE = Path(os.environ.get("IG_SESSION_FILE", "/mnt/project-files/ins
 
 COLLECTION_NAME = "music tips"
 PLAYLIST_PREFIX = "Tips · "
+# A big list post (a topster, a year-end list) gets its own playlist once Alfred says yes:
+# decisions carry "list": "<name>" and its albums go to "Tips · List · <name>", not to a genre bucket.
+LIST_PREFIX = "List · "
 PLAYLIST_CAP = 120
 DEFAULT_LIMIT = 40
 FRAMES_PER_VIDEO = 12
@@ -671,8 +674,9 @@ def target_playlist(session, state: dict, bucket: str, n_tracks: int) -> dict:
     n = len(lists) + 1
     name = playlist_name(bucket, n)
     existing = next((p for p in session.user.playlists() if p.name == name), None)
-    pl = existing or session.user.create_playlist(
-        name, f"Albums recommended in my saved Instagram music tips ({bucket}). Added automatically, never removed.")
+    desc = (f"Albums from one saved Instagram list post ({bucket[len(LIST_PREFIX):]})." if bucket.startswith(LIST_PREFIX)
+            else f"Albums recommended in my saved Instagram music tips ({bucket}).")
+    pl = existing or session.user.create_playlist(name, desc + " Added automatically, never removed.")
     try:
         if session.playlist(pl.id).public:
             pl.set_playlist_private()
@@ -682,6 +686,18 @@ def target_playlist(session, state: dict, bucket: str, n_tracks: int) -> dict:
              "created_at": now_iso()}
     lists.append(entry)
     return entry
+
+
+def with_backoff(fn, tries: int = 6):
+    """Retry a Tidal call that hit the rate limit (TooManyRequests), waiting longer each time."""
+    import time
+    for k in range(tries):
+        try:
+            return fn()
+        except Exception as e:
+            if "TooManyRequests" not in type(e).__name__ or k == tries - 1:
+                raise
+            time.sleep(min(60, 5 * 2 ** k))
 
 
 def all_tracks(album) -> list:
@@ -720,6 +736,8 @@ def cmd_apply(args) -> None:
         post_info = state["posts"].setdefault(code, {})
         account = d.get("account") or post_info.get("account")
         albums = [a for a in (d.get("albums") or []) if a.get("album_id")]
+        list_name = d.get("list")
+        list_state = state.setdefault("lists", {}).setdefault(list_name, {"posts": [code], "albums": []}) if list_name else None
         if not albums and d.get("skip"):
             skipped.append({"shortcode": code, "account": account, "reason": d.get("reason", "")})
             post_info.update({"status": "skipped", "reason": d.get("reason", ""), "processed_at": now_iso()})
@@ -732,9 +750,13 @@ def cmd_apply(args) -> None:
         for a in albums:
             aid = str(a["album_id"])
             try:
-                album = session.album(int(aid))
+                album = with_backoff(lambda: session.album(int(aid)))
                 artist = album.artist
-                if aid in state["albums"]:
+                if list_state is not None and aid in list_state["albums"]:
+                    repeats.append({"shortcode": code, "title": album.name, "artist": artist.name})
+                    results.append({"album_id": aid, "status": "already added"})
+                    continue
+                if list_state is None and aid in state["albums"]:
                     state["albums"][aid]["posts"] = sorted(set(state["albums"][aid]["posts"]) | {code})
                     repeats.append({"shortcode": code, "title": album.name, "artist": artist.name})
                     results.append({"album_id": aid, "status": "already added"})
@@ -743,11 +765,13 @@ def cmd_apply(args) -> None:
                 # The artist profile decides; the run's own bucket only fills in when there is none.
                 bucket = bucket_for(profile) or (a.get("bucket") if a.get("bucket") in BUCKETS else None)
                 flag = None
+                if list_name:
+                    bucket = LIST_PREFIX + list_name
                 if bucket is None:
                     prior = account_prior(accounts, account)
                     bucket = max(prior, key=prior.get) if prior else MISC
                     flag = "no artist profile; bucket guessed from the account"
-                tracks = [t for t in all_tracks(album) if getattr(t, "available", True)]
+                tracks = [t for t in with_backoff(lambda: all_tracks(album)) if getattr(t, "available", True)]
                 if not tracks:
                     failed.append(f"{artist.name} - {album.name}: no playable tracks")
                     continue
@@ -772,6 +796,10 @@ def cmd_apply(args) -> None:
                     "low_confidence": confidence == "low" or bool(flag),
                 }
                 added.append(row)
+                if list_state is not None:
+                    list_state["albums"].append(aid)
+                    results.append({"album_id": aid, "status": "added", "playlist": pl["name"]})
+                    continue
                 state["albums"][aid] = {"title": album.name, "artist": artist.name, "bucket": bucket,
                                         "playlist": pl["name"], "added": today, "posts": [code],
                                         "confidence": confidence}
