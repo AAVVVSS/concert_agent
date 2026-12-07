@@ -25,14 +25,14 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://kaufleuten.ch/events/",
-    "notes": "/programm/ returns client error; /events/ has full list (concerts + parties + comedy/literature). Some Kaufleuten-promoted shows are at Volkshaus (Ursus & Nadeschkin, Xande de Pilares) or Dynamo (Soft Loft)."
+    "notes": "/programm/ returns client error; /events/ has ~128 entries (concerts + parties + comedy/literature). Ask WebFetch for 'Konzert'-labelled events in horizon only, else it truncates. Some Kaufleuten-promoted shows are at Volkshaus (Xande de Pilares) or Dynamo (Soft Loft). DJ/club acts (Paul van Dyk, Damian Lazarus, Adam Ten) are not labelled Konzert."
   },
   {
     "name": "Volkshaus Zürich",
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.volkshaus.ch/veranstaltungen",
-    "notes": "full program list"
+    "notes": "Full program (~250 entries to 2028), no per-event pages; ticket links used as url. Ask WebFetch for concerts only within horizon or it summarises instead of listing."
   },
   {
     "name": "Komplex 457",
@@ -52,8 +52,8 @@
     "name": "Rote Fabrik",
     "city": "Zürich",
     "kind": "venue",
-    "url": "https://rotefabrik.ch/programm",
-    "notes": "Calendar JS-only (confirmed 2026-11-02); no API/ICS/petzi link in HTML; petzi organiser id unknown Its shows have petzi event pages (e.g. /de/events/64639-rote-fabrik-emma-ruth-rundle/); use the 'Weitere Veranstaltungen von' link there to get the organiser id."
+    "url": "https://www.petzi.ch/de/organiser/25/",
+    "notes": "Own calendar rotefabrik.ch/programm is JS-only. Use petzi organiser page (id 25; found 2026-12-07 via 'Weitere Veranstaltungen von' on an event page); 6 events, no pagination."
   },
   {
     "name": "Mascotte",
@@ -81,14 +81,14 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.petzi.ch/de/organiser/149/",
-    "notes": "Own site blocks automated reading; petzi organiser page lists all shows."
+    "notes": "Own site blocks automated reading; petzi organiser page lists all shows. On 2026-12-07 WebFetch served a stale stored copy (retrieved 2026-10-14); recent additions may be missing."
   },
   {
     "name": "Moods",
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.moods.ch/programm",
-    "notes": "/programm shows only ~30 days (to 2026-12-30 on 2026-11-30 run); ?page=2 returns the same 30 days; 'Ganzes Programm laden' has no URL; programme PDF link fails to fetch. Excludes cancelled shows marked 'Abgesagt'."
+    "notes": "/programm shows only ~30 days (to 2027-01-05 on 2026-12-07 run); ?page=2 returns the same 30 days; 'Ganzes Programm laden' has no URL; programme PDF link fails to fetch. Excludes cancelled shows marked 'Abgesagt'."
   },
   {
     "name": "Stall 6",
@@ -277,7 +277,7 @@
     "city": "St. Gallen",
     "kind": "venue",
     "url": "https://www.grabenhalle.ch/programm/",
-    "notes": "program published ~1-2 months ahead; on 2026-11-23 listing ran to 2027-02-05 in one fetch; multi-day 'bis' entries are late shows, use start date"
+    "notes": "on 2026-12-07 listing ran to 2027-10 in one fetch (page ~111k chars, first 100k covers through Oct 2027); multi-day bis entries are late shows, use start date"
   },
   {
     "name": "Royal",
@@ -291,7 +291,7 @@
     "city": "Aarau",
     "kind": "venue",
     "url": "https://www.petzi.ch/de/organiser/5/",
-    "notes": "Own site blocks automated reading. As of 2026-11-30 base petzi page shows past+upcoming to 2027-04-23 (with gap 2027-01-10..03-10); ?page=2 now adds new events (Futterfabrik finale 01-07..09, BLUAI, Honahlei, Ruby Haunt 2027-03-24, KIFF ON 04-02..04, EAZ & Xen, Alberta Cross). Always read ?page=2. Nothing after 2027-04-23 yet."
+    "notes": "Own site blocks automated reading. As of 2026-12-07 base petzi page and ?page=2 return the identical 27 entries 2026-12-09..2027-04-23 (gap 2027-01-10..03-10); still read ?page=2 in case it diverges again. Nothing after 2027-04-23 yet."
   },
   {
     "name": "Kulturfabrik Kofmehl",
@@ -312,7 +312,7 @@
     "city": "Schaffhausen",
     "kind": "venue",
     "url": "https://kammgarn.ch/",
-    "notes": "event pages kammgarn.ch/event/<slug>/; not kammgarn.de (Kaiserslautern)"
+    "notes": "event pages kammgarn.ch/event/<slug>/; not kammgarn.de (Kaiserslautern). Homepage lists program only to ~2027-04-17 plus a few 'neu bestätigt' teasers (Carrousel 2027-11-12)."
   },
   {
     "name": "Galvanik",
@@ -332,8 +332,8 @@
     "name": "Fri-Son",
     "city": "Fribourg",
     "kind": "venue",
-    "url": "https://www.petzi.ch/de/organiser/29/",
-    "notes": "Own site serves stale pages; petzi organiser page lists all shows."
+    "url": "https://www.petzi.ch/de/organiser/29/?page=2",
+    "notes": "Own site serves stale pages. WebFetch returns a stale stored copy (Oct 2026) of the base petzi organiser page /organiser/29/; ?page=2 gives the current list (2026-12-07: 21 shows to 2027-05-29)."
   },
   {
     "name": "Bad Bonn",
@@ -347,7 +347,7 @@
     "city": "Biel/Bienne",
     "kind": "venue",
     "url": "https://www.petzi.ch/de/organiser/200/",
-    "notes": "KartellCulturel (Le Singe) petzi organiser page; base page shows 54 entries ending 2027-02-13. As of 2026-11-30 ?page=2 returns 50 entries 2026-12-04..2028-01-28 (covers Feb-May 2027 again, incl. Traktorkestar 2027-04-30). Always read ?page=2. Many comedy/cabaret/readings: filter (Judith Bach, Jess Jochimsen, Valerio Moser, Simon Chen, Patti Basler, Sven Ivanic, Renato Kaiser, Ohne Rolf)."
+    "notes": "KartellCulturel (Le Singe) petzi organiser page. As of 2026-12-07 base page and ?page=2 return the identical 49 entries 2026-12-10..2028-01-28; still read ?page=2 in case it diverges. Many comedy/cabaret/readings: filter (Judith Bach, Jess Jochimsen, Valerio Moser, Simon Chen, Patti Basler, Sven Ivanic, Renato Kaiser, Ohne Rolf, Improvisationstheater, Peter-Bichsel-Soirée)."
   },
   {
     "name": "Neubad Luzern",
@@ -361,7 +361,7 @@
     "city": "Zürich",
     "kind": "aggregator",
     "url": "https://stadtkonzerte.ch/konzertnews",
-    "notes": "Homepage, /konzerte and /konzerte?region=X are JS-rendered (Angular placeholders, no dates). Use /konzertnews (announcements, NOT sorted by date; reader truncates after ~95 entries) and /konzerttipps (~25 dated picks, headliners only); event links are /artists/<slug>."
+    "notes": "Homepage, /konzerte and /konzerte?region=X are JS-rendered. /konzertnews: a generic full-list prompt is refused (~250 entries, no /artists/ slugs in reader text); instead fetch it twice with city-filtered prompts (Zürich; other German-speaking towns) asking for compact one-line output. /konzerttipps (~30 dated picks, headliners only) gives /artists/<slug> links."
   },
   {
     "name": "petzi (Swiss club ticketing)",
@@ -438,7 +438,7 @@
     "city": "Zermatt",
     "kind": "openair",
     "url": "https://zermatt-unplugged.ch/en/program/",
-    "notes": "6-10 Apr 2027 confirmed; program page (checked 2026-11-30) still has no lineup: says line-up announced on 3 Dec, 48h pre-sale from 14 Dec. Recheck after 3 Dec 2026."
+    "notes": "6-10 Apr 2027; full lineup published 3 Dec 2026 (read 2026-12-07, 20 acts). 48h pre-sale from 14 Dec."
   },
   {
     "name": "Heitere Open Air",
