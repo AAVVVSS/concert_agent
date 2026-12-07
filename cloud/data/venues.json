@@ -179,7 +179,7 @@
     "city": "Basel",
     "kind": "venue",
     "url": "https://atlantis-basel.ch/musik-kultur/",
-    "notes": "Page shows 'Loading...' above the calendar but the events are in the fetched HTML (no years; infer from weekdays). 2026-11-30 morning fetch hit a server error, the backup pass read it fine. Many tribute shows and unnamed parties."
+    "notes": "Page shows 'Loading...' above the calendar but the events are in the fetched HTML (no years; infer from weekdays). Intermittently unreachable in the morning sweep (2026-11-30, 2026-12-07); the backup pass read it fine both times. Many tribute shows and unnamed parties."
   },
   {
     "name": "Gannet",
