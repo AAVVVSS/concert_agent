@@ -1,0 +1,367 @@
+{
+  "coming": [],
+  "date": "2026-12-11",
+  "failed": [],
+  "favorites": 707,
+  "first_run": false,
+  "new": [
+    {
+      "artist": "YONAKA",
+      "artist_id": "7598676",
+      "artists": [
+        "YONAKA"
+      ],
+      "cover": "https://resources.tidal.com/images/09bb7a89/5e64/4821/9ee7/328c6e5de987/320x320.jpg",
+      "explicit": false,
+      "id": "580013649",
+      "kind": "Single",
+      "release_date": "2026-12-11",
+      "title": "Lane Girl",
+      "tracks": 1,
+      "url": "https://tidal.com/album/580013649"
+    },
+    {
+      "artist": "Warpaint",
+      "artist_id": "3722866",
+      "artists": [
+        "Warpaint"
+      ],
+      "cover": "https://resources.tidal.com/images/abdfd7dc/f9d5/4d9b/968a/9930ef4bbb2b/320x320.jpg",
+      "explicit": true,
+      "id": "580523895",
+      "kind": "Album",
+      "release_date": "2026-12-11",
+      "title": "Artifact (Live)",
+      "tracks": 16,
+      "url": "https://tidal.com/album/580523895"
+    },
+    {
+      "artist": "Summer Walker",
+      "artist_id": "9329127",
+      "artists": [
+        "Wale",
+        "Summer Walker"
+      ],
+      "cover": "https://resources.tidal.com/images/556390d5/3d17/4cd2/a94b/0751fa0764a1/320x320.jpg",
+      "explicit": true,
+      "id": "584917166",
+      "kind": "Single",
+      "release_date": "2026-12-11",
+      "title": "Fly Away Pt. 2",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584917166"
+    },
+    {
+      "artist": "Panda Bear",
+      "artist_id": "3609536",
+      "artists": [
+        "Panda Bear"
+      ],
+      "cover": "https://resources.tidal.com/images/9adfdd58/c2f0/444b/8e98/e9a7c1e36370/320x320.jpg",
+      "explicit": false,
+      "id": "567288911",
+      "kind": "Album",
+      "release_date": "2026-12-11",
+      "title": "pb band live 25 at power station",
+      "tracks": 17,
+      "url": "https://tidal.com/album/567288911"
+    },
+    {
+      "artist": "Oliver Tree",
+      "artist_id": "8035907",
+      "artists": [
+        "YumiChan",
+        "Oliver Tree"
+      ],
+      "cover": "https://resources.tidal.com/images/f774619c/c8f9/41b5/b035/1ee40d722a31/320x320.jpg",
+      "explicit": true,
+      "id": "584924605",
+      "kind": "Single",
+      "release_date": "2026-12-11",
+      "title": "Hurt",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584924605"
+    },
+    {
+      "artist": "Oklou",
+      "artist_id": "8140560",
+      "artists": [
+        "Oklou",
+        "rob"
+      ],
+      "cover": "https://resources.tidal.com/images/67ce7509/f532/445f/a9bb/d00ab91b04c4/320x320.jpg",
+      "explicit": false,
+      "id": "566577852",
+      "kind": "Album",
+      "release_date": "2026-12-11",
+      "title": "In Waves (Original Soundtrack)",
+      "tracks": 23,
+      "url": "https://tidal.com/album/566577852"
+    },
+    {
+      "artist": "Lolo Zouaï",
+      "artist_id": "9147884",
+      "artists": [
+        "Lolo Zouaï"
+      ],
+      "cover": "https://resources.tidal.com/images/189483a2/f725/4668/bf57/ef33c709592f/320x320.jpg",
+      "explicit": false,
+      "id": "581657284",
+      "kind": "EP",
+      "release_date": "2026-12-11",
+      "title": "5432ON",
+      "tracks": 3,
+      "url": "https://tidal.com/album/581657284"
+    },
+    {
+      "artist": "Kehlani",
+      "artist_id": "5652094",
+      "artists": [
+        "Kehlani"
+      ],
+      "cover": "https://resources.tidal.com/images/0eff1e45/ab53/422f/8432/552dc5de7489/320x320.jpg",
+      "explicit": true,
+      "id": "586237273",
+      "kind": "Album",
+      "release_date": "2026-12-11",
+      "title": "Kehlani, Live from Blue Note LA",
+      "tracks": 23,
+      "url": "https://tidal.com/album/586237273"
+    },
+    {
+      "artist": "Four Tet",
+      "artist_id": "3520717",
+      "artists": [
+        "Four Tet"
+      ],
+      "cover": "https://resources.tidal.com/images/b6fddc2e/c34e/4a9a/a4ae/21a9d5ec5a33/320x320.jpg",
+      "explicit": false,
+      "id": "585094784",
+      "kind": "Album",
+      "release_date": "2026-12-11",
+      "title": "Ringer LP",
+      "tracks": 6,
+      "url": "https://tidal.com/album/585094784"
+    },
+    {
+      "artist": "Fenne Lily",
+      "artist_id": "7773162",
+      "artists": [
+        "Fenne Lily"
+      ],
+      "cover": "https://resources.tidal.com/images/85176e98/5f96/4ce4/a719/4f6ba61733b2/320x320.jpg",
+      "explicit": false,
+      "id": "575394164",
+      "kind": "Single",
+      "release_date": "2026-12-11",
+      "title": "in Life and on Planes",
+      "tracks": 1,
+      "url": "https://tidal.com/album/575394164"
+    },
+    {
+      "artist": "Audrey MiKa",
+      "artist_id": "10005397",
+      "artists": [
+        "Adam Pastel",
+        "Audrey MiKa"
+      ],
+      "cover": "https://resources.tidal.com/images/b80aff45/360f/48cf/b956/0d0d0552f856/320x320.jpg",
+      "explicit": true,
+      "id": "584180644",
+      "kind": "Single",
+      "release_date": "2026-12-11",
+      "title": "it's you",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584180644"
+    },
+    {
+      "artist": "Asteroid",
+      "artist_id": "3685562",
+      "artists": [
+        "Asteroid",
+        "Mark Wilks"
+      ],
+      "cover": "https://resources.tidal.com/images/a6788684/df7c/4cb4/a97d/f9f3336d51f6/320x320.jpg",
+      "explicit": false,
+      "id": "584277351",
+      "kind": "Single",
+      "release_date": "2026-12-11",
+      "title": "Free Your Mind",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584277351"
+    },
+    {
+      "artist": "Tusks",
+      "artist_id": "3923467",
+      "artists": [
+        "Tusks"
+      ],
+      "cover": "https://resources.tidal.com/images/a297fe0d/722c/441e/bc84/7409cbbbb44c/320x320.jpg",
+      "explicit": false,
+      "id": "559735173",
+      "kind": "Single",
+      "release_date": "2026-12-10",
+      "title": "Wildflowers",
+      "tracks": 3,
+      "url": "https://tidal.com/album/559735173"
+    },
+    {
+      "artist": "Tokischa",
+      "artist_id": "10108090",
+      "artists": [
+        "Tokischa",
+        "Laja"
+      ],
+      "cover": "https://resources.tidal.com/images/6e2ecf2b/8b9a/405e/8119/9363636a687d/320x320.jpg",
+      "explicit": true,
+      "id": "584483244",
+      "kind": "Single",
+      "release_date": "2026-12-10",
+      "title": "P#TA",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584483244"
+    },
+    {
+      "artist": "Asteroid",
+      "artist_id": "3685562",
+      "artists": [
+        "Asteroid",
+        "Quokka Music"
+      ],
+      "cover": "https://resources.tidal.com/images/ab5539fc/5390/4e48/855e/d57c6c29c2c4/320x320.jpg",
+      "explicit": false,
+      "id": "548655946",
+      "kind": "EP",
+      "release_date": "2026-12-10",
+      "title": "Rollercoaster",
+      "tracks": 4,
+      "url": "https://tidal.com/album/548655946"
+    },
+    {
+      "artist": "Asteroid",
+      "artist_id": "3685562",
+      "artists": [
+        "Asteroid",
+        "Quokka Music"
+      ],
+      "cover": "https://resources.tidal.com/images/185dbd2c/dda0/4338/ab65/5474c1e5282d/320x320.jpg",
+      "explicit": false,
+      "id": "548654691",
+      "kind": "Single",
+      "release_date": "2026-12-10",
+      "title": "After All",
+      "tracks": 1,
+      "url": "https://tidal.com/album/548654691"
+    },
+    {
+      "artist": "Tricky",
+      "artist_id": "17108759",
+      "artists": [
+        "Tricky"
+      ],
+      "cover": "https://resources.tidal.com/images/93215509/0413/40fe/9a99/96ab91ff8af5/320x320.jpg",
+      "explicit": false,
+      "id": "586029787",
+      "kind": "Single",
+      "release_date": "2026-12-07",
+      "title": "The Buddha",
+      "tracks": 1,
+      "url": "https://tidal.com/album/586029787"
+    },
+    {
+      "artist": "Tricky",
+      "artist_id": "17108759",
+      "artists": [
+        "Tricky"
+      ],
+      "cover": "https://resources.tidal.com/images/830e9739/6078/484a/ad58/dc4062192832/320x320.jpg",
+      "explicit": false,
+      "id": "580710224",
+      "kind": "Single",
+      "release_date": "2026-12-05",
+      "title": "larynx",
+      "tracks": 3,
+      "url": "https://tidal.com/album/580710224"
+    },
+    {
+      "artist": "Minks",
+      "artist_id": "3767618",
+      "artists": [
+        "Minks"
+      ],
+      "cover": "https://resources.tidal.com/images/01f5ad1d/bdbd/4dcb/9856/5d62465f9575/320x320.jpg",
+      "explicit": false,
+      "id": "585317781",
+      "kind": "Single",
+      "release_date": "2026-12-05",
+      "title": "One Way",
+      "tracks": 1,
+      "url": "https://tidal.com/album/585317781"
+    },
+    {
+      "artist": "Nathy Peluso",
+      "artist_id": "9149809",
+      "artists": [
+        "Nathy Peluso",
+        "Daniela Lalita"
+      ],
+      "cover": "https://resources.tidal.com/images/cf7afea9/6ecd/4bb8/bfdf/43a919feca24/320x320.jpg",
+      "explicit": false,
+      "id": "584833955",
+      "kind": "Single",
+      "release_date": "2026-12-04",
+      "title": "MALPORTADA - DANIELA LALITA REMIX",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584833955"
+    },
+    {
+      "artist": "Pink Floyd",
+      "artist_id": "9706",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "cover": "https://resources.tidal.com/images/208d56d5/44c7/43c1/ad82/b83027c9dcc1/320x320.jpg",
+      "explicit": true,
+      "id": "585796886",
+      "kind": "Album",
+      "release_date": "2026-12-02",
+      "title": "Live from the Memorial Coliseum, Portland, OR (May 12, 1977)",
+      "tracks": 11,
+      "url": "https://tidal.com/album/585796886"
+    },
+    {
+      "artist": "Eyedress",
+      "artist_id": "5151716",
+      "artists": [
+        "Slimesito",
+        "Eyedress"
+      ],
+      "cover": "https://resources.tidal.com/images/cfdd7f93/fd8a/43ff/8d4e/39b32410fc45/320x320.jpg",
+      "explicit": true,
+      "id": "584262482",
+      "kind": "Single",
+      "release_date": "2026-11-27",
+      "title": "Superstitious",
+      "tracks": 1,
+      "url": "https://tidal.com/album/584262482"
+    },
+    {
+      "artist": "Sleepwalk",
+      "artist_id": "43996228",
+      "artists": [
+        "Sleepwalk"
+      ],
+      "cover": "https://resources.tidal.com/images/58b63c40/dc2f/45ba/a621/86c8b26d8aa2/320x320.jpg",
+      "explicit": false,
+      "id": "539523953",
+      "kind": "Album",
+      "release_date": "2026-11-13",
+      "title": "View From The Outside",
+      "tracks": 10,
+      "url": "https://tidal.com/album/539523953"
+    }
+  ],
+  "playlist_url": "https://tidal.com/playlist/7f909003-f4b3-435c-914f-3119365a08ba",
+  "ran_at": "2026-12-11T14:49:00+00:00",
+  "releases_listed": 24959
+}
