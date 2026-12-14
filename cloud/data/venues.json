@@ -39,14 +39,14 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://komplex-457.ch/programm",
-    "notes": "old domain redirects (302) to komplex-457.ch"
+    "notes": "old domain redirects (302) to komplex-457.ch. /programm lists few events (4 on 2026-12-14: two parties, then Kollegah & Farid Bang 2027-09-19 and Romero 2027-10-29); event URLs are EventDetail?id=..."
   },
   {
     "name": "Dynamo",
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.dynamo.ch/events-kurse",
-    "notes": "events-kurse page lists concerts (no per-event links) ~3 weeks ahead (to 20.12 on 2026-11-30); skip Resonance Jam Sessions, courses, markets, auditions. Soft Loft 19.12 also appears on Kaufleuten list (it's at Dynamo)."
+    "notes": "events-kurse page lists concerts, courses, jam sessions, markets with per-event links (/veranstaltung/<slug>; courses under /kurs/) about 7 weeks ahead (to 31.01 on 2026-12-14). Ask WebFetch for type per event and skip Resonance Jam Sessions, courses, markets, auditions, parties. Soft Loft 19.12 also appears on Kaufleuten list (it's at Dynamo)."
   },
   {
     "name": "Rote Fabrik",
@@ -81,14 +81,14 @@
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.petzi.ch/de/organiser/149/",
-    "notes": "Own site blocks automated reading; petzi organiser page lists all shows. On 2026-12-07 WebFetch served a stale stored copy (retrieved 2026-10-14); recent additions may be missing."
+    "notes": "Own site blocks automated reading; petzi organiser page lists all shows. WebFetch keeps serving a stale stored copy (retrieved 2026-10-14) on 2026-12-07 and 2026-12-14 runs; recent additions are likely missing. Consider a cache-busting variant (e.g. ?page=1) or petzi city listing."
   },
   {
     "name": "Moods",
     "city": "Zürich",
     "kind": "venue",
     "url": "https://www.moods.ch/programm",
-    "notes": "/programm shows only ~30 days (to 2027-01-05 on 2026-12-07 run); ?page=2 returns the same 30 days; 'Ganzes Programm laden' has no URL; programme PDF link fails to fetch. Excludes cancelled shows marked 'Abgesagt'."
+    "notes": "/programm shows only ~30 days (to 2027-01-13 on 2026-12-14 run); ?page=2 returns the same 30 days; 'Ganzes Programm laden' has no URL; programme PDF link fails to fetch. Excludes cancelled shows marked 'Abgesagt'. Later shows need another source (e.g. per-artist search)."
   },
   {
     "name": "Stall 6",
@@ -137,7 +137,7 @@
     "city": "Basel",
     "kind": "venue",
     "url": "https://kaserne-basel.ch/de",
-    "notes": "Event list shows no dates. Use ?start=YYYY-MM-DD&end=YYYY-MM-DD (end exclusive) per month to see slugs, then narrow the window (down to one day) to pin a favourite's date; event pages /de/events/<slug> give lineup but no date. Listing gives no categories; most entries are theatre/dance/workshops. On 2026-11-16 nothing was listed from 2027-05-01 on."
+    "notes": "Event list shows no dates. The /de/events?start=...&end=... URLs fail (client_error, 2026-12-14); use the homepage with the window instead: https://kaserne-basel.ch/de?start=YYYY-MM-DD&end=YYYY-MM-DD (end exclusive), then narrow the window (down to one day) to pin a favourite's date; event pages /de/events/<slug> give lineup but no date. Listing gives no categories and often only slugs; most entries are theatre/dance/workshops. On 2026-12-14 the listing ran up to ~June 2027 (Notwist, Comme-and-Encore last)."
   },
   {
     "name": "Kuppel",
@@ -248,8 +248,8 @@
     "name": "Südpol",
     "city": "Kriens",
     "kind": "venue",
-    "url": "https://www.sudpol.ch/programm",
-    "notes": "sudpol.ch serves a bot-verification page to WebFetch (also ?year=2027); use stadtkonzerte.ch/locations/sudpol-kriens directly (concerts only, partial, artist links not event links). Original: https://www.sudpol.ch/programm"
+    "url": "https://stadtkonzerte.ch/locations/sudpol-kriens",
+    "notes": "sudpol.ch serves a bot-verification page to WebFetch (also ?year=2027); use stadtkonzerte.ch/locations/sudpol-kriens directly (the sudpol-luzern slug fails with client_error). Concerts only, partial, artist links not event links. Original: https://www.sudpol.ch/programm"
   },
   {
     "name": "KKL Luzern",
@@ -277,35 +277,35 @@
     "city": "St. Gallen",
     "kind": "venue",
     "url": "https://www.grabenhalle.ch/programm/",
-    "notes": "on 2026-12-07 listing ran to 2027-10 in one fetch (page ~111k chars, first 100k covers through Oct 2027); multi-day bis entries are late shows, use start date"
+    "notes": "listing runs ~10 months ahead in one fetch (page ~119k chars on 2026-12-14; first 100k covered through late May 2027, offset 100000 for the rest); multi-day bis entries are late shows, use start date"
   },
   {
     "name": "Royal",
     "city": "Baden",
     "kind": "venue",
     "url": "https://www.royalbaden.ch/",
-    "notes": ""
+    "notes": "Homepage lists full program (events at royalbaden.ch/events/<slug>) with types; filter parties, Rapid Rave Royale (techno), LAN party, MusiQuiz, comedy. Also listed on petzi organiser 225."
   },
   {
     "name": "KiFF",
     "city": "Aarau",
     "kind": "venue",
-    "url": "https://www.petzi.ch/de/organiser/5/",
-    "notes": "Own site blocks automated reading. As of 2026-12-07 base petzi page and ?page=2 return the identical 27 entries 2026-12-09..2027-04-23 (gap 2027-01-10..03-10); still read ?page=2 in case it diverges again. Nothing after 2027-04-23 yet."
+    "url": "https://www.petzi.ch/de/organiser/5/?page=2",
+    "notes": "Own site blocks automated reading. As of 2026-12-14 WebFetch returns a stale stored copy (Oct 2026) of the base petzi page /organiser/5/; ?page=2 gives the current list (22 entries 2026-12-16..2027-04-23, gap 2027-01-10..03-10; KiFF closes Futterfabrik with 'Finale' 2027-01-07..09 and reopens with 'KIFF ON!' 2027-04-02..04). Base page may still be worth a check if ?page=2 diverges. Comedy im KIFF entries: filter."
   },
   {
     "name": "Kulturfabrik Kofmehl",
     "city": "Solothurn",
     "kind": "venue",
     "url": "https://kofmehl.net/programm/",
-    "notes": "/programm/0/ shows Fabrikgeflüster news; /programm/ is the full calendar (no years shown, no event types; lots of comedy - filter by name). Blue Monday entries (bluemonday-N) are concerts. 2026-11-23 bot-verification page, but 2026-11-30 WebFetch read it fine (63 entries to 2027-11)."
+    "notes": "/programm/0/ shows Fabrikgeflüster news; /programm/ is the full calendar (no years shown, no event types; lots of comedy - filter by name: e.g. Sven Ivanić, Gurtner & Schenk, Helga Schneider, Joël von Mutzenbecher, Valerian Mollet, Charles Nguela, Cenk, Fabio Landert, Julia Steiner, Krogerus & Tschäppeler, Beziehungskosmos are not music; Pronto is a Solothurn rapper). Blue Monday entries (bluemonday-N) are concerts. WebFetch read it fine 2026-11-30 and 2026-12-14."
   },
   {
     "name": "Kulturhalle Sägegasse",
     "city": "Burgdorf",
     "kind": "venue",
     "url": "https://www.saegegasse.ch/programm",
-    "notes": "Page shows ~20 of 22 events; the rest sit behind a 'Weitere Veranstaltungen' link (not fetched). Many non-music events (PingPong, Repair Café, Geimerei): filter."
+    "notes": "As of 2026-12-14 /programm shows 19 events to 2027-04-09 and no 'Weitere Veranstaltungen' link. Many non-music events (PingPong/ODO, Repair Café, Geimerei, Kurioser Mittwoch, Töggeli, Gags ir Gass comedy): filter."
   },
   {
     "name": "Kammgarn",
@@ -319,7 +319,7 @@
     "city": "Zug",
     "kind": "venue",
     "url": "https://galvanik-zug.ch/programm/",
-    "notes": "many comedy/party events, filter to concerts. 2026-11-23 bot-verification page, but 2026-11-30 WebFetch read it fine; page shows year headings and type labels (Live/Party/Comedy/anderes)."
+    "notes": "many comedy/party events, filter to concerts. 2026-11-23 bot-verification page, but WebFetch read it fine on 2026-11-30 and 2026-12-14; page shows year headings and type labels (Live/Party/Comedy/Beizli/Jam/Festival/Theater/anderes) - keep Live, plus Festival entries (Galvanik @ Rumort Festival, Pulverturm Zug)."
   },
   {
     "name": "Mokka",
@@ -347,28 +347,28 @@
     "city": "Biel/Bienne",
     "kind": "venue",
     "url": "https://www.petzi.ch/de/organiser/200/",
-    "notes": "KartellCulturel (Le Singe) petzi organiser page. As of 2026-12-07 base page and ?page=2 return the identical 49 entries 2026-12-10..2028-01-28; still read ?page=2 in case it diverges. Many comedy/cabaret/readings: filter (Judith Bach, Jess Jochimsen, Valerio Moser, Simon Chen, Patti Basler, Sven Ivanic, Renato Kaiser, Ohne Rolf, Improvisationstheater, Peter-Bichsel-Soirée)."
+    "notes": "KartellCulturel (Le Singe) petzi organiser page. As of 2026-12-14 base page and ?page=2 still return identical entries (44 to 2027-05-01 in horizon); still read ?page=2 in case it diverges. Many comedy/cabaret/readings: filter (Judith Bach, Jess Jochimsen, Valerio Moser, Simon Chen, Patti Basler, Sven Ivanic, Renato Kaiser, Ohne Rolf, Improvisationstheater, Peter-Bichsel-Soirée); 'Jammin'' is likely a jam session."
   },
   {
     "name": "Neubad Luzern",
     "city": "Luzern",
     "kind": "venue",
     "url": "https://neubad.org/veranstaltungen",
-    "notes": "Own agenda readable (no years shown; infer from weekdays). No petzi organiser id found. Concert category only."
+    "notes": "Own agenda readable in one fetch; month headings give the year (Dec 2026 to Dec 2027 seen). No petzi organiser id found. Keep category Konzert (plus uncategorised acts that are clearly bands); skip Klubnacht, Wort, Wissen, Netzwerk, Markt."
   },
   {
     "name": "Stadtkonzerte (aggregator)",
     "city": "Zürich",
     "kind": "aggregator",
     "url": "https://stadtkonzerte.ch/konzertnews",
-    "notes": "Homepage, /konzerte and /konzerte?region=X are JS-rendered. /konzertnews: a generic full-list prompt is refused (~250 entries, no /artists/ slugs in reader text); instead fetch it twice with city-filtered prompts (Zürich; other German-speaking towns) asking for compact one-line output. /konzerttipps (~30 dated picks, headliners only) gives /artists/<slug> links."
+    "notes": "Homepage, /konzerte and /konzerte?region=X are JS-rendered. /konzertnews is a list of recent announcements (~120k chars, not a complete calendar, headliners only, gives /artists/<slug> links). The reader stops at 100000 chars: fetch with a Zürich-only prompt, with a non-Zürich German-speaking-towns prompt, and once with offset=100000 for the tail. /konzerttipps (~30 dated picks, headliners only) gives /artists/<slug> links."
   },
   {
     "name": "petzi (Swiss club ticketing)",
     "city": "Switzerland",
     "kind": "aggregator",
     "url": "https://www.petzi.ch/de/events/",
-    "notes": "/de/events/ shows only ~4 days. Use organiser pages https://www.petzi.ch/de/organiser/<id>/ (KiFF Aarau 5, Kammgarn Schaffhausen 19, Fri-Son Fribourg 29, Bad Bonn Düdingen 33, Dachstock Bern 51, Sedel Emmenbrücke 58, Gaswerk Winterthur 65, Eisenwerk Frauenfeld 87, Grabenhalle St. Gallen 104, Helsinki Zürich 149, TapTab Schaffhausen 164, Gaskessel Bern 181, KartellCulturel Biel 200 (Le Singe, Untergasse 21), Kulturhaus Royal Baden 225, Bogen F Zürich 136227, Kuppel Basel 475292); Neubad Luzern id still unknown; organiser pages list no city, and include some past events; find an id via an event page's \"Weitere Veranstaltungen von\" link."
+    "notes": "/de/events/ shows only ~4 days. Use organiser pages https://www.petzi.ch/de/organiser/<id>/ (KiFF Aarau 5, Kammgarn Schaffhausen 19, Fri-Son Fribourg 29, Bad Bonn Düdingen 33, Dachstock Bern 51, Sedel Emmenbrücke 58, Gaswerk Winterthur 65, Eisenwerk Frauenfeld 87, Grabenhalle St. Gallen 104, Helsinki Zürich 149, TapTab Schaffhausen 164, Gaskessel Bern 181, KartellCulturel Biel 200 (Le Singe, Untergasse 21), Kulturhaus Royal Baden 225, Bogen F Zürich 136227, Kuppel Basel 475292); Neubad Luzern id still unknown; organiser pages list no city or genre, and include some past events; small organisers (Bogen F, Kammgarn, Gaswerk, Royal, Eisenwerk) fit on one page (Bogen F ?page=2 returns the same list); find an id via an event page's \"Weitere Veranstaltungen von\" link."
   },
   {
     "name": "OpenAir St. Gallen",
@@ -396,7 +396,7 @@
     "city": "Interlaken",
     "kind": "openair",
     "url": "https://www.greenfieldfestival.ch/",
-    "notes": "next edition 10-12 Jun 2027 (outside horizon)"
+    "notes": "Edition 10-12 Jun 2027 is INSIDE the horizon (ends 2027-06-15). Homepage lists the announced lineup (35 acts after 2nd wave, Dec 2026), no day split yet; record with date 2027-06-10 and date_window 2027-06-10..2027-06-12. Lineup released in waves; re-read."
   },
   {
     "name": "Zürich Openair",
@@ -438,7 +438,7 @@
     "city": "Zermatt",
     "kind": "openair",
     "url": "https://zermatt-unplugged.ch/en/program/",
-    "notes": "6-10 Apr 2027; full lineup published 3 Dec 2026 (read 2026-12-07, 20 acts). 48h pre-sale from 14 Dec."
+    "notes": "6-10 Apr 2027; full lineup published 3 Dec 2026. Program page lists every act with a date and stage (read 2026-12-14: 22 distinct acts, 33 dated performances incl. multi-day residencies Olympia Vitalis, Ronnie Scott's All Stars, Soul Family). 48h pre-sale from 14 Dec."
   },
   {
     "name": "Heitere Open Air",
@@ -480,14 +480,14 @@
     "city": "Düdingen",
     "kind": "openair",
     "url": "https://kilbi.badbonn.ch/",
-    "notes": "late summer since 2025 (2026: 3-5 Sep); 2027 date TBA"
+    "notes": "late summer since 2025 (2026: 3-5 Sep); 2027 date TBA. Homepage text has no 2027 dates or lineup (read 2026-12-14); lineup not yet published."
   },
   {
     "name": "Summerdays Festival",
     "city": "Arbon",
     "kind": "openair",
     "url": "https://summerdays.ch/",
-    "notes": "late August annually (2026: 28-29 Aug); 2027 dates not on site yet (27-28 Aug 2027 unconfirmed); lineup expected mid-Nov 2026"
+    "notes": "late August annually. 2027 edition confirmed on site: 27-28 Aug 2027 (outside horizon). Lineup partly published (read 2026-12-14): Fri Amy Macdonald, Sportfreunde Stiller, BAP, Fäaschtbänkler, Megawatt; Sat Calum Scott, Dabu Fantastic, Bastian Baker, Stefanie Heinzmann, Linda Elys, special guest + TBA."
   },
   {
     "name": "Openair Lumnezia",
@@ -501,7 +501,7 @@
     "city": "Willisau",
     "kind": "openair",
     "url": "https://www.jazzfestivalwillisau.ch/",
-    "notes": "late August annually (2026: 26-30 Aug); 2027 page up but no dates yet"
+    "notes": "late August annually (2026: 26-30 Aug); 2027 page up ('2027 - Jazz Festival Willisau', save-the-date image only) but no dates or lineup in text (read 2026-12-14); lineup not yet published."
   },
   {
     "name": "Baloise Session",

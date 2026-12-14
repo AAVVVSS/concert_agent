@@ -1,0 +1,118 @@
+{
+  "kind": "weekly",
+  "ran_at": "2026-12-14T06:57:50+00:00",
+  "findings": 32,
+  "new": [
+    {
+      "id": "3819025|kuppel|2027-05-05",
+      "artist_id": 3819025,
+      "artist_name": "Fai Baba",
+      "date": "2027-05-05",
+      "venue": "Kuppel",
+      "city": "Basel",
+      "kind": "concert",
+      "url": "https://www.petzi.ch/de/events/65901-kuppel-fai-baba-domi-chansorn/",
+      "status": "confirmed",
+      "notes": "Fai Baba & Domi Chansorn; Kuppel petzi event",
+      "first_seen": "2026-12-14T06:57:50+00:00",
+      "last_seen": "2026-12-14T06:57:50+00:00",
+      "last_changed": "2026-12-14T06:57:50+00:00",
+      "history": []
+    },
+    {
+      "id": "16617727|festhalle|2027-03-26",
+      "artist_id": 16617727,
+      "artist_name": "Jule X",
+      "date": "2027-03-26",
+      "venue": "Festhalle",
+      "city": "Bern",
+      "kind": "concert",
+      "url": "https://ticketing.eventon.ch/access/shop/2027-jule-x-festhalle/ticket-list",
+      "status": "confirmed",
+      "notes": "Neue Festhalle Bern; ticket shop page via stadtkonzerte artist page (CHF 65)",
+      "first_seen": "2026-12-14T06:57:50+00:00",
+      "last_seen": "2026-12-14T06:57:50+00:00",
+      "last_changed": "2026-12-14T06:57:50+00:00",
+      "history": []
+    },
+    {
+      "id": "16617727|x tra|2027-05-01",
+      "artist_id": 16617727,
+      "artist_name": "Jule X",
+      "date": "2027-05-01",
+      "venue": "X-TRA",
+      "city": "Zürich",
+      "kind": "concert",
+      "url": "https://stadtkonzerte.ch/artists/jule-x",
+      "status": "confirmed",
+      "notes": "Project X release show; stadtkonzerte artist page with Ticketcorner event link (CHF 53/58)",
+      "first_seen": "2026-12-14T06:57:50+00:00",
+      "last_seen": "2026-12-14T06:57:50+00:00",
+      "last_changed": "2026-12-14T06:57:50+00:00",
+      "history": []
+    }
+  ],
+  "changed": [
+    {
+      "id": "6158693|kuppel|2027-04-24",
+      "artist_id": 6158693,
+      "artist_name": "Yin Yin",
+      "date": "2027-04-24",
+      "venue": "Kuppel",
+      "city": "Basel",
+      "kind": "concert",
+      "url": "https://www.petzi.ch/de/events/65900-kuppel-yin-yin-nl/",
+      "status": "confirmed",
+      "notes": "Now on Kuppel petzi page (event 65900); also stadtkonzerte",
+      "first_seen": "2026-12-07T06:59:30+00:00",
+      "last_seen": "2026-12-14T06:57:50+00:00",
+      "last_changed": "2026-12-14T06:57:50+00:00",
+      "history": [
+        {
+          "at": "2026-12-14T06:57:50+00:00",
+          "field": "status",
+          "old": "tentative",
+          "new": "confirmed"
+        }
+      ],
+      "changes": [
+        {
+          "field": "status",
+          "old": "tentative",
+          "new": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "3501074|x tra|2027-05-13",
+      "artist_id": 3501074,
+      "artist_name": "The Brian Jonestown Massacre",
+      "date": "2027-05-13",
+      "venue": "X-TRA",
+      "city": "Zürich",
+      "kind": "concert",
+      "url": "https://app.songkick.com/concerts/43548768-brian-jonestown-massacre-at-xtra",
+      "status": "confirmed",
+      "notes": "Songkick X-TRA event page; also stadtkonzerte (CHF 56.90)",
+      "first_seen": "2026-12-07T06:59:30+00:00",
+      "last_seen": "2026-12-14T06:57:50+00:00",
+      "last_changed": "2026-12-14T06:57:50+00:00",
+      "history": [
+        {
+          "at": "2026-12-14T06:57:50+00:00",
+          "field": "status",
+          "old": "tentative",
+          "new": "confirmed"
+        }
+      ],
+      "changes": [
+        {
+          "field": "status",
+          "old": "tentative",
+          "new": "confirmed"
+        }
+      ]
+    }
+  ],
+  "message": "3 new, 2 changed: Fai Baba Kuppel Wed 5 May; Jule X Festhalle Fri 26 Mar; Jule X X-TRA Sat 1 May; Yin Yin status changed; The Brian Jonestown Massacre status changed"
+}
