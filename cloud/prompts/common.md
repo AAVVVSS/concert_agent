@@ -11,7 +11,7 @@ You are running unattended, woken by a scheduled routine in the project thread "
    - To log in: run `uv run python -u cloud/tidal_sync.py --login` in the background. It prints a `link.tidal.com` URL, which you post for Alfred to approve. When it finishes, the token is saved to `/mnt/project-files/tidal/tidal_session.json`. Never print, commit or post the token itself.
 
 ## Working in parallel
-Split large batches across subagents with the Agent tool: about 10 venues or 15 artists per agent, all launched in one message. Give each agent its slice of the list, the full text of `cloud/prompts/lessons.md`, and the exact JSON shape to write to a file under `cloud/runs/tmp/`. Then combine their files yourself. Subagents use WebSearch and WebFetch. Plain `curl` only reaches hosts the environment allows.
+Split large batches across subagents with the Agent tool: about 10 venues or 15 artists per agent, all launched in one message. Give each agent its slice of the list, the full text of `cloud/prompts/lessons.md`, and the exact JSON shape to write to a file under `cloud/runs/tmp/`. For the weekly venue sweep, build each agent's instructions from `cloud/prompts/slice_agent.md` (fill in `{TODAY}` and `{HORIZON}`, append `lessons.md`, write it to `cloud/runs/tmp/AGENT.md`) and split `venues.json` into `slice_N.json` files (`v[i:i+10]` for i < 60, then `v[60:]`). Then combine their files yourself. Subagents use WebSearch and WebFetch. Plain `curl` only reaches hosts the environment allows.
 
 ## Finishing up
 1. Merge verified findings: `python3 cloud/concerts.py merge cloud/runs/tmp/findings.json --kind <weekly|monthly>`. This writes `cloud/runs/<date>-<kind>.json` and prints the phone message.
