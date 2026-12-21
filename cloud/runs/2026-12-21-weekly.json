@@ -1,0 +1,57 @@
+{
+  "kind": "weekly",
+  "ran_at": "2026-12-21T06:57:31+00:00",
+  "findings": 29,
+  "new": [
+    {
+      "id": "4646142|rote fabrik|2027-06-22",
+      "artist_id": 4646142,
+      "artist_name": "DIIV",
+      "date": "2027-06-22",
+      "venue": "Rote Fabrik",
+      "city": "Zürich",
+      "kind": "concert",
+      "url": "https://www.petzi.ch/de/events/65318-rote-fabrik-diiv/",
+      "status": "confirmed",
+      "notes": "Rote Fabrik petzi event; also stadtkonzerte",
+      "first_seen": "2026-12-21T06:57:31+00:00",
+      "last_seen": "2026-12-21T06:57:31+00:00",
+      "last_changed": "2026-12-21T06:57:31+00:00",
+      "history": []
+    },
+    {
+      "id": "10711459|mokka|2027-04-09",
+      "artist_id": 10711459,
+      "artist_name": "Yet No Yokai",
+      "date": "2027-04-09",
+      "venue": "Mokka",
+      "city": "Thun",
+      "kind": "concert",
+      "url": "https://mokka.ch/event/yet-no-yokai/",
+      "status": "confirmed",
+      "notes": "Mokka programme",
+      "first_seen": "2026-12-21T06:57:31+00:00",
+      "last_seen": "2026-12-21T06:57:31+00:00",
+      "last_changed": "2026-12-21T06:57:31+00:00",
+      "history": []
+    },
+    {
+      "id": "6158693|sudpol|2027-04-23",
+      "artist_id": 6158693,
+      "artist_name": "Yin Yin",
+      "date": "2027-04-23",
+      "venue": "Südpol",
+      "city": "Kriens",
+      "kind": "concert",
+      "url": "https://www.sudpol.ch/programm?event=yin-yin",
+      "status": "confirmed",
+      "notes": "Südpol event link via stadtkonzerte artist page (CHF 20/40); day before Kuppel Basel",
+      "first_seen": "2026-12-21T06:57:31+00:00",
+      "last_seen": "2026-12-21T06:57:31+00:00",
+      "last_changed": "2026-12-21T06:57:31+00:00",
+      "history": []
+    }
+  ],
+  "changed": [],
+  "message": "3 new, 0 changed: DIIV Rote Fabrik Tue 22 Jun; Yet No Yokai Mokka Fri 9 Apr; Yin Yin Südpol Fri 23 Apr"
+}
