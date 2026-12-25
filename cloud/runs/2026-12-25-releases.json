@@ -1,0 +1,150 @@
+{
+  "coming": [],
+  "date": "2026-12-25",
+  "failed": [],
+  "favorites": 711,
+  "first_run": false,
+  "new": [
+    {
+      "artist": "Nora En Pure",
+      "artist_id": "3707455",
+      "artists": [
+        "Nora En Pure"
+      ],
+      "cover": "https://resources.tidal.com/images/e45d8b9d/8279/4ece/8d2b/8115325a5a82/320x320.jpg",
+      "explicit": false,
+      "id": "581871616",
+      "kind": "Single",
+      "release_date": "2026-12-25",
+      "title": "In the Palm of My Hand",
+      "tracks": 2,
+      "url": "https://tidal.com/album/581871616"
+    },
+    {
+      "artist": "Fat Dog",
+      "artist_id": "41434166",
+      "artists": [
+        "Fat Dog"
+      ],
+      "cover": "https://resources.tidal.com/images/8a98e9c9/1756/4905/ad92/1d729f01923b/320x320.jpg",
+      "explicit": true,
+      "id": "588842050",
+      "kind": "Single",
+      "release_date": "2026-12-25",
+      "title": "Get Ur Freak On (triple j Like A Version)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/588842050"
+    },
+    {
+      "artist": "Dounia",
+      "artist_id": "8434703",
+      "artists": [
+        "Dounia"
+      ],
+      "cover": "https://resources.tidal.com/images/7bba1194/fcb1/49c6/991f/c191bd6e9c97/320x320.jpg",
+      "explicit": true,
+      "id": "589792513",
+      "kind": "Single",
+      "release_date": "2026-12-25",
+      "title": "Number One Fan",
+      "tracks": 1,
+      "url": "https://tidal.com/album/589792513"
+    },
+    {
+      "artist": "ANAIT",
+      "artist_id": "16748699",
+      "artists": [
+        "ANAIT"
+      ],
+      "cover": "https://resources.tidal.com/images/8790de04/386a/4908/985e/4ba342232acb/320x320.jpg",
+      "explicit": false,
+      "id": "586101420",
+      "kind": "Single",
+      "release_date": "2026-12-25",
+      "title": "Утро-371",
+      "tracks": 1,
+      "url": "https://tidal.com/album/586101420"
+    },
+    {
+      "artist": "Gracie Abrams",
+      "artist_id": "15686643",
+      "artists": [
+        "Gracie Abrams"
+      ],
+      "cover": "https://resources.tidal.com/images/3562b1b6/2a09/4a2b/b047/4acdbcb60224/320x320.jpg",
+      "explicit": false,
+      "id": "590027180",
+      "kind": "Single",
+      "release_date": "2026-12-23",
+      "title": "Have Yourself a Merry Little Christmas (Live at the Kia Forum)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/590027180"
+    },
+    {
+      "artist": "La Zowi",
+      "artist_id": "8127718",
+      "artists": [
+        "La Zowi"
+      ],
+      "cover": "https://resources.tidal.com/images/8116ea29/f47e/47c8/b811/d287d599eb7b/320x320.jpg",
+      "explicit": true,
+      "id": "588726983",
+      "kind": "Single",
+      "release_date": "2026-12-22",
+      "title": "It’s so hard",
+      "tracks": 1,
+      "url": "https://tidal.com/album/588726983"
+    },
+    {
+      "artist": "Benjamin Clementine",
+      "artist_id": "4936299",
+      "artists": [
+        "Benjamin Clementine"
+      ],
+      "cover": "https://resources.tidal.com/images/9f78a1b7/c18a/44bf/b62e/886739c5c4e6/320x320.jpg",
+      "explicit": true,
+      "id": "589179335",
+      "kind": "Single",
+      "release_date": "2026-12-19",
+      "title": "Christmantique",
+      "tracks": 1,
+      "url": "https://tidal.com/album/589179335"
+    },
+    {
+      "artist": "Summer Walker",
+      "artist_id": "9329127",
+      "artists": [
+        "Summer Walker",
+        "Eric Bellinger"
+      ],
+      "cover": "https://resources.tidal.com/images/90dff84e/8dcf/4ce3/bb86/3b9da7822155/320x320.jpg",
+      "explicit": true,
+      "id": "589034126",
+      "kind": "Single",
+      "release_date": "2026-12-18",
+      "title": "Present",
+      "tracks": 1,
+      "url": "https://tidal.com/album/589034126"
+    },
+    {
+      "artist": "Summer Walker",
+      "artist_id": "9329127",
+      "artists": [
+        "Summer Walker",
+        "Yung Miami",
+        "DaBaby"
+      ],
+      "cover": "https://resources.tidal.com/images/ba9867ae/21f4/4fcd/8e4b/ec248a0c1424/320x320.jpg",
+      "explicit": true,
+      "id": "589034899",
+      "kind": "Single",
+      "release_date": "2026-12-18",
+      "title": "Whatchu Want Fo Chrimmuh",
+      "tracks": 1,
+      "url": "https://tidal.com/album/589034899"
+    }
+  ],
+  "playlist_url": "https://tidal.com/playlist/7f909003-f4b3-435c-914f-3119365a08ba",
+  "ran_at": "2026-12-25T14:49:03+00:00",
+  "releases_listed": 25043
+}
