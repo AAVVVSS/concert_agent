@@ -362,7 +362,13 @@ def render(state: dict, last_run: dict) -> None:
                            .replace("{{SECTIONS}}", "\n".join(sections)))
 
 
-PAGE = """<title>Fresh Drops</title>
+PAGE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh Drops</title>
+<meta name="claude:search" content="A weekly list of new albums, EPs and singles by the owner's favorite artists on Tidal, grouped by release week with a coming-soon section. Each row shows a lettered tile, the title linking to Tidal, the artists, the release date and a type chip. Also known as a new music radar or release tracker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
@@ -410,6 +416,8 @@ h3 a:hover, h3 a:focus-visible { text-decoration-color: var(--accent); outline: 
   .chips { grid-column: 2; justify-content: flex-start; max-width: none; }
 }
 </style>
+</head>
+<body>
 <div class="wrap">
 <header>
   <h1>Fresh Drops</h1>
@@ -419,6 +427,8 @@ h3 a:hover, h3 a:focus-visible { text-decoration-color: var(--accent); outline: 
 </header>
 {{SECTIONS}}
 </div>
+</body>
+</html>
 """
 
 
