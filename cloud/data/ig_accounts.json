@@ -43,6 +43,20 @@
     "last_match": "2026-12-05",
     "posts": 4
   },
+  "cvltnation": {
+    "buckets": {
+      "Shoegaze & Dream Pop": 7
+    },
+    "last_match": "2026-12-27",
+    "posts": 7
+  },
+  "dorianmualem": {
+    "buckets": {
+      "Jazz": 1
+    },
+    "last_match": "2026-12-27",
+    "posts": 1
+  },
   "dumptoes": {
     "buckets": {
       "Indie & Alternative": 1,
@@ -85,11 +99,21 @@
     "buckets": {
       "Electronic": 1,
       "Hip Hop, R&B & Soul": 1,
-      "Indie & Alternative": 4,
+      "Indie & Alternative": 28,
+      "Latin & World": 1,
       "Shoegaze & Dream Pop": 2
     },
-    "last_match": "2026-12-05",
-    "posts": 8
+    "last_match": "2026-12-27",
+    "posts": 33
+  },
+  "lotion.mag": {
+    "buckets": {
+      "Electronic": 2,
+      "Post-rock & Experimental": 3,
+      "Shoegaze & Dream Pop": 8
+    },
+    "last_match": "2026-12-27",
+    "posts": 13
   },
   "machi7k": {
     "buckets": {
@@ -190,11 +214,17 @@
   },
   "tape.wounds": {
     "buckets": {
+      "Electronic": 3,
+      "Folk & Songwriter": 2,
+      "Hip Hop, R&B & Soul": 1,
+      "Indie & Alternative": 7,
       "Misc": 1,
+      "Post-punk & Darkwave": 2,
+      "Post-rock & Experimental": 1,
       "Shoegaze & Dream Pop": 19
     },
-    "last_match": "2026-12-05",
-    "posts": 20
+    "last_match": "2026-12-27",
+    "posts": 36
   },
   "theturtlenek": {
     "buckets": {
