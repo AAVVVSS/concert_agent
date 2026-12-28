@@ -122,8 +122,8 @@
     "name": "Salzhaus",
     "city": "Winterthur",
     "kind": "venue",
-    "url": "https://salzhaus.ch/programm/",
-    "notes": "2026-12-28: salzhaus.ch/programm/ failed twice with ROBOTS_UNREACHABLE (robots.txt could not be read). Retry next run; if it fails again, look for a petzi organiser page or other aggregator."
+    "url": "https://www.salzhaus.ch/de/programm/",
+    "notes": "salzhaus.ch/programm/ fails with ROBOTS_UNREACHABLE (2026-12-28, twice); https://www.salzhaus.ch/de/programm/ works (34 events to 2027-11, two-digit years, per-event links /de/programm/<id>/<slug>). Labels: 'Live' = concert; skip party, Ü16/Ü30/Ü60 dance nights, comedy, film, theatre, 'Divers'."
   },
   {
     "name": "Gaswerk",
@@ -263,7 +263,7 @@
     "city": "Emmen",
     "kind": "venue",
     "url": "https://sedel.ch/club",
-    "notes": "sedel.ch fails in WebFetch with ROBOTS_UNREACHABLE (robots.txt unreadable; twice on 2026-12-28). Fallback: songkick venue page (served stored copy retrieved 2026-12-09; listed only 5 of 8 upcoming concerts, event links are songkick.com/concerts/...). Partial coverage; guidle.com/eventworld occasionally list Sedel shows. Original: https://sedel.ch/club"
+    "notes": "sedel.ch (/club and /programm) fails in WebFetch with ROBOTS_UNREACHABLE (morning sweep and backup pass, 2026-12-28), so treat as refusing automated reading until it works again; try sedel.ch/club once per sweep. Fallback: songkick venue page (stored copy 2026-12-09, partial: 5 of 8 concerts) and stadtkonzerte /konzertnews. Original: https://sedel.ch/club"
   },
   {
     "name": "Palace",
