@@ -1,0 +1,41 @@
+{
+  "kind": "weekly",
+  "ran_at": "2026-12-28T06:57:17+00:00",
+  "findings": 26,
+  "new": [
+    {
+      "id": "4370776|isc|2027-01-30",
+      "artist_id": 4370776,
+      "artist_name": "One Sentence. Supervisor",
+      "date": "2027-01-30",
+      "venue": "ISC Club",
+      "city": "Bern",
+      "kind": "concert",
+      "url": "https://isc-club.ch/programm/tour-de-lorraine-2027/",
+      "status": "confirmed",
+      "notes": "Live band at the Tour de Lorraine soli party night, with Kadna and others",
+      "first_seen": "2026-12-28T06:57:17+00:00",
+      "last_seen": "2026-12-28T06:57:17+00:00",
+      "last_changed": "2026-12-28T06:57:17+00:00",
+      "history": []
+    },
+    {
+      "id": "4399011|nouveau monde|2027-04-30",
+      "artist_id": 4399011,
+      "artist_name": "Kanaan",
+      "date": "2027-04-30",
+      "venue": "Nouveau Monde",
+      "city": "Fribourg",
+      "kind": "concert",
+      "url": "https://stadtkonzerte.ch/artists/kanaan",
+      "status": "tentative",
+      "notes": "Only stadtkonzerte, whose source is an Instagram post; not yet on a venue or ticket page",
+      "first_seen": "2026-12-28T06:57:17+00:00",
+      "last_seen": "2026-12-28T06:57:17+00:00",
+      "last_changed": "2026-12-28T06:57:17+00:00",
+      "history": []
+    }
+  ],
+  "changed": [],
+  "message": "2 new, 0 changed: One Sentence. Supervisor ISC Club Sat 30 Jan; Kanaan Nouveau Monde Fri 30 Apr"
+}
