@@ -17,7 +17,11 @@
     "favorite": true,
     "id": 10041822,
     "name": "Natanael Cano",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active corridos tumbados star; no European/Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "10052": {
     "active": true,
@@ -37,7 +41,11 @@
     "favorite": true,
     "id": 10060426,
     "name": "Midwife",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; toured Europe in autumn 2026 (Rote Fabrik Zürich 2026-10-29, now past)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "10108090": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -73,7 +81,11 @@
     "favorite": true,
     "id": 10169026,
     "name": "McRocklin & Hutch",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; PRESS START (2023)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "10293363": {
     "active": true,
@@ -149,7 +161,11 @@
     "favorite": true,
     "id": 10616897,
     "name": "Not For Radio",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active solo project of Maria Zardoya (2025); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "10636324": {
     "active": true,
@@ -228,7 +244,11 @@
     "favorite": true,
     "id": 10979,
     "name": "Mazzy Star",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Co-founder David Roback died in 2020; band ended",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "10984": {
     "active": true,
@@ -256,7 +276,11 @@
     "favorite": true,
     "id": 11089,
     "name": "Neu!",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Disbanded; Klaus Dinger died 2008",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "11241": {
     "active": true,
@@ -300,7 +324,11 @@
     "favorite": true,
     "id": 11950,
     "name": "New Order",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring; March 2027 US tour announced, no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "12011437": {
     "active": true,
@@ -320,7 +348,11 @@
     "favorite": true,
     "id": 12034,
     "name": "Morcheeba",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring (30th anniversary shows 2025-26, 2027 Gdansk listing); no Swiss dates in horizon found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "12125": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -388,7 +420,11 @@
     "favorite": true,
     "id": 13021,
     "name": "Kyuss",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Disbanded 1995",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "13094360": {
     "active": true,
@@ -420,7 +456,11 @@
     "favorite": true,
     "id": 13854437,
     "name": "Olly Steele",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Releases solo instrumental material; no live dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "13972": {
     "active": true,
@@ -440,7 +480,11 @@
     "favorite": true,
     "id": 13998,
     "name": "L7",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Reunited 2014; on 'The Last Hurrah' farewell world tour 2026-27 (NA 2026, Australia 2027). No Swiss date found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "14123": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -448,7 +492,11 @@
     "favorite": true,
     "id": 14123,
     "name": "Linkin Park",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "From Zero World Tour ran through 2026 (incl. Zurich Letzigrund 2026); no 2027 dates announced.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "14143": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -504,7 +552,11 @@
     "favorite": true,
     "id": 15122,
     "name": "my bloody valentine",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Returned to live in 2025-26 (UK tour, Primavera 2026); no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "15349": {
     "active": true,
@@ -532,7 +584,11 @@
     "favorite": true,
     "id": 15426110,
     "name": "Lightning Bug",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "NY shoegaze band, album No Paradise 2024; no Swiss date found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "15429759": {
     "active": true,
@@ -564,7 +620,11 @@
     "favorite": true,
     "id": 15511511,
     "name": "Chanel Beads",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active NYC project with ongoing tour listings; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "15542": {
     "active": true,
@@ -608,7 +668,11 @@
     "favorite": true,
     "id": 15589894,
     "name": "King Hannah",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active duo (toured 2025 incl. Zurich); no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "1566": {
     "active": true,
@@ -640,7 +704,11 @@
     "favorite": true,
     "id": 15842677,
     "name": "Lil Bruzy",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Zurich rapper, no end announced; no 2027 shows found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "15998552": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -704,7 +772,11 @@
     "favorite": true,
     "id": 16182414,
     "name": "Olympia",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Released an album in 2025; no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "16272768": {
     "active": true,
@@ -768,7 +840,11 @@
     "favorite": true,
     "id": 16699,
     "name": "Marconi Union",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active ambient trio; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "16732428": {
     "added_at": "2026-12-14T06:52:41+00:00",
@@ -776,7 +852,11 @@
     "favorite": true,
     "id": 16732428,
     "name": "Flawed Mangoes",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "New album Naturally Occurring Music (2026); no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "16737673": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -784,7 +864,11 @@
     "favorite": true,
     "id": 16737673,
     "name": "Molchat Doma",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; played Wave Gotik Treffen 2026; no 2027 dates listed",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "16748699": {
     "active": true,
@@ -804,7 +888,11 @@
     "favorite": true,
     "id": 1684,
     "name": "NINA SIMONE",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Deceased (2003)",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "16903707": {
     "active": true,
@@ -836,7 +924,11 @@
     "favorite": true,
     "id": 17027522,
     "name": "Maono",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Released blue dream (2026); act could not be identified, no shows found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "17108759": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -852,7 +944,11 @@
     "favorite": true,
     "id": 17130071,
     "name": "Mo Dotti",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; debut LP opaque (2024); no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "17201121": {
     "active": true,
@@ -872,7 +968,11 @@
     "favorite": true,
     "id": 17208862,
     "name": "MARO",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; album Lifeline (2025)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "17306838": {
     "active": true,
@@ -1008,7 +1108,11 @@
     "favorite": true,
     "id": 18480997,
     "name": "Margaritas Podridas",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Mexican grunge/shoegaze trio touring North America; no Swiss dates",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "18496884": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1052,7 +1156,11 @@
     "favorite": true,
     "id": 18786,
     "name": "Land Of Talk",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Elizabeth Powell project, no breakup announced; no 2027 touring found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "18793679": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1060,7 +1168,11 @@
     "favorite": true,
     "id": 18793679,
     "name": "NewDad",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active (Altar 2025, 2026 festivals); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "18891802": {
     "added_at": "2026-11-23T06:52:58+00:00",
@@ -1076,7 +1188,11 @@
     "favorite": true,
     "id": 19151,
     "name": "Low",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Disbanded 2022 after Mimi Parker's death",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "19232": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1084,7 +1200,11 @@
     "favorite": true,
     "id": 19232,
     "name": "Madlib",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active producer/DJ; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "19359095": {
     "active": true,
@@ -1116,7 +1236,11 @@
     "favorite": true,
     "id": 19368,
     "name": "Nirvana",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Disbanded 1994 after Kurt Cobain's death",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "19379": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1132,7 +1256,11 @@
     "favorite": true,
     "id": 19430419,
     "name": "Mandrake Handshake",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "UK psych band, album Laputa and 2025 activity; no upcoming shows listed",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "19450": {
     "active": true,
@@ -1200,7 +1328,11 @@
     "favorite": true,
     "id": 19912429,
     "name": "Leonora Post Punk",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Mexican post-punk act, no breakup known; no European shows found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "2004": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1236,7 +1368,11 @@
     "favorite": true,
     "id": 205,
     "name": "Neil Young",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Cancelled 2026 European tour incl. Switzerland (Feb 2026, 'taking a break'), not retired; no 2027 dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "20931": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1356,7 +1492,11 @@
     "favorite": true,
     "id": 23409727,
     "name": "PinkPantheress",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Toured 2026 (An Evening With, Montreux Jazz 2026 - out of area); no 2027 Swiss date found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "23927301": {
     "active": true,
@@ -1376,7 +1516,11 @@
     "favorite": true,
     "id": 24178234,
     "name": "Paris Texas",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "LA hip hop duo releasing (They Left Me With The Sword EP) and touring; no Swiss date found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "24449964": {
     "active": true,
@@ -1396,7 +1540,11 @@
     "favorite": true,
     "id": 24475770,
     "name": "Nala Sinephro",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active composer (2025 film score); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "24516191": {
     "active": true,
@@ -1532,7 +1680,11 @@
     "favorite": true,
     "id": 27911777,
     "name": "L E N I N",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active Q-pop artist (HYBE signing 2025, Milano Latin Festival); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "28053177": {
     "active": true,
@@ -1564,7 +1716,11 @@
     "favorite": true,
     "id": 28928664,
     "name": "mary in the junkyard",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; album Role Model Hermit (2026)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "29037": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1588,7 +1744,11 @@
     "favorite": true,
     "id": 29517954,
     "name": "Lisheva",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Swiss electronic artist with 2025 releases; no 2027 shows found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "29575": {
     "active": true,
@@ -1832,7 +1992,11 @@
     "favorite": true,
     "id": 3503597,
     "name": "MF Doom",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "MF DOOM died in October 2020",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3503611": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1848,7 +2012,11 @@
     "favorite": true,
     "id": 3504370,
     "name": "MGMT",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active duo, Loss of Life (2024); no 2027 dates announced (festivalhopper lists none as of 2027-01-01)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3505228": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -1864,7 +2032,11 @@
     "favorite": true,
     "id": 3516413,
     "name": "Los Jaivas",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring Chile (45 años de Alturas de Macchu Picchu, sinfonico at Quinta Vergara); no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3518222": {
     "active": true,
@@ -1916,7 +2088,11 @@
     "favorite": true,
     "id": 3519571,
     "name": "Little Dragon",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Slugs of Love 2023, still active; no upcoming dates listed (stereoboard).",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3519747": {
     "active": true,
@@ -1972,7 +2148,11 @@
     "favorite": true,
     "id": 3520731,
     "name": "Lightspeed Champion",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Dev Hynes' project, retired in 2011; he now records and tours as Blood Orange.",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3520832": {
     "active": true,
@@ -2044,7 +2224,11 @@
     "favorite": true,
     "id": 3533999,
     "name": "Logic",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Still releasing and touring (2026 concert history); no European/Swiss 2027 dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3537180": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2072,7 +2256,11 @@
     "favorite": true,
     "id": 3539944,
     "name": "Metronomy",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; touring 2026",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3539965": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2088,7 +2276,11 @@
     "favorite": true,
     "id": 3541669,
     "name": "Patrick Watson",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring Uh Oh album; Winterthur Salzhaus show was 21 Jan 2026 (past), no 2027 Swiss date found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3544256": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2104,7 +2296,11 @@
     "favorite": true,
     "id": 3544875,
     "name": "Noah And The Whale",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Split 2015; no reunion dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3546968": {
     "active": true,
@@ -2228,7 +2424,11 @@
     "favorite": true,
     "id": 3565988,
     "name": "Lush",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Reunion ended in 2016 (final show Nov 2016); band split again, no activity since",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3566020": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2296,7 +2496,11 @@
     "favorite": true,
     "id": 3570132,
     "name": "Duster",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Reunited slowcore band, released In Dreams (2024) and toured since; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3571150": {
     "active": false,
@@ -2464,7 +2668,11 @@
     "favorite": true,
     "id": 3609536,
     "name": "Panda Bear",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring behind Sinister Grift (2025); US dates into 2027, no Swiss date found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3611366": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2480,7 +2688,11 @@
     "favorite": true,
     "id": 3614038,
     "name": "Phantogram",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Toured 2026 (incl. Linkin Park support Zurich 30 Jun 2026, past); no 2027 dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3614044": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2496,7 +2708,11 @@
     "favorite": true,
     "id": 3618024,
     "name": "Natalia Lafourcade",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Cancionera Tour 2025-26 (Americas); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3619685": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2584,7 +2800,11 @@
     "favorite": true,
     "id": 3638338,
     "name": "Kurt Vile",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "2026 world tour for Philadelphia's been good to me; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3638894": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2592,7 +2812,11 @@
     "favorite": true,
     "id": 3638894,
     "name": "Makthaverskan",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "New album Glass and Bones (2026); no 2027 dates listed",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3641069": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2668,7 +2892,11 @@
     "favorite": true,
     "id": 3644905,
     "name": "NOTHING",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active, toured 2026; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "36524796": {
     "added_at": "2026-11-01T07:38:42+00:00",
@@ -2676,7 +2904,11 @@
     "favorite": true,
     "id": 36524796,
     "name": "Kraus",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active solo shoegaze project; no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3652908": {
     "active": true,
@@ -2704,7 +2936,11 @@
     "favorite": true,
     "id": 36578015,
     "name": "Novulent",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Released VOL. 3 in 2026 and toured Europe in Nov/Dec 2026; no Swiss dates found in the horizon",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3660775": {
     "active": true,
@@ -2764,7 +3000,11 @@
     "favorite": true,
     "id": 3669345,
     "name": "Martina Topley-Bird",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active solo career; Forever I Wait (2021), no known retirement",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3669865": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2772,7 +3012,11 @@
     "favorite": true,
     "id": 3669865,
     "name": "Los Saicos",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "1960s garage band with only sporadic 2000s reunions; no recent live dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3685562": {
     "active": true,
@@ -2832,7 +3076,11 @@
     "favorite": true,
     "id": 3707455,
     "name": "Nora En Pure",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active DJ; no Swiss dates in horizon found (Nordstern Basel show was Nov, outside horizon)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3708736": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -2848,7 +3096,11 @@
     "favorite": true,
     "id": 3708743,
     "name": "Mount Kimbie",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Toured The Sunset Violent 2025-26; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "37221039": {
     "added_at": "2026-10-19T05:55:02+00:00",
@@ -2944,7 +3196,11 @@
     "favorite": true,
     "id": 3767618,
     "name": "Minks",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "No releases or shows found since Tides End (2013); appears dormant (not formally disbanded)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3767624": {
     "active": false,
@@ -2972,7 +3228,11 @@
     "favorite": true,
     "id": 3781920,
     "name": "MASS OF THE FERMENTING DREGS",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; touring Australia/US early 2027, Europe tour autumn 2027 (outside horizon)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3783424": {
     "active": true,
@@ -3076,7 +3336,11 @@
     "favorite": true,
     "id": 3832155,
     "name": "Nicolas Jaar",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active producer; no upcoming dates listed",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3835736": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3084,7 +3348,11 @@
     "favorite": true,
     "id": 3835736,
     "name": "La Sera",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Katy Goodman project, no end announced; no recent touring found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3835737": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3092,7 +3360,11 @@
     "favorite": true,
     "id": 3835737,
     "name": "NO JOY",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active (Bugland 2025); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "38429689": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3240,7 +3512,11 @@
     "favorite": true,
     "id": 3919170,
     "name": "Night Flowers",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "No releases since 2019 and no recent shows found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3922893": {
     "active": true,
@@ -3260,7 +3536,11 @@
     "favorite": true,
     "id": 3923125,
     "name": "Moon Duo",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "No dissolution known, but no recent releases since 2019 and no upcoming shows (festivalhopper, 2027-01-01); low confidence",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3923467": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3404,7 +3684,11 @@
     "favorite": true,
     "id": 3964001,
     "name": "Nektar",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active (Psykonaut 2026); no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3970053": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3428,7 +3712,11 @@
     "favorite": true,
     "id": 39819357,
     "name": "past self",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Las Vegas k-goth trio, active since 2022; no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "39867403": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3436,7 +3724,11 @@
     "favorite": true,
     "id": 39867403,
     "name": "May Lily",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Recent project (EP 2023), no evidence of split",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "3997333": {
     "active": true,
@@ -3496,7 +3788,11 @@
     "favorite": true,
     "id": 4063663,
     "name": "Maribou State",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active electronic duo; album Hallucinating Love (2025), touring; no 2027 dates listed yet",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4064719": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3548,7 +3844,11 @@
     "favorite": true,
     "id": 4099308,
     "name": "Lana Del Rey",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Major active artist; no 2027 tour or Swiss date announced (only speculative SEO pages).",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4109671": {
     "active": false,
@@ -3588,7 +3888,11 @@
     "favorite": true,
     "id": 4114224,
     "name": "pg.lost",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Swedish post-rock band still active; Live Nation lists no upcoming shows",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4115593": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3628,7 +3932,11 @@
     "favorite": true,
     "id": 4143898,
     "name": "Nujabes",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Died in 2010",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4167706": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3644,7 +3952,11 @@
     "favorite": true,
     "id": 4192314,
     "name": "Man Without Country",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "No releases or shows found since Infinity Mirror (2018); appears dormant (low confidence)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4198739": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3692,7 +4004,11 @@
     "favorite": true,
     "id": 4207785,
     "name": "Pia Fraus",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Estonian shoegaze band releasing into 2020s; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4207804": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3728,7 +4044,11 @@
     "favorite": true,
     "id": 4274204,
     "name": "Motorama",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "No known split; no Swiss/2027 dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4279326": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3736,7 +4056,11 @@
     "favorite": true,
     "id": 4279326,
     "name": "Lovesliescrushing",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Sporadic studio duo; no live dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4298868": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3764,7 +4088,11 @@
     "favorite": true,
     "id": 4301985,
     "name": "Kimbra",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active solo artist; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4304602": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3792,7 +4120,11 @@
     "favorite": true,
     "id": 4319451,
     "name": "Oh Hiroshima",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "New album in 2026, toured Europe in autumn 2026; no Swiss 2027 dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4323947": {
     "active": true,
@@ -3820,7 +4152,11 @@
     "favorite": true,
     "id": 4348856,
     "name": "Michael Kiwanuka",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; Small Changes (2024) toured through 2025; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4351582": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3868,7 +4204,11 @@
     "favorite": true,
     "id": 4370776,
     "name": "One Sentence. Supervisor",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Swiss band, releasing in 2024; no upcoming dates listed (festivalhopper as of 2027-01-01)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4374117": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -3956,7 +4296,11 @@
     "favorite": true,
     "id": 4496618,
     "name": "Mac DeMarco",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring regularly; 2026 UK/European summer tour. No 2027 Swiss dates announced",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4533984": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4080,7 +4424,11 @@
     "favorite": true,
     "id": 4696787,
     "name": "Melody's Echo Chamber",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; toured Europe/US 2026",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "47119025": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4180,7 +4528,11 @@
     "favorite": true,
     "id": 4828104,
     "name": "Maruja",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; debut album Pain to Power (2025), touring Europe 2026",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4830250": {
     "active": true,
@@ -4260,7 +4612,11 @@
     "favorite": true,
     "id": 4891573,
     "name": "Mnevis",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Swiss band, latest album Lightning Sulfur Calm (2024); no shows found in horizon",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4895106": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4392,7 +4748,11 @@
     "favorite": true,
     "id": 4959537,
     "name": "mr. RAY",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Obscure children's act, identity uncertain; no evidence of live activity",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4971631": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4400,7 +4760,11 @@
     "favorite": true,
     "id": 4971631,
     "name": "Loco Escrito",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Zurich-based artist still playing Swiss shows (Leimentaler Open Air 2025); no 2027 dates found yet",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "4989012": {
     "active": true,
@@ -4496,7 +4860,11 @@
     "favorite": true,
     "id": 5135134,
     "name": "London Grammar",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active trio (The Greatest Love, 2024); festivalhopper lists no known concerts as of 2026-12-28",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5142": {
     "active": true,
@@ -4596,7 +4964,11 @@
     "favorite": true,
     "id": 5225054,
     "name": "Ovlov",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "No sign of a split; no 2027 European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5237820": {
     "active": true,
@@ -4640,7 +5012,11 @@
     "favorite": true,
     "id": 5336235,
     "name": "King Gizzard & The Lizard Wizard",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring 2027 (North America + June 2027 Europe/UK tour, no Swiss date)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5360105": {
     "active": true,
@@ -4712,7 +5088,11 @@
     "favorite": true,
     "id": 5438769,
     "name": "ODESZA",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active touring duo; no European or Swiss 2027 dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5458962": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4720,7 +5100,11 @@
     "favorite": true,
     "id": 5458962,
     "name": "Methyl Ethel",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active project of Jake Webb; Are You Haunted? (2022)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5467779": {
     "active": true,
@@ -4748,7 +5132,11 @@
     "favorite": true,
     "id": 55,
     "name": "Miles Davis",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Miles Davis died in 1991",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5518561": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4796,7 +5184,11 @@
     "favorite": true,
     "id": 5546899,
     "name": "Kikagaku Moyo",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Went on indefinite hiatus after 2022 farewell tour",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5552323": {
     "active": true,
@@ -4824,7 +5216,11 @@
     "favorite": true,
     "id": 55839,
     "name": "Manchester Orchestra",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Live album Union Chapel released 2026; no 2027 European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5605500": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4864,7 +5260,11 @@
     "favorite": true,
     "id": 5657211,
     "name": "Lowly",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Released Izithuthukuku (2025); Danish dates Jan-Feb 2027 (Templet, Vega), none in Switzerland",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5658106": {
     "active": true,
@@ -4908,7 +5308,11 @@
     "favorite": true,
     "id": 5726607,
     "name": "Men I Trust",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; Equus tour 2026",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5730397": {
     "active": true,
@@ -4980,7 +5384,11 @@
     "favorite": true,
     "id": 5886040,
     "name": "Leave the Planet",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "London duo, no breakup known; little recent activity, no shows found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5893814": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -4996,7 +5404,11 @@
     "favorite": true,
     "id": 5899631,
     "name": "Mammal Hands",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "2026 album Circadia and European tour; no 2027 dates listed",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5900081": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5004,7 +5416,11 @@
     "favorite": true,
     "id": 5900081,
     "name": "King Woman",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active band with tour listings; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5901047": {
     "active": true,
@@ -5024,7 +5440,11 @@
     "favorite": true,
     "id": 5903993,
     "name": "Moses Gunn Collective",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "No known split (last album 2022); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5927498": {
     "active": true,
@@ -5044,7 +5464,11 @@
     "favorite": true,
     "id": 5944151,
     "name": "Mr. Gnome",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "No known split (last album 2020); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5950405": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5052,7 +5476,11 @@
     "favorite": true,
     "id": 5950405,
     "name": "Mannequin Pussy",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring in 2026; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "5978652": {
     "active": true,
@@ -5084,7 +5512,11 @@
     "favorite": true,
     "id": 6007100,
     "name": "Mitski",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; 2026 residency-style shows for Nothing's About to Happen to Me; no 2027 or Swiss dates announced",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6038062": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5092,7 +5524,11 @@
     "favorite": true,
     "id": 6038062,
     "name": "Little Simz",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Released Lotus (2025), still touring; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6113167": {
     "active": true,
@@ -5120,7 +5556,11 @@
     "favorite": true,
     "id": 61635851,
     "name": "Packaging",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Debut album in Oct 2025; no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6171460": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5128,7 +5568,11 @@
     "favorite": true,
     "id": 6171460,
     "name": "MOMMA",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; Welcome to My Blue Sky (2025)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6190473": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5136,7 +5580,11 @@
     "favorite": true,
     "id": 6190473,
     "name": "Minaxi",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; released Darbar-e-Ishq in 2026",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "61938891": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5152,7 +5600,11 @@
     "favorite": true,
     "id": 6201863,
     "name": "Pinkshinyultrablast",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "St Petersburg shoegaze band, no announced breakup; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6289811": {
     "active": true,
@@ -5196,7 +5648,11 @@
     "favorite": true,
     "id": 6388884,
     "name": "Mariachi Flor De Toloache",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active mariachi group; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6427480": {
     "active": true,
@@ -5236,7 +5692,11 @@
     "favorite": true,
     "id": 6456201,
     "name": "Leon Bridges",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Happiness Anytime Tour 2027 (NA + Europe). Swiss dates are Montreux 2027-07-03 (out of area) and Zurich Volkshaus 2027-07-04 (one day past horizon).",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "64638": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5296,7 +5756,11 @@
     "favorite": true,
     "id": 6585522,
     "name": "Kid Congo",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Kid Congo & the Pink Monkey Birds toured 2025; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6632454": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5340,7 +5804,11 @@
     "favorite": true,
     "id": 6687095,
     "name": "Peder B. Helland",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Releasing relaxation/piano music; studio project, no live shows found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6721143": {
     "active": true,
@@ -5360,7 +5828,11 @@
     "favorite": true,
     "id": 6743691,
     "name": "Phoebe Bridgers",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "The Lost Tour extended into 2027 (North America, Coachella, Mexico City, All Points East London); no Swiss date",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "6828892": {
     "active": true,
@@ -5416,7 +5888,11 @@
     "favorite": true,
     "id": 6985510,
     "name": "Palace Winter",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "No split announced, but no recent releases or dates; festivalhopper lists no upcoming concerts",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "7005513": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5424,7 +5900,11 @@
     "favorite": true,
     "id": 7005513,
     "name": "Maybe April",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Duo, no announced split; low activity since 2019",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "7027590": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5940,7 +6420,11 @@
     "favorite": true,
     "id": 7737006,
     "name": "Narrow Head",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "US tour Mar-Apr 2027 (catchmovement); no European dates",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "7768587": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -5996,7 +6480,11 @@
     "favorite": true,
     "id": 78565908,
     "name": "nowhere else to be",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Debut album released Dec 2026; no European touring found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "7890474": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6004,7 +6492,11 @@
     "favorite": true,
     "id": 7890474,
     "name": "Magdalena Bay",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Toured Europe in 2026 (Zurich Volkshaus 19 Feb 2026, past). No 2027 Swiss dates",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "7899267": {
     "active": true,
@@ -6096,7 +6588,11 @@
     "favorite": true,
     "id": 8035907,
     "name": "Oliver Tree",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "World tour in 2026 (Komplex 457 Zurich in Sept 2026, past); no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8036923": {
     "active": true,
@@ -6124,7 +6620,11 @@
     "favorite": true,
     "id": 8054795,
     "name": "Low Hum",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Released Terra Incognita (2024); no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8057831": {
     "active": true,
@@ -6156,7 +6656,11 @@
     "favorite": true,
     "id": 8127718,
     "name": "La Zowi",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Madrid trap artist, releasing (PUSSY TASTE 2024); no Swiss date found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8140560": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6164,7 +6668,11 @@
     "favorite": true,
     "id": 8140560,
     "name": "Oklou",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Toured 2025-26 (Zurich X-TRA in Oct 2026, now past); no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8150823": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6180,7 +6688,11 @@
     "favorite": true,
     "id": 8161298,
     "name": "Olivia Rodrigo",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Unraveled World Tour 2026-27; the European leg skips Switzerland (Munich, Milan are closest)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8164081": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6188,7 +6700,11 @@
     "favorite": true,
     "id": 8164081,
     "name": "Nilüfer Yanya",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring 2025-2026; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8191121": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6228,7 +6744,11 @@
     "favorite": true,
     "id": 8260554,
     "name": "Model/Actriz",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; Pirouette (2025); catchmovement lists 0 upcoming shows",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8266580": {
     "active": true,
@@ -6292,7 +6812,11 @@
     "favorite": true,
     "id": 8306846,
     "name": "Liraz",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active singer; no 2027 European dates found.",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8376": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6480,7 +7004,11 @@
     "favorite": true,
     "id": 8757140,
     "name": "Nubya Garcia",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring jazz bandleader (Kaserne Basel May 2026, 6 upcoming shows on Bandsintown); no Swiss 2027 date found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8792178": {
     "active": true,
@@ -6500,7 +7028,11 @@
     "favorite": true,
     "id": 8808669,
     "name": "Luna Li",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Released When a Thought Grows Wings (2024); no 2027 European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8821167": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6516,7 +7048,11 @@
     "favorite": true,
     "id": 8839251,
     "name": "Paulo Londra",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Touring 2026-27 incl. Spain (Madrid/Valencia, March 2027); no Swiss date found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8853": {
     "active": true,
@@ -6548,7 +7084,11 @@
     "favorite": true,
     "id": 8904809,
     "name": "Pink Skies",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Oakland indie project with 2025 album; no European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8914": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6564,7 +7104,11 @@
     "favorite": true,
     "id": 8979008,
     "name": "Maisie Peters",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; London O2 date in May 2027, no Swiss dates",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8986224": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6572,7 +7116,11 @@
     "favorite": true,
     "id": 8986224,
     "name": "Noname",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active rapper, touring 2025-2026; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "8990": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6608,7 +7156,11 @@
     "favorite": true,
     "id": 9045,
     "name": "Moby",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; Future Quiet album and European tour in 2026; no 2027 Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9056": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6616,7 +7168,11 @@
     "favorite": true,
     "id": 9056,
     "name": "Massive Attack",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active; headlining Rock Werchter and Flow Festival 2027; no Swiss date announced",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9072819": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6624,7 +7180,11 @@
     "favorite": true,
     "id": 9072819,
     "name": "Palm Haze",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Shoegaze duo active since 2016 (releases through 2020s per profile); no Swiss/European dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9097202": {
     "active": true,
@@ -6656,7 +7216,11 @@
     "favorite": true,
     "id": 9132216,
     "name": "Los Bitchos",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "UK/EU tour Jan-Feb 2027 plus BBK Live July 2027; no Swiss date listed",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9147884": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6664,7 +7228,11 @@
     "favorite": true,
     "id": 9147884,
     "name": "Lolo Zouaï",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Album Reverie (2026), toured 2026 (Paris, London); no 2027 dates listed",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9149809": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6672,7 +7240,11 @@
     "favorite": true,
     "id": 9149809,
     "name": "Nathy Peluso",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active (MALPORTADA 2025); no Swiss dates in horizon found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9160820": {
     "active": true,
@@ -6692,7 +7264,11 @@
     "favorite": true,
     "id": 9231923,
     "name": "Niko Rubio",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active (2025 EP); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9245": {
     "active": true,
@@ -6788,7 +7364,11 @@
     "favorite": true,
     "id": 9577603,
     "name": "Freak Slug",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Active (tour listings 2025+); no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9622608": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6812,7 +7392,11 @@
     "favorite": true,
     "id": 9691016,
     "name": "Lonely Parade",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "No recent releases or live dates found since The Pits (2018) era",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9706": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6820,7 +7404,11 @@
     "favorite": true,
     "id": 9706,
     "name": "Pink Floyd",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": false,
+    "active_reason": "Disbanded: David Gilmour declared Pink Floyd over (2015) and has repeatedly ruled out a reunion",
+    "permanently_inactive": true,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9723517": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6836,7 +7424,11 @@
     "favorite": true,
     "id": 9751628,
     "name": "Loli Cosmica",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Little-known Argentine act, no sign of breakup; no live dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9770131": {
     "added_at": "2026-10-04T15:39:52+00:00",
@@ -6852,7 +7444,11 @@
     "favorite": true,
     "id": 9788049,
     "name": "Black Sea Dahu",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Swiss band touring (Everything Tour 2026, Swiss dates March 2027)",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9788448": {
     "active": true,
@@ -6884,7 +7480,11 @@
     "favorite": true,
     "id": 9812034,
     "name": "MUNYA",
-    "synced_at": "2027-01-01T07:37:43+00:00"
+    "synced_at": "2027-01-01T07:37:43+00:00",
+    "active": true,
+    "active_reason": "Releasing since 2018, no split known; no Swiss dates found",
+    "permanently_inactive": false,
+    "researched_at": "2027-01-01T07:40:22+00:00"
   },
   "9835680": {
     "active": true,

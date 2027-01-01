@@ -1313,6 +1313,29 @@
       "hardcore hip hop"
     ]
   },
+  "15511511": {
+    "active": "2018-",
+    "bio": "Chanel Beads is the project of Minnesota-born, New York-based multi-instrumentalist Shane Lavers, who started it in Seattle with the 2018 EP Zut Alors. His hazy, uneasy songs mix guitars, synths, processed violin and programmed drums, drawing on the Blue Nile, Prefab Sprout and sound collage. The Jagjaguwar debut Your Day Will Come (2024) won him a wider audience and a support slot with Lorde; a second, different album with the same title followed in 2026.",
+    "confidence": "high",
+    "genres": [
+      "indie",
+      "electronic"
+    ],
+    "name": "Chanel Beads",
+    "origin": {
+      "city": "New York",
+      "country": "US"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "art pop",
+      "dream pop",
+      "indietronica"
+    ]
+  },
   "15542": {
     "active": "1993-",
     "bio": "Alternative rock band formed in Madison, Wisconsin, fronted by Scottish singer Shirley Manson. They fuse edgy rock with electronic, beat-driven production. Garbage (1995) and Version 2.0 (1998) are the best-known records.",
@@ -2326,6 +2349,32 @@
       "dance-punk"
     ]
   },
+  "18480997": {
+    "active": "2017-",
+    "bio": "Margaritas Podridas is a grunge and shoegaze band from Hermosillo, Sonora, Mexico, fronted by bassist and singer Carolina Enríquez. Formed by friends from high school in the late 2010s, they play heavy, noisy Spanish-language songs that mix 90s alternative rock with punk energy. After the 2023 release Filosa and a Sub Pop Singles Club single, they put out their third album, Metales Pesados, on Hopeless Records in March 2026.",
+    "confidence": "medium",
+    "genres": [
+      "rock",
+      "punk"
+    ],
+    "name": "Margaritas Podridas",
+    "note": "Formation year approximate; lineup around the drums/guitar varies between sources",
+    "origin": {
+      "city": "Hermosillo",
+      "country": "MX"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "https://kcsbweb.as.ucsb.edu/?p=10833",
+      "https://bigtakeover.com/recordings/margaritas-podridas-metales-pesados-hopeless-records",
+      "https://www.npr.org/sections/now-playing/2023/04/20/1170919930/margaritas-podridas-filosa"
+    ],
+    "styles": [
+      "grunge",
+      "shoegaze",
+      "noise rock"
+    ]
+  },
   "18496884": {
     "active": "2017-",
     "bio": "Asheville, North Carolina band led by Karly Hartzman, mixing alt-country and shoegaze with Southern narratives. Rat Saw God (2023), Bleeds (2025) are key records.",
@@ -2655,6 +2704,32 @@
       "stoner rock",
       "psychedelic rock",
       "blues rock"
+    ]
+  },
+  "19430419": {
+    "active": "2020-",
+    "bio": "Mandrake Handshake is a large, shifting collective of seven to ten players based between Oxford and London. They call their sound \"Flowerkraut\": long motorik grooves that mix krautrock, psychedelia and avant-pop and lean on improvisation. After several singles and the EP Shake the Hand That Feeds You, they released the debut album Earth-Sized Worlds in 2025, with a second album, Laputa, due on Tip Top Recordings in January 2027.",
+    "confidence": "medium",
+    "genres": [
+      "rock",
+      "experimental"
+    ],
+    "name": "Mandrake Handshake",
+    "note": "Start year 2020 guessed from first releases; EP title taken from a search result title",
+    "origin": {
+      "city": "Oxford",
+      "country": "GB"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "https://www.thelineofbestfit.com/news/mandrake-handshake-announce-second-album-laputa",
+      "https://diymag.com/review/ep/mandrake-handshake-shake-the-hand-that-feeds-you-ep-review"
+    ],
+    "styles": [
+      "krautrock",
+      "neo-psychedelia",
+      "psychedelic rock",
+      "avant-pop"
     ]
   },
   "19450": {
@@ -3088,6 +3163,32 @@
       "noise pop",
       "neo-psychedelia",
       "dream pop"
+    ]
+  },
+  "22558376": {
+    "active": "2020-",
+    "bio": "Softcult is a duo of twin siblings Mercedes and Phoenix Arn-Horn from Kitchener, Ontario, formed in 2020 after their pop-punk band Courage My Love ended. They mix grunge, shoegaze and dream pop with a riot grrrl DIY attitude and outspoken feminist lyrics, and released a string of EPs from Year of the Rat (2021) to Heaven (2024). Their debut album When a Flower Doesn't Grow came out on Easy Life Records in January 2026.",
+    "confidence": "high",
+    "genres": [
+      "rock",
+      "indie"
+    ],
+    "name": "Softcult",
+    "note": "Tidal bio is only a tagline ('music for mall goths'); profile built from web sources",
+    "origin": {
+      "city": "Kitchener",
+      "country": "CA"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "https://wikiwand.com/en/articles/Softcult",
+      "https://www.thelineofbestfit.com/news/softcult-unveil-details-of-their-debut-album-when-a-flower-doesnt-grow"
+    ],
+    "styles": [
+      "shoegaze",
+      "grunge",
+      "dream pop",
+      "riot grrrl"
     ]
   },
   "22568466": {
@@ -5540,6 +5641,30 @@
       "indie pop",
       "baroque pop",
       "afropop"
+    ]
+  },
+  "3570132": {
+    "active": "1996-2000, 2018-",
+    "bio": "Duster is a San Jose, California band formed in the mid-1990s by Clay Parton and Canaan Dove Amber, later joined by drummer Jason Albertini. They recorded spacey, lo-fi home recordings that barely sold at first, then split around 2000, and their records gained a big cult following online in the 2010s. 1998's Stratosphere is their key album. After the 2019 Numero box set Capsule Losing Contact they reunited and released the self-titled Duster (2019), Together (2022) and In Dreams (2024).",
+    "confidence": "high",
+    "genres": [
+      "rock",
+      "indie"
+    ],
+    "name": "Duster",
+    "origin": {
+      "city": "San Jose",
+      "country": "US"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "slowcore",
+      "space rock",
+      "lo-fi",
+      "shoegaze"
     ]
   },
   "3571150": {
@@ -16461,6 +16586,30 @@
       "art punk"
     ]
   },
+  "9523237": {
+    "active": "2014-",
+    "bio": "Pretty Sick is a grunge-leaning rock band founded in New York in 2014 by singer and bassist Sabrina Fuentes when she was 13. After she moved to London in 2018, the band signed with Dirty Hit, released the EPs Deep Divine (2020) and Comedown (2021), and made the Paul Kolderie-produced debut Makes Me Sick Makes Me Smile (2022). Later records brought in electronic and club sounds, peaking on the maximalist Anarchy (2026).",
+    "confidence": "high",
+    "genres": [
+      "rock",
+      "indie"
+    ],
+    "name": "Pretty Sick",
+    "origin": {
+      "city": "New York",
+      "country": "US"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "grunge",
+      "alternative rock",
+      "indie rock",
+      "shoegaze"
+    ]
+  },
   "9538900": {
     "active": "2016-",
     "bio": "Bratty is a Mexican singer-songwriter who moved from alt-rock toward a more polished pop sound with songs like \"Honey, No Estas\" (2019). Her 2026 album HOSHI marks a new pop-oriented phase.",
@@ -16527,6 +16676,30 @@
       "horrorcore",
       "experimental hip hop",
       "industrial hip hop"
+    ]
+  },
+  "9577603": {
+    "active": "2015-",
+    "bio": "Freak Slug is the project of Manchester singer-songwriter Xenya Genovese, who has been self-releasing lo-fi EPs and albums since 2015. Her songs pair intimate, double-tracked vocals and squishy bedroom-pop chords with jangle, distortion and blunt lyrics. She moved to Future Classic for the fuller, '90s alt-rock-tinged I Blow Out Big Candles (2024), followed by Amulet (2026).",
+    "confidence": "high",
+    "genres": [
+      "indie",
+      "pop"
+    ],
+    "name": "Freak Slug",
+    "origin": {
+      "city": "Manchester",
+      "country": "GB"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "tidal"
+    ],
+    "styles": [
+      "bedroom pop",
+      "lo-fi",
+      "indie pop",
+      "indie rock"
     ]
   },
   "9622608": {
@@ -16695,6 +16868,29 @@
       "surf rock",
       "japanese rock",
       "art pop"
+    ]
+  },
+  "9788049": {
+    "active": "2012-",
+    "bio": "Black Sea Dahu is a Zurich indie-folk band led by singer-songwriter Janine Cathrein, which began as the project Josh in 2012 and took its current name in 2018. Built around Cathrein's low, intimate voice and a family-and-friends lineup, the band plays hushed, slowly building folk songs with indie-pop and chamber touches. Key records are the debut White Creatures (2018) and I Am My Mother (2022), followed by Everything (2026).",
+    "confidence": "high",
+    "genres": [
+      "folk",
+      "indie"
+    ],
+    "name": "Black Sea Dahu",
+    "origin": {
+      "city": "Zurich",
+      "country": "CH"
+    },
+    "researched_at": "2027-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Sea_Dahu"
+    ],
+    "styles": [
+      "indie folk",
+      "singer-songwriter",
+      "chamber pop"
     ]
   },
   "9788448": {
