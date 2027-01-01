@@ -1,0 +1,90 @@
+{
+  "coming": [],
+  "date": "2027-01-01",
+  "failed": [],
+  "favorites": 711,
+  "first_run": false,
+  "new": [
+    {
+      "artist": "richard houghten",
+      "artist_id": "4203238",
+      "artists": [
+        "richard houghten"
+      ],
+      "cover": "https://resources.tidal.com/images/1d3c5928/eb2a/4648/8daf/6df96c848047/320x320.jpg",
+      "explicit": false,
+      "id": "574760905",
+      "kind": "Single",
+      "release_date": "2027-01-01",
+      "title": "Reconnected",
+      "tracks": 1,
+      "url": "https://tidal.com/album/574760905"
+    },
+    {
+      "artist": "KAYTRANADA",
+      "artist_id": "4844164",
+      "artists": [
+        "Leon Thomas",
+        "KAYTRANADA"
+      ],
+      "cover": "https://resources.tidal.com/images/88044171/262f/4515/b83f/eb21294999f3/320x320.jpg",
+      "explicit": false,
+      "id": "590476774",
+      "kind": "Single",
+      "release_date": "2027-01-01",
+      "title": "My Muse (Remix)",
+      "tracks": 1,
+      "url": "https://tidal.com/album/590476774"
+    },
+    {
+      "artist": "Jule X",
+      "artist_id": "16617727",
+      "artists": [
+        "Jule X",
+        "Edb"
+      ],
+      "cover": "https://resources.tidal.com/images/10b1078f/083b/4bd3/a4f1/c23b2b9d84d6/320x320.jpg",
+      "explicit": false,
+      "id": "589650358",
+      "kind": "Single",
+      "release_date": "2027-01-01",
+      "title": "Piano",
+      "tracks": 1,
+      "url": "https://tidal.com/album/589650358"
+    },
+    {
+      "artist": "Surma",
+      "artist_id": "5569149",
+      "artists": [
+        "Djeff",
+        "Surma"
+      ],
+      "cover": "https://resources.tidal.com/images/a9f72ccb/0e2f/4e83/94aa/386776776c55/320x320.jpg",
+      "explicit": false,
+      "id": "590299388",
+      "kind": "Single",
+      "release_date": "2026-12-31",
+      "title": "Hyperbolic Paraboloid",
+      "tracks": 1,
+      "url": "https://tidal.com/album/590299388"
+    },
+    {
+      "artist": "Doja Cat",
+      "artist_id": "5467779",
+      "artists": [
+        "Doja Cat"
+      ],
+      "cover": "https://resources.tidal.com/images/124dce5e/a7c2/4df6/8880/5257b0e45706/320x320.jpg",
+      "explicit": true,
+      "id": "590271214",
+      "kind": "Album",
+      "release_date": "2026-12-26",
+      "title": "GIRLJUNK MIXTAPE",
+      "tracks": 20,
+      "url": "https://tidal.com/album/590271214"
+    }
+  ],
+  "playlist_url": "https://tidal.com/playlist/7f909003-f4b3-435c-914f-3119365a08ba",
+  "ran_at": "2027-01-01T14:49:04+00:00",
+  "releases_listed": 25069
+}
